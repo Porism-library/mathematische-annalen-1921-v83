@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Band 83, 1921. -->
+<!-- Catalog record: books/mathematische-annalen-1921-v83.yml.  Scan: internet-archive sim_mathematische-annalen_1921_83. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1921-v83">
+        <title>Mathematische Annalen, Band 83</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Inhalt des dreiundachtzigsten Bandes, printed pages [iii] -->
+            <xi:include href="entries/contents.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Hieronymus Georg Zeuthen, printed pages 1-23 -->
+        <xi:include href="entries/noether-1921.ptx"/>
+        <!-- Original: Idealtheorie in Ringbereichen, printed pages 24-66 -->
+        <xi:include href="entries/noether-1921-2.ptx"/>
+        <!-- Original: Ein neues Fundamentalsystem für symmetrische Funktionen, printed pages 67-69 -->
+        <xi:include href="entries/ludwig-1921.ptx"/>
+        <!-- Original: Über relativ Galoissche Zahlkörper, printed pages 70-73 -->
+        <xi:include href="entries/bauer-1921.ptx"/>
+        <!-- Original: Über die Differente eines algebraischen Zahlkörpers, printed pages 74-76 -->
+        <xi:include href="entries/bauer-1921-2.ptx"/>
+        <!-- Original: Über diophantische Approximationen, printed pages 77-84 -->
+        <xi:include href="entries/perron-1921.ptx"/>
+        <!-- Original: Verallgemeinerungen des Waring-Hilbertschen Satzes, printed pages 85-112 -->
+        <xi:include href="entries/kamke-1921.ptx"/>
+        <!-- Original: Mengen konvexer Körper, die einen gemeinsamen Punkt enthalten, printed pages 113-115 -->
+        <xi:include href="entries/radon-1921.ptx"/>
+        <!-- Original: Über die singulären Randpunkte eines konvexen Körpers, printed pages 116-118 -->
+        <xi:include href="entries/reidemeister-1921.ptx"/>
+        <!-- Original: Über de la Vallée Poussins Ober- und Unterfunktionen einfacher Integrale und die Integraldefinition von Perron, printed pages 119-142 -->
+        <xi:include href="entries/hake-1921.ptx"/>
+        <!-- Original: Über die Schwarzsche Extremaleigenschaft des Kreises unter den Kurven konstanter Krümmung, printed pages 143-148 -->
+        <xi:include href="entries/schur-1921.ptx"/>
+        <!-- Original: Der Unabhängigkeitssatz für Doppelintegrale, printed pages 149-156 -->
+        <xi:include href="entries/boehm-1921.ptx"/>
+        <!-- Original: Über eine Eigenschaft der Minimalflächen, printed pages 157-160 -->
+        <xi:include href="entries/boehm-1921-2.ptx"/>
+        <!-- Original: Adolf Hurwitz, printed pages 161-172 -->
+        <xi:include href="entries/hilbert-1921.ptx"/>
+        <!-- Original: Zur Axiomatik der Mengenlehre, printed pages 173-200 -->
+        <xi:include href="entries/schoenflies-1921.ptx"/>
+        <!-- Original: Besitzt jede reelle Zahl eine Dezimalbruchentwicklung?, printed pages 201-210 -->
+        <xi:include href="entries/brouwer-1921.ptx"/>
+        <!-- Original: Über Abbildungen durch analytische Funktionen zweier Veränderlicher, printed pages 211-255 -->
+        <xi:include href="entries/reinhardt-1921.ptx"/>
+        <!-- Original: Über lineare Differentialgleichungen vierter Ordnung mit Singularitäten und die dazugehörigen Darstellungen willkürlicher Funktionen, printed pages 256-279 -->
+        <xi:include href="entries/windau-1921.ptx"/>
+        <!-- Original: Beweis des kubischen Reziprozitätsgesetzes mit Hilfe der elliptischen Funktionen, printed pages 280-285 -->
+        <xi:include href="entries/koschmieder-1921.ptx"/>
+        <!-- Original: Über Kreise und Kugeln im Riemannschen Raum (Erste Mitteilung), printed pages 286-310 -->
+        <xi:include href="entries/baule-1921.ptx"/>
+        <!-- Original: Ein Minimumproblem für Ovale, printed pages 311-319 -->
+        <xi:include href="entries/pal-1921.ptx"/>
+
+    </book>
+</pretext>
