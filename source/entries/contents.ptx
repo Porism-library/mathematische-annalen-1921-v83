@@ -1,7 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="contents" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Inhalt des dreiundachtzigsten Bandes</title>
+    <!-- page [iii] (PDF 5) -->
     <p>
-        Not yet transcribed (printed pages [iii]).
+        (In alphabetischer Ordnung.)
     </p>
+    <tabular halign="left">
+        <col width="88%"/>
+        <col halign="right"/>
+        <row bottom="minor">
+            <cell/>
+            <cell>Seite</cell>
+        </row>
+        <row>
+            <cell><alert>Bauer, M.</alert>, in Budapest. <xref ref="bauer-1921" text="custom">Über relativ Galoissche Zahlkörper</xref></cell>
+            <cell>70</cell>
+        </row>
+        <row>
+            <cell><alert>Bauer, M.</alert>, in Budapest. <xref ref="bauer-1921-2" text="custom">Über die Differente eines algebraischen Zahlkörpers</xref></cell>
+            <cell>74</cell>
+        </row>
+        <row>
+            <!-- The page prints "und" with a worn u that the OCR reads as "and". -->
+            <cell><alert>Baule, B.</alert>, in Hamburg. <xref ref="baule-1921" text="custom">Über Kreise und Kugeln im Riemannschen Raum. (Erste Mitteilung)</xref></cell>
+            <cell>286</cell>
+        </row>
+        <row>
+            <!-- The i of "i. B." shows a speck above it, like a capital I; read as in the next line. -->
+            <cell><alert>Boehm, K.</alert>, in Karlsruhe i. B. <xref ref="boehm-1921" text="custom">Der Unabhängigkeitssatz für Doppelintegrale</xref></cell>
+            <cell>149</cell>
+        </row>
+        <row>
+            <cell><alert>Boehm, K.</alert>, in Karlsruhe i. B. <xref ref="boehm-1921-2" text="custom">Über eine Eigenschaft der Minimalflächen</xref></cell>
+            <cell>157</cell>
+        </row>
+        <row>
+            <cell><alert>Brouwer, L. E. J.</alert>, in Amsterdam. <xref ref="brouwer-1921" text="custom">Besitzt jede reelle Zahl eine Dezimalbruchentwicklung?</xref></cell>
+            <cell>201</cell>
+        </row>
+        <row>
+            <cell><alert>Hake, H.</alert>, in Düsseldorf. <xref ref="hake-1921" text="custom">Über de la Vallée Poussins Ober- und Unterfunktionen einfacher Integrale und die Integraldefinition von Perron</xref></cell>
+            <cell>119</cell>
+        </row>
+        <row>
+            <cell><alert>Hilbert, D.</alert>, in Göttingen. <xref ref="hilbert-1921" text="custom">Adolf Hurwitz</xref></cell>
+            <cell>161</cell>
+        </row>
+        <row>
+            <cell><alert>Kamke, E.</alert>, in Hagen i. W. <xref ref="kamke-1921" text="custom">Verallgemeinerungen des Waring-Hilbertschen Satzes</xref></cell>
+            <cell>85</cell>
+        </row>
+        <row>
+            <cell><alert>Koschmieder, L.</alert>, in Breslau. <xref ref="koschmieder-1921" text="custom">Beweis des kubischen Reziprozitätsgesetzes mit Hilfe der elliptischen Funktionen</xref></cell>
+            <cell>280</cell>
+        </row>
+        <row>
+            <cell><alert>von Ludwig, B.</alert>, in Berlin. <xref ref="ludwig-1921" text="custom">Ein neues Fundamentalsystem für symmetrische Funktionen</xref></cell>
+            <cell>67</cell>
+        </row>
+        <row>
+            <cell><alert>Noether, E.</alert>, in Göttingen. <xref ref="noether-1921-2" text="custom">Idealtheorie in Ringbereichen</xref></cell>
+            <cell>24</cell>
+        </row>
+        <row>
+            <cell><alert>Noether, M.</alert>, in Erlangen. <xref ref="noether-1921" text="custom">Hieronymus Georg Zeuthen</xref></cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell><alert>Pál, J.</alert>, in Györ (Ungarn). <xref ref="pal-1921" text="custom">Ein Minimumproblem für Ovale</xref></cell>
+            <cell>311</cell>
+        </row>
+        <row>
+            <cell><alert>Perron, O.</alert>, in Heidelberg. <xref ref="perron-1921" text="custom">Über diophantische Approximationen</xref></cell>
+            <cell>77</cell>
+        </row>
+        <row>
+            <cell><alert>Radon, J.</alert>, in Hamburg. <xref ref="radon-1921" text="custom">Mengen konvexer Körper, die einen gemeinsamen Punkt enthalten</xref></cell>
+            <cell>113</cell>
+        </row>
+        <row>
+            <cell><alert>Reidemeister, K.</alert>, in Hamburg. <xref ref="reidemeister-1921" text="custom">Über die singulären Randpunkte eines konvexen Körpers</xref></cell>
+            <cell>116</cell>
+        </row>
+        <row>
+            <cell><alert>Reinhardt, K.</alert>, in Frankfurt a. M. <xref ref="reinhardt-1921" text="custom">Über Abbildungen durch analytische Funktionen zweier Veränderlicher</xref></cell>
+            <cell>211</cell>
+        </row>
+        <row>
+            <cell><alert>Schoenflies, A.</alert>, in Frankfurt a. M. <xref ref="schoenflies-1921" text="custom">Zur Axiomatik der Mengenlehre</xref></cell>
+            <cell>173</cell>
+        </row>
+        <row>
+            <cell><alert>Schur, A.</alert>, in Münster i. W. <xref ref="schur-1921" text="custom">Über die Schwarzsche Extremaleigenschaft des Kreises unter den Kurven konstanter Krümmung</xref></cell>
+            <cell>143</cell>
+        </row>
+        <row>
+            <cell><alert>Windau, W.</alert>, in Bockhorst. <xref ref="windau-1921" text="custom">Über lineare Differentialgleichungen vierter Ordnung mit Singularitäten und die dazugehörigen Darstellungen willkürlicher Funktionen</xref></cell>
+            <cell>256</cell>
+        </row>
+    </tabular>
 </preface>
