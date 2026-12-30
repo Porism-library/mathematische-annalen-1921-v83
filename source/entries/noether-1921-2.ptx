@@ -1,8 +1,1422 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="noether-1921-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Idealtheorie in Ringbereichen</title>
+    <!-- Byline as printed: "Von Emmy Noether in Göttingen." -->
     <author>Emmy Noether</author>
-    <p>
-        Not yet transcribed (printed pages 24-66).
+
+    <introduction>
+    <!-- page 24 (PDF 30) -->
+    <!-- The article's own table of contents, set as a titled list: an introduction holds no paragraphs. -->
+    <list xml:id="noether-1921-2-inhaltsverzeichnis">
+        <title>Inhaltsverzeichnis</title>
+            <ul marker="">
+                <li><xref ref="noether-1921-2-einleitung" text="custom">Einleitung.</xref></li>
+                <!-- The page shows "Endl·chkeitsbedingung" with a broken letter; read as "Endlichkeitsbedingung". -->
+                <li>§ 1. <xref ref="noether-1921-2-section-1" text="custom">Ringbereich, Ideal, Endlichkeitsbedingung.</xref></li>
+                <li>§ 2. <xref ref="noether-1921-2-section-2" text="custom">Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen Idealen.</xref></li>
+                <li>§ 3. <xref ref="noether-1921-2-section-3" text="custom">Anzahlgleichheit der Komponenten bei zwei verschiedenen Zerlegungen in irreduzible Ideale.</xref></li>
+                <li>§ 4. <xref ref="noether-1921-2-section-4" text="custom">Primäre Ideale. Eindeutigkeit der zugehörigen Primideale bei zwei verschiedenen Zerlegungen in irreduzible Ideale.</xref></li>
+                <li>§ 5. <xref ref="noether-1921-2-section-5" text="custom">Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von größten primären Idealen. Eindeutigkeit der zugehörigen Primideale.</xref></li>
+                <li>§ 6. <xref ref="noether-1921-2-section-6" text="custom">Eindeutige Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von relativprim-irreduziblen Idealen.</xref></li>
+                <!-- The page prints "§ 7" without the period of the other lines. -->
+                <li>§ 7 <xref ref="noether-1921-2-section-7" text="custom">Eindeutigkeit der isolierten Ideale.</xref></li>
+                <li>§ 8. <xref ref="noether-1921-2-section-8" text="custom">Eindeutige Darstellung eines Ideals als Produkt von teilerfremd-irreduziblen Idealen.</xref></li>
+                <li>§ 9. <xref ref="noether-1921-2-section-9" text="custom">Ausdehnung der Untersuchung auf Moduln. Anzahlgleichheit der Komponenten bei Zerlegungen in irreduzible Moduln.</xref></li>
+                <li>§ 10. <xref ref="noether-1921-2-section-10" text="custom">Spezialfall des Polynombereiches.</xref></li>
+                <li>§ 11. <xref ref="noether-1921-2-section-11" text="custom">Beispiele aus der Zahlentheorie und der Theorie der Differentialausdrücke.</xref></li>
+                <li>§ 12. <xref ref="noether-1921-2-section-12" text="custom">Beispiel aus der Elementarteilertheorie.</xref></li>
+            </ul>
+    </list>
+
+    <!-- page 25 (PDF 31) -->
+    <!-- The heading "Einleitung." (centred on the page) is a paragraph: the Einleitung is unnumbered, -->
+    <!-- so it cannot be a section before § 1, and an introduction holds no titled paragraphs. -->
+    <p xml:id="noether-1921-2-einleitung">
+        <alert>Einleitung.</alert>
     </p>
+        <p>
+            Den Inhalt der vorliegenden Arbeit bildet die <em>Übertragung der Zerlegungssätze der ganzen rationalen Zahlen, bzw. der Ideale in algebraischen Zahlkörpern, auf Ideale in beliebigen Integritäts-, allgemeiner Ringbereichen.</em> Zum Verständnis dieser Übertragung seien vorerst für die ganzen rationalen Zahlen die Zerlegungssätze etwas abweichend von der üblichen Formulierung angegeben.
+        </p>
+        <p>
+            Faßt man in
+            <md>
+                <mrow>a = p_1^{\rho_1} p_2^{\rho_2} \cdots p_\sigma^{\rho_\sigma} = q_1 q_2 \cdots q_\sigma</mrow>
+            </md>
+            die Primzahlpotenzen <m>q_i</m> als Komponenten der Zerlegung auf, so kommen diesen Komponenten die folgenden charakteristischen Eigenschaften zu:
+        </p>
+        <p>
+            1. Sie sind <term>paarweise teilerfremd</term>; aber kein <m>q</m> ist als Produkt paarweise teilerfremder Zahlen darstellbar, also besteht in diesem Sinne Irreduzibilität. Aus der paarweisen Teilerfremdheit folgt noch, daß das Produkt <m>q_1 \cdots q_\sigma</m> gleich dem kleinsten gemeinsamen Vielfachen <m>[q_1 \cdots q_\sigma]</m> wird.
+        </p>
+        <p>
+            2. Je zwei der Komponenten, <m>q_i</m> und <m>q_k</m>, sind <term>relativprim</term>; d. h. ist <m>b \cdot q_i</m> durch <m>q_k</m> teilbar, so ist <m>b</m> durch <m>q_k</m> teilbar. Auch in diesem Sinne besteht Irreduzibilität.
+        </p>
+        <p>
+            3. Jedes <m>q</m> ist <term>primär</term>; d. h. ist ein Produkt <m>b \cdot c</m> durch <m>q</m> teilbar, aber <m>b</m> nicht teilbar, so ist eine Potenz<!-- Original: footnote 1 --><fn xml:id="noether-1921-2-fn-1">Ist diese Potenz stets die erste, so handelt es sich bekanntlich um Primzahlen.</fn> von <m>c</m> teilbar. Die Darstellung ist ferner eine solche durch <term>größte primäre Komponenten</term>, da das Produkt zweier verschiedener <m>q</m> nicht mehr primär ist. Auch in bezug auf die Zerlegung in größte primäre Komponenten sind die <m>q</m> irreduzibel.
+        </p>
+        <p>
+            4. Jedes <m>q</m> ist <term>irreduzibel</term> in dem Sinne, daß es sich nicht als kleinstes gemeinsames Vielfaches von zwei echten Teilern darstellen läßt.
+        </p>
+        <p>
+            Der Zusammenhang dieser primären Zahlen <m>q</m> mit den Primzahlen <m>p</m> besteht darin, daß es zu jedem <m>q</m> ein und (vom Vorzeichen abgesehen) nur ein <m>p</m> gibt, das Teiler von <m>q</m> ist und von dem eine Potenz durch <m>q</m> teilbar ist: die <term>zugehörige Primzahl</term>. Ist <m>p^\rho</m> die niedrigste derartige Potenz <mdash/> <m>\rho</m> der <term>Exponent</term> von <m>q</m> <mdash/>, so wird hier insbesondere <m>p^\rho</m> gleich <m>q</m>. Der <em>Eindeutigkeitssatz</em> läßt sich nun so aussprechen:
+        </p>
+    <!-- Original: unnumbered statement set in italic, PDF 31 -->
+    <theorem xml:id="noether-1921-2-eindeutigkeitssatz-zahlen">
+        <statement>
+            <p>
+                Bei zwei verschiedenen Zerlegungen einer ganzen rationalen Zahl in die irreduziblen, größten primären Komponenten <m>q</m> stimmen die Anzahl der Komponenten, die zugehörigen Primzahlen (bis auf das Vorzeichen) und die Exponenten überein. Wegen <m>p^\rho = q</m> folgt hieraus auch das Übereinstimmen der <m>q</m> selbst (bis auf das Vorzeichen).
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 26 (PDF 32) -->
+        <p>
+            Die durch das Vorzeichen gegebene Unbestimmtheit wird bekanntlich aufgehoben, wenn man statt der Zahlen die aus ihnen abgeleiteten Ideale (alle durch <m>a</m> teilbaren Zahlen) betrachtet; dann gilt die Formulierung genau so für die eindeutige Zerlegung der Ideale der (endlichen) algebraischen Zahlkörper in Primidealpotenzen.
+        </p>
+        <p>
+            Im folgenden wird nun (<xref ref="noether-1921-2-section-1" text="custom">§ 1</xref>) ein allgemeiner Ringbereich zugrunde gelegt, der nur der <term>Endlichkeitsbedingung</term> genügen muß, daß jedes Ideal des Bereichs eine endliche Idealbasis besitzt. Ohne eine solche Endlichkeitsbedingung brauchten nämlich keine irreduziblen und Prim-Ideale zu existieren, wie der Bereich <em>aller</em> ganzen algebraischen Zahlen zeigt, in dem es keine Zerlegung in Primideale gibt.
+        </p>
+        <p>
+            Es zeigt sich, daß <mdash/> entsprechend den vier charakteristischen Eigenschaften der Komponenten <m>q</m> <mdash/> im allgemeinen <em>vier getrennte Zerlegungen existieren, die jeweils durch Unterspaltung auseinander hervorgehen</em>. Dabei handelt es sich bei der Zerlegung in teilerfremd-irreduzible Ideale um eine Produktdarstellung, bei den übrigen drei Zerlegungen um eine reduzierte (<xref ref="noether-1921-2-section-2" text="custom">§ 2</xref>) Darstellung als kleinstes gemeinsames Vielfaches. Auch der Zusammenhang zwischen primärem Ideal <mdash/> auch die irreduziblen Ideale sind primär <mdash/> und zugehörigem Primideal bleibt erhalten: Zu jedem primären Ideal <m>\mathfrak{Q}</m> ist eindeutig ein zugehöriges Primideal <m>\mathfrak{P}</m> bestimmt, das Teiler von <m>\mathfrak{Q}</m> ist, und von dem eine Potenz durch <m>\mathfrak{Q}</m> teilbar wird. Ist <m>\mathfrak{P}^\rho</m> die niedrigste derartige Potenz <mdash/> <m>\rho</m> der Exponent von <m>\mathfrak{Q}</m> <mdash/>, so braucht aber hier <m>\mathfrak{P}^\rho</m> nicht mit <m>\mathfrak{Q}</m> übereinzustimmen. Der <em>Eindeutigkeitssatz</em> spricht sich nun so aus:
+        </p>
+    <!-- Original: unnumbered statement set in italic (the numerals 1, 2, 3, 4 upright), PDF 32 -->
+    <theorem xml:id="noether-1921-2-eindeutigkeitssatz-ideale">
+        <statement>
+            <p>
+                Die Zerlegungen 1 und 2 sind eindeutig; bei zwei verschiedenen Zerlegungen 3 oder 4 stimmen die Anzahl der Komponenten und die zugehörigen Primideale überein<!-- Original: footnote 2 --><fn xml:id="noether-1921-2-fn-2">Vermutlich gilt darüber hinaus auch das Übereinstimmen der Exponenten, und noch allgemeiner die Isomorphie entsprechender Komponenten.</fn>; die unter den Komponenten auftretenden isolierten Ideale (<xref ref="noether-1921-2-section-7" text="custom">§ 7</xref>) sind eindeutig bestimmt.
+            </p>
+        </statement>
+    </theorem>
+        <p>
+            Zum Beweise der Zerlegungssätze wird aus der Endlichkeitsbedingung der zuerst von Dedekind für endliche Zahlenmoduln ausgesprochene <q>Satz von der endlichen Kette</q> gefolgert und daraus die Darstellung 4 eines jeden Ideals als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen Idealen abgeleitet. Durch Umformung des Begriffs der Reduzibilität einer Komponente ergibt sich daraus der grundlegende <em>Eindeutigkeitssatz für die Zerlegung 4 in irreduzible Ideale.</em> Durch Zusammenfassen von je endlich vielen Komponenten wird zu den übrigen Zerlegungen aufgestiegen, deren Eindeutigkeitssätze sich als Folge von Eindeutigkeitssatz 4 ergeben.
+        </p>
+        <!-- page 27 (PDF 33) -->
+        <p>
+            Schließlich wird gezeigt (<xref ref="noether-1921-2-section-9" text="custom">§ 9</xref>), daß die Darstellung durch endlich viele <em>irreduzible</em> Komponenten auch unter geringeren Voraussetzungen statthat; die Kommutativität des Ringbereiches ist nicht erforderlich, und es genügt, an Stelle eines Ideals einen Modul in bezug auf den Bereich zu betrachten. In diesem allgemeineren Fall gilt noch die <em>Anzahlgleichheit der Komponenten</em> bei zwei verschiedenen Zerlegungen, während die Begriffe prim und primär an Kommutativität und Idealbegriff gebunden sind; dagegen bleibt der Begriff teilerfremd bei Idealen in nichtkommutativen Bereichen erhalten.
+        </p>
+        <p>
+            Der einfachste Ringbereich, für den tatsächlich die vier getrennten Zerlegungen auftreten, ist der Bereich aller Polynome von <m>n</m> Variablen mit beliebigen komplexen Koeffizienten. Die einzelnen Zerlegungen lassen sich hier irrational durch das Verhalten der algebraischen Gebilde deuten, und der Eindeutigkeitssatz für die zugehörigen Primideale entspricht dem Fundamentalsatz der Eliminationstheorie von der eindeutigen Zerlegbarkeit der algebraischen Gebilde in irreduzible. Weitere Beispiele sind gegeben durch alle endlichen Integritätsbereiche aus Polynomen (<xref ref="noether-1921-2-section-10" text="custom">§ 10</xref>). Aber auch der einfache Bereich aller geraden Zahlen, allgemeiner aller durch eine feste Zahl teilbaren Zahlen, bietet schon ein Beispiel von teilweise getrennten Zerlegungen (<xref ref="noether-1921-2-section-11" text="custom">§ 11</xref>). Ein Beispiel der Idealtheorie in nichtkommutativen Bereichen liefert die Elementarteilertheorie (<xref ref="noether-1921-2-section-12" text="custom">§ 12</xref>), wo eindeutige Zerlegung in irreduzible Ideale, bzw. Klassen besteht. Diese irreduziblen Klassen charakterisieren vollständig die irreduziblen Bestandteile der Elementarteiler, können vielleicht für Bereiche, wo die gewöhnliche Elementarteilertheorie versagt, als deren Äquivalent angesehen werden.
+        </p>
+        <p>
+            Über die vorhandene Literatur ist das Folgende zu bemerken: Die Zerlegung in <em>größte primäre Ideale</em> ist für den Polynombereich mit beliebigen komplexen bzw. ganzzahligen Koeffizienten von Lasker gegeben, von Macaulay in einzelnen Punkten weitergeführt<!-- Original: footnote 3 --><fn xml:id="noether-1921-2-fn-3">E. Lasker, <articletitle>Zur Theorie der Moduln und Ideale</articletitle>. <pubtitle>Math. Ann.</pubtitle> 60 (1905), S. 20, Satz VII und XIII. <mdash/> F. S. Macaulay, <articletitle>On the Resolution of a given Modular System into Primary Systems including some Properties of Hilbert Numbers</articletitle>. <pubtitle>Math. Ann.</pubtitle> 74 (1913), S. 66.</fn>. Beide stützen sich auf die Eliminationstheorie, benutzen also die Tatsache, daß ein Polynom sich eindeutig als Produkt von irreduziblen Polynomen darstellen läßt. Tatsächlich sind die Zerlegungssätze für Ideale von dieser Voraussetzung unabhängig, wie die Idealtheorie in algebraischen Zahlkörpern vermuten läßt und wie die vorliegende Arbeit zeigt. Auch das primäre Ideal ist bei Lasker und Macaulay unter Zugrundelegung von Begriffen aus der Eliminationstheorie definiert.
+        </p>
+        <p>
+            Die Zerlegung in <em>irreduzible</em> Ideale und die in <em>relativprim-irreduzible</em>
+            <!-- page 28 (PDF 34) -->
+            scheint in der Literatur auch für den Polynombereich nicht bemerkt; nur bei Macaulay findet sich eine Bemerkung über die Eindeutigkeit der isolierten primären Ideale.
+        </p>
+        <p>
+            Die Zerlegung in <em>teilerfremd-irreduzible</em> Ideale ist für den Polynombereich von Schmeidler<!-- Original: footnote 4 --><fn xml:id="noether-1921-2-fn-4">W. Schmeidler, <articletitle>Über Moduln und Gruppen hyperkomplexer Größen</articletitle>. <pubtitle>Math. Zeitschr.</pubtitle> 3 (1919), S. 29.</fn> gegeben, unter Benutzung der Eliminationstheorie für den Endlichkeitsnachweis. Doch ist hier der Eindeutigkeitssatz nur für Klassen von Idealen, nicht für die Ideale selbst ausgesprochen. Dieser letztere Eindeutigkeitssatz findet sich in einer gemeinsamen Arbeit<!-- Original: footnote 5 --><fn xml:id="noether-1921-2-fn-5">E. Noether-W. Schmeidler, <articletitle>Moduln in nichtkommutativen Bereichen, insbesondere aus Differential- und Differenzenausdrücken</articletitle>. <pubtitle>Math. Zeitschr.</pubtitle> 8 (1920), S. 1.</fn>, wo es sich um Ideale in nichtkommutativen Polynombereichen handelt. Hier wird nur von der endlichen Idealbasis Gebrauch gemacht, Sätze und Methoden bleiben also für allgemeine Ringbereiche bestehen, lassen sich durch die vorliegende Arbeit in bezug auf die Anzahlgleichheit verschärfen (<xref ref="noether-1921-2-section-11" text="custom">§ 11</xref>). Die vorliegenden Untersuchungen stellen eine starke Verallgemeinerung und Weiterentwicklung der diesen beiden Arbeiten zugrunde liegenden Begriffsbildungen dar. Das Wesentliche der beiden Arbeiten ist der Übergang von der Darstellung als kleinstes gemeinsames Vielfaches zu einer additiven Zerlegung des Systems der Restklassen. Hier wird der einfacheren Darstellung halber wieder beim kleinsten gemeinsamen Vielfachen geblieben; der additiven Zerlegung entspricht dann die Umformung des Begriffs der Reduzibilität in eine Eigenschaft des Komplements (<xref ref="noether-1921-2-section-3" text="custom">§ 3</xref>). Doch lassen sich nach Überlegungen, die wesentlich denen der gemeinsamen Arbeit entsprechen, alle angegebenen Sätze auch als additive Zerlegungssätze für das System der Restklassen und gewisser Teilsysteme auffassen. Dieses System der Restklassen bildet einen Ring von gleicher Allgemeinheit wie der ursprünglich zugrunde gelegte; es kann nämlich jeder Ring aufgefaßt werden als System der Restklassen desjenigen Ideals, das der Gesamtheit der identischen Relationen zwischen den Ringelementen entspricht; oder auch einem Teilsystem dieser Relationen, indem man die übrigen Relationen auch im Bereich als erfüllt annimmt.
+        </p>
+        <p>
+            Diese Bemerkung gibt auch die Einordnung der Arbeiten von Fraenkel<!-- Original: footnote 6 --><fn xml:id="noether-1921-2-fn-6">A. Fraenkel, <articletitle>Über die Teiler der Null und die Zerlegung von Ringen</articletitle>. <pubtitle>J. f. M.</pubtitle> 145 (1914), S. 139. <articletitle>Über gewisse Teilbereiche und Erweiterungen von Ringen</articletitle>. Habilitationsschrift, Leipzig, Teubner, 1916. <articletitle>Über einfache Erweiterungen zerlegbarer Ringe</articletitle>. <pubtitle>J. f. M.</pubtitle> 151 (1920), S. 121.</fn>. Fraenkel betrachtet additive Zerlegungen von Ringen, die solchen einschränkenden Bedingungen unterworfen werden (Existenz regulärer Elemente, Division durch diese, Zerlegbarkeitsbedingung), daß für das ent<!-- page 29 (PDF 35) -->sprechende Ideal die vier Zerlegungen zusammenfallen. Wegen dieses Zusammenfallens bedeutet auch seine Endlichkeitsbedingung, daß das Ideal nur endlich viele echte Teiler besitzen soll <mdash/> von der übrigens teilweise abgesehen wird <mdash/>, keine stärkere Einschränkung als unsere. Der Ausgangspunkt Fraenkels ist durch die andersartigen, im wesentlichen algebraischen Ziele seiner Arbeiten bedingt; durch algebraische Erweiterung gelangt er dann zu allgemeineren Ringen mit weniger einschränkenden Bedingungen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="noether-1921-2-section-1">
+        <title>Ringbereich, Ideal, Endlichkeitsbedingung</title>
+        <paragraphs xml:id="noether-1921-2-section-1-part-1">
+            <title>1</title>
+            <p>
+                Der zugrunde gelegte Bereich <m>\Sigma</m> sei ein (kommutativer) <term>Ring</term> in abstrakter Definition<!-- Original: footnote 7 --><fn xml:id="noether-1921-2-fn-7">Die Definition ist der Fraenkelschen Habilitationsschrift entnommen, unter Weglassung dessen einschränkender Bedingungen 6, I und II; dafür mußte das kommutative Gesetz der Addition mit aufgenommen werden. Es handelt sich also um die den Körper definierenden Gesetze unter Weglassung der Umkehrbarkeit der Multiplikation.</fn>; d. h. <m>\Sigma</m> bestehe aus einem System von Elementen <m>a, b, c, \ldots, f, g, h, \ldots</m>, in dem eine den üblichen Bedingungen genügende Relation als <term>Gleichheit</term> definiert ist; und in dem durch zwei Operationen (Verknüpfungsarten), <term>Addition</term> und <term>Multiplikation</term>, aus je zwei Ringelementen <m>a</m> und <m>b</m> stets eindeutig je ein drittes als Summe <m>a + b</m> und als Produkt <m>a \cdot b</m> gewonnen wird. Der Ring und die sonst ganz willkürlichen Operationen müssen dabei den folgenden Gesetzen genügen:
+                <ol marker="1.">
+                    <li><em>Dem assoziativen Gesetz der Addition</em>: <m>(a+b)+c = a+(b+c)</m>.</li>
+                    <li><em>Dem kommutativen Gesetz der Addition</em>: <m>a + b = b + a</m>.</li>
+                    <li><em>Dem assoziativen Gesetz der Multiplikation</em>: <m>(a \cdot b) \cdot c = a \cdot (b \cdot c)</m>.</li>
+                    <li><em>Dem kommutativen Gesetz der Multiplikation</em>: <m>a \cdot b = b \cdot a</m>.</li>
+                    <li><em>Dem distributiven Gesetz</em>: <m>a \cdot (b + c) = a \cdot b + a \cdot c</m>.</li>
+                    <li><em>Dem Gesetz der unbeschränkten und eindeutigen Subtraktion.</em> Es gibt in <m>\Sigma</m> ein einziges Element <m>x</m>, das die Gleichung <m>a + x = b</m> befriedigt. (Man bezeichnet <m>x = b - a</m>.)</li>
+                </ol>
+            </p>
+            <p>
+                Aus diesen Eigenschaften folgt die Existenz der Null; ein Ring braucht aber keine Einheit zu besitzen; und es kann das Produkt zweier Elemente verschwinden, ohne daß ein Faktor verschwindet. Ringe, für die aus dem Verschwinden eines Produktes stets das Verschwinden eines Faktors folgt, und die außerdem eine Einheit besitzen, werden als <term>eigentliche Integritätsbereiche</term> bezeichnet. Für die endliche Summe <m>a + a \ldots + a</m> führen wir die übliche abkürzende Bezeichnung <m>na</m> ein, wobei die ganzen Zahlen <m>n</m> lediglich als abkürzende Zeichen, nicht als Ringelemente zu betrachten sind, und durch <m>a = 1 \cdot a</m>, <m>na + a = (n+1)a</m> rekurrierend<!-- The middle letters of "rekurrierend" are broken on the page ("rek··rierend"). --> definiert sind.
+            </p>
+        </paragraphs>
+        <!-- page 30 (PDF 36) -->
+        <paragraphs xml:id="noether-1921-2-section-1-part-2">
+            <title>2</title>
+            <p>
+                Unter einem <term>Ideal</term> <m>\mathfrak{M}</m><!-- Original: footnote 8 --><fn xml:id="noether-1921-2-fn-8">Ideale werden mit großen deutschen Buchstaben bezeichnet. <m>\mathfrak{M}</m> soll an das Beispiel des gewöhnlich als <q>Modul</q> oder Formenmodul bezeichneten Ideals aus Polynomen erinnern. Übrigens benutzen die §§ <xref ref="noether-1921-2-section-1" text="custom">1</xref><ndash/><xref ref="noether-1921-2-section-3" text="custom">3</xref> nur die Modul- und nicht die Idealeigenschaft; vgl. dazu <xref ref="noether-1921-2-section-9" text="custom">§ 9</xref>.</fn> in <m>\Sigma</m> werde ein System von Elementen aus <m>\Sigma</m> verstanden, das den beiden Bedingungen genügt:
+            </p>
+            <p>
+                1. <em><m>\mathfrak{M}</m> enthält neben <m>f</m> auch <m>a \cdot f</m>, wo <m>a</m> ein beliebiges Element aus <m>\Sigma</m> ist.</em>
+            </p>
+            <p>
+                2. <em><m>\mathfrak{M}</m> enthält neben <m>f</m> und <m>g</m> auch die Differenz <m>f - g</m></em>; also neben <m>f</m> auch <m>nf</m> für jede ganze Zahl <m>n</m>.
+            </p>
+            <p>
+                Ist <m>f</m> Element von <m>\mathfrak{M}</m>, so drücken wir das wie üblich durch <m>f \equiv 0\,(\mathfrak{M})</m> aus; und sagen, <term><m>f</m> ist durch <m>\mathfrak{M}</m> teilbar</term>. Ist jedes Element von <m>\mathfrak{N}</m> zugleich Element von <m>\mathfrak{M}</m>, also teilbar durch <m>\mathfrak{M}</m>, so sagen wir: <term><m>\mathfrak{N}</m> ist durch <m>\mathfrak{M}</m> teilbar</term>; in Zeichen: <m>\mathfrak{N} \equiv 0\,(\mathfrak{M})</m>. <m>\mathfrak{M}</m> heißt <term>echter Teiler</term> von <m>\mathfrak{N}</m>, wenn es von <m>\mathfrak{N}</m> verschiedene Elemente enthält, also nicht umgekehrt durch <m>\mathfrak{N}</m> teilbar ist. Aus <m>\mathfrak{N} \equiv 0\,(\mathfrak{M})</m>; <m>\mathfrak{M} \equiv 0\,(\mathfrak{N})</m> folgt <m>\mathfrak{N} = \mathfrak{M}</m>.
+            </p>
+            <p>
+                Auch die übrigen bekannten Begriffe bleiben wörtlich erhalten. Unter dem <term>größten gemeinsamen Teiler</term> zweier Ideale <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> <mdash/> <m>\mathfrak{D} = (\mathfrak{A}, \mathfrak{B})</m> <mdash/> verstehen wir die Gesamtheit der Elemente, die sich in der Form <m>a + b</m> darstellen lassen, wo <m>a</m> alle Elemente aus <m>\mathfrak{A}</m>, <m>b</m> alle aus <m>\mathfrak{B}</m> durchläuft; <m>\mathfrak{D}</m> wird wieder ein Ideal. Ebenso ist der größte gemeinsame Teiler von unendlich vielen Idealen <mdash/> <m>\mathfrak{D} = (\mathfrak{A}_1, \mathfrak{A}_2, \ldots, \mathfrak{A}_\nu, \ldots)</m> <mdash/> definiert als Gesamtheit der Elemente <m>d</m>, die sich darstellen lassen als Summe der Elemente von jeweils endlich vielen Idealen: <m>d = a_{i_1} + a_{i_2} + \cdots + a_{i_n}</m>; auch hier wird <m>\mathfrak{D}</m> wieder ein Ideal.
+            </p>
+            <p>
+                Enthält das Ideal <m>\mathfrak{M}</m> insbesondere eine endliche Anzahl von Elementen <m>f_1, f_2, \ldots, f_\rho</m> derart, daß
+                <md>
+                    <mrow>\mathfrak{M} = (f_1 \ldots f_\rho); \quad \text{d. h.} \quad f = a_1 f_1 + \cdots + a_\rho f_\rho + n_1 f_1 + \cdots + n_\rho f_\rho</mrow>
+                </md>
+                wird für jedes <m>f \equiv 0\,(\mathfrak{M})</m>, wobei die <m>a_i</m> Größen des <em>Ringbereiches</em>, die <m>n_i</m> ganze Zahlen sind, so wird <m>\mathfrak{M}</m> als <term>endliches Ideal</term> bezeichnet; <m>f_1, \ldots, f_\rho</m> als eine <term>Idealbasis</term>.
+            </p>
+            <p>
+                Wir legen nun im folgenden nur <em>solche Ringe <m>\Sigma</m> zugrunde, die die</em> <term>Endlichkeitsbedingung</term> <em>erfüllen: Jedes Ideal in <m>\Sigma</m> ist ein endliches, besitzt also eine Idealbasis.</em>
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="noether-1921-2-section-1-part-3">
+            <title>3</title>
+            <p>
+                Aus der Endlichkeitsbedingung folgt direkt der allen folgenden Überlegungen zugrunde liegende
+            </p>
+        </paragraphs>
+        <!-- Original: Satz I (Satz von der endlichen Kette) -->
+        <theorem xml:id="noether-1921-2-satz-1">
+            <title>I</title>
+            <statement>
+                <!-- The name "(Satz von der endlichen Kette)" and its footnote follow "Satz I" in the heading; -->
+                <!-- the title holds only the numeral, so the name opens the statement. -->
+                <p>
+                    (<em>Satz von der endlichen Kette</em>)<!-- Original: footnote 9 --><fn xml:id="noether-1921-2-fn-9">Zuerst ausgesprochen für Zahlenmoduln von Dedekind: <pubtitle>Zahlentheorie</pubtitle>, Suppl. XI, § 172, Satz VIII (4. Auflage); unser Beweis und die Bezeichnung <q>Kette</q> ist von dort übernommen. Für Ideale aus Polynomen bei Lasker, a. a. O. S. 56 (Hilfssatz). Der Satz findet aber in beiden Fällen nur vereinzelte Anwendung. Unsere Anwendungen beruhen durchweg auf dem <em>Auswahlpostulat</em>.</fn><fn xml:id="noether-1921-2-corrected-1">The original prints <q>Anwenwendungen</q>, an apparent typo.</fn>: Ist <m>\mathfrak{M}, \mathfrak{M}_1, \mathfrak{M}_2, \ldots, \mathfrak{M}_\nu, \ldots</m>
+                    <!-- page 31 (PDF 37) -->
+                    ein abzählbar unendliches System von Idealen in <m>\Sigma</m>, von denen jedes durch das folgende teilbar ist, so sind von einem endlichen Index <m>n</m> an alle Ideale identisch, <m>\mathfrak{M}_n = \mathfrak{M}_{n+1} = \ldots</m>. M. a. W.: Bildet <m>\mathfrak{M}, \mathfrak{M}_1, \mathfrak{M}_2, \ldots, \mathfrak{M}_\nu, \ldots</m> eine einfach geordnete Kette von Idealen derart, daß jedes Ideal ein echter Teiler des unmittelbar vorangehenden ist, so bricht die Kette im Endlichen ab.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es sei nämlich <m>\mathfrak{D} = (\mathfrak{M}_1, \mathfrak{M}_2, \ldots, \mathfrak{M}_\nu, \ldots)</m> der größte gemeinsame Teiler des Systems und <m>f_1 \ldots f_k</m> eine infolge der Endlichkeitsbedingung stets existierende Basis von <m>\mathfrak{D}</m>. Dann folgt aus der Teilbarkeitsvoraussetzung, daß jedes Element von <m>\mathfrak{D}</m> zugleich Element eines Ideals der Kette ist; denn aus<fn xml:id="noether-1921-2-corrected-2">The original prints <m>f = g + h_r</m>, an apparent misprint. The next clause writes the same summand as <m>h \equiv 0\,(\mathfrak{M}_s)</m>, and the clauses of the display are separated by commas.</fn>
+            <md>
+                <mrow>f = g + h, \quad g \equiv 0\,(\mathfrak{M}_r), \quad h \equiv 0\,(\mathfrak{M}_s), \quad (r \leqq s)</mrow>
+            </md>
+            folgt <m>g \equiv 0\,(\mathfrak{M}_s)</m> und also <m>f \equiv 0\,(\mathfrak{M}_s)</m>. Entsprechendes gilt, wenn <m>f</m> Summe von mehreren Bestandteilen ist. Es gibt also auch einen endlichen Index <m>n</m>, derart, daß
+            <md>
+                <mrow>f_1 \equiv 0\,(\mathfrak{M}_n); \quad \ldots; \quad f_k \equiv 0\,(\mathfrak{M}_n); \quad \mathfrak{D} = (f_1 \ldots f_k) \equiv 0\,(\mathfrak{M}_n).</mrow>
+            </md>
+            Da umgekehrt <m>\mathfrak{M}_n \equiv 0\,(\mathfrak{D})</m>, so wird <m>\mathfrak{M}_n = \mathfrak{D}</m>; und da weiter
+            <md>
+                <mrow>\mathfrak{M}_{n+i} \equiv 0\,(\mathfrak{D}); \quad \mathfrak{D} = \mathfrak{M}_n \equiv 0\,(\mathfrak{M}_{n+i}),</mrow>
+            </md>
+            so wird auch <m>\mathfrak{M}_{n+i} = \mathfrak{D} = \mathfrak{M}_n</m> für jedes <m>i</m>, womit der Satz bewiesen ist.
+        </p>
+        <p>
+            Es sei bemerkt, daß aus diesem Satz umgekehrt wieder die Existenz der Idealbasis folgt, so daß die <em>Endlichkeitsbedingung auch in dieser basisfreien Form</em> hätte ausgesprochen werden können.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="noether-1921-2-section-2">
+        <title>Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen Idealen</title>
+        <p>
+            Das <term>kleinste gemeinsame Vielfache</term> <m>[\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_k]</m> der Ideale <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_k</m> sei wie üblich definiert als Gesamtheit der Elemente, die sowohl durch <m>\mathfrak{B}_1</m>, wie durch <m>\mathfrak{B}_2, \ldots</m> wie durch <m>\mathfrak{B}_k</m> teilbar sind; in Zeichen:
+            <md>
+                <mrow>\text{aus} \quad f \equiv 0\,(\mathfrak{B}_i), \; (i = 1, 2, \ldots, k), \quad \text{folgt:} \quad f \equiv 0\,([\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_k])</mrow>
+            </md>
+            und umgekehrt. Das kleinste gemeinsame Vielfache wird wieder ein Ideal; die Ideale <m>\mathfrak{B}_i</m> bezeichnen wir auch als <term>Komponenten der Zerlegung</term>.
+        </p>
+        <!-- Original: Definition I -->
+        <definition xml:id="noether-1921-2-definition-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Eine Darstellung <m>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_k]</m> heißt <term>reduzierte Darstellung</term>, wenn kein <m>\mathfrak{B}_i</m> im kleinsten gemeinsamen Vielfachen <m>\mathfrak{A}_i</m> der übrigen Ideale aufgeht, und wenn kein <m>\mathfrak{B}_i</m> sich durch einen echten Teiler ersetzen läßt<!-- Original: footnote 10 --><fn xml:id="noether-1921-2-fn-10">Ein Beispiel einer nicht reduzierten Darstellung ist: <m>(x^2, xy) = [(x), (x^2, xy, y^\lambda)]</m> für jeden Exponenten <m>\lambda \geqq 2</m>; die <m>\lambda = 1</m> entsprechende Darstellung <m>[(x), (x^2, y)]</m> ist eine zugehörige reduzierte. (Diese Darstellung gab mir der im Krieg gefallene K. Hentzelt als einfachstes Beispiel einer nicht eindeutigen Zerlegung in primäre Ideale an.)</fn>. Sind die Bedingungen nur für das Ideal <m>\mathfrak{B}_i</m> erfüllt, so
+                    <!-- page 32 (PDF 38) -->
+                    heißt die Darstellung <term>reduziert in bezug auf <m>\mathfrak{B}_i</m></term>. Das kleinste gemeinsame Vielfache <m>\mathfrak{A}_i = [\mathfrak{B}_1, \ldots, \mathfrak{B}_{i-1}, \mathfrak{B}_{i+1}, \ldots, \mathfrak{B}_k]</m> wird als <term>Komplement</term> von <m>\mathfrak{B}_i</m> bezeichnet. Darstellungen, bei denen nur die erste Bedingung erfüllt ist, heißen <term>kürzeste Darstellungen</term>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Es genügt nun, sich bei der Darstellung eines Ideals als kleinstes gemeinsames Vielfaches auf reduzierte Darstellungen zu beschränken, nach
+        </p>
+        <!-- Original: Hilfssatz I -->
+        <lemma xml:id="noether-1921-2-hilfssatz-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Jede Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von endlich vielen Idealen läßt sich auf mindestens eine Art durch eine reduzierte Darstellung ersetzen; eine solche Darstellung läßt sich insbesondere erreichen durch sukzessive Zerlegung.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Sei nämlich <m>\mathfrak{M} = [\mathfrak{B}_1^* \ldots \mathfrak{B}_l^*]</m> eine beliebige Darstellung von <m>\mathfrak{M}</m>, so lassen wir der Reihe nach diejenigen <m>\mathfrak{B}_i^*</m> fort, die im kleinsten gemeinsamen Vielfachen der stehen gelassenen aufgehen. Da die übrigen Ideale noch <m>\mathfrak{M}</m> ergeben, ist in der so entstehenden Darstellung:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_k] = [\mathfrak{A}_i, \mathfrak{B}_i]</mrow>
+            </md>
+            dann die erste Bedingung erfüllt, sie ist also eine kürzeste Darstellung; und diese Bedingung bleibt erfüllt, wenn man irgendein <m>\mathfrak{B}_i</m> durch einen echten Teiler ersetzt. Die zweite Bedingung aber ist nach dem Satz von der endlichen Kette (<xref ref="noether-1921-2-satz-1" text="custom">Satz I</xref>) stets erfüllbar. Denn sei gesetzt:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{B}_i] = [\mathfrak{A}_i, \mathfrak{B}_i^{(1)}] = \cdots = [\mathfrak{A}_i, \mathfrak{B}_i^{(\nu)}], \ldots,</mrow>
+            </md>
+            wo jedes <m>\mathfrak{B}_i^{(\nu)}</m> ein echter Teiler des unmittelbar vorangehenden ist, so muß nach diesem Satz die Kette <m>\mathfrak{B}_i, \mathfrak{B}_i^{(1)}, \ldots, \mathfrak{B}_i^{(\nu)}, \ldots</m> im Endlichen abbrechen; in der Darstellung: <m>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{B}_i^{(n)}]</m> läßt sich also <m>\mathfrak{B}_i^{(n)}</m> durch seinen echten Teiler ersetzen; und dies gilt a fortiori, wenn man <m>\mathfrak{A}_i</m> durch einen echten Teiler ersetzt. Wendet man also das Verfahren der Reihe nach auf jedes <m>\mathfrak{B}_i</m> an, indem man jeweils das Komplement mit den schon reduzierten <m>\mathfrak{B}</m> bildet, so entsteht eine reduzierte Darstellung<!-- Original: footnote 11 --><fn xml:id="noether-1921-2-fn-11">Daß eine solche durch die gegebene Darstellung nicht eindeutig definiert ist, zeigt das vorige Beispiel. Für <m>(x^2, xy) = [(x), (x^2, xy, y^\lambda)]</m>.<!-- The page prints a full stop here, where a comma would be expected. --> wo <m>\lambda \geqq 2</m>, ist neben <m>[(x), (x^2, y)]</m> auch <m>[(x), (x^2, \mu x + y)]</m> für beliebiges <m>\mu</m> eine reduzierte Darstellung.</fn>.
+        </p>
+        <p>
+            Um eine solche Darstellung sukzessiv zu gewinnen, ist zu zeigen, daß aus den einzelnen reduzierten Darstellungen:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_1, \mathfrak{C}_1], \; \mathfrak{C}_1 = [\mathfrak{B}_2, \mathfrak{C}_2]; \; \ldots, \; \mathfrak{C}_{l-1} = [\mathfrak{B}_l, \mathfrak{C}_l]</mrow>
+            </md>
+            folgt, daß auch die daraus entstehende Darstellung: <m>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_l \mathfrak{C}_l]</m>
+            <!-- page 33 (PDF 39) -->
+            reduziert ist. Dazu genügt es zu zeigen, daß mit den reduzierten Darstellungen:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_\rho \mathfrak{C}]; \quad \mathfrak{C} = [\mathfrak{C}_1, \mathfrak{C}_2] \quad \text{auch} \quad \mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_\rho \mathfrak{C}_1 \mathfrak{C}_2]</mrow>
+            </md>
+            reduziert ist. In der Tat geht hier nach Voraussetzung kein <m>\mathfrak{B}</m> in seinem Komplement auf; wäre dies für ein <m>\mathfrak{C}_i</m> der Fall, so wäre gegen die Voraussetzung in der ersten Darstellung <m>\mathfrak{C}</m> durch einen echten Teiler ersetzbar, da wegen der zweiten reduzierten Darstellung <m>\mathfrak{C}_1</m> und <m>\mathfrak{C}_2</m> echte Teiler von <m>\mathfrak{C}</m> sind; die Darstellung wird also eine kürzeste. Ferner läßt sich nach Voraussetzung kein <m>\mathfrak{B}</m> durch einen echten Teiler ersetzen; wäre dies für ein <m>\mathfrak{C}_i</m> der Fall, so entspräche dies gegen Voraussetzung dem Ersetzen von <m>\mathfrak{C}</m> durch einen echten Teiler, da die Darstellung für <m>\mathfrak{C}</m> reduziert ist. Somit ist der <em>Hilfssatz bewiesen</em>.
+        </p>
+        <!-- Original: Definition II -->
+        <definition xml:id="noether-1921-2-definition-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Ein Ideal <m>\mathfrak{M}</m> heißt <term>reduzibel</term>, wenn es als kleinstes gemeinsames Vielfaches von zwei echten Teilern darstellbar ist; im entgegengesetzten Fall heißt <m>\mathfrak{M}</m> <term>irreduzibel</term>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Wir beweisen jetzt vermöge des <xref ref="noether-1921-2-satz-1" text="custom">Satzes I</xref> von der endlichen Kette unter Benutzung der reduzierten Darstellung
+        </p>
+        <!-- Original: Satz II -->
+        <theorem xml:id="noether-1921-2-satz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Jedes Ideal ist darstellbar als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen Idealen<!-- Original: footnote 12 --><fn xml:id="noether-1921-2-fn-12">Daß eine solche Darstellung im allgemeinen nicht eindeutig ist, zeigt das vorige Beispiel: <m>(x^2, xy) = [(x), (x^2, \mu x + y)]</m>. Die beiden Komponenten sind bei beliebigem <m>\mu</m> irreduzibel. Alle Teiler von <m>(x)</m> sind nämlich von der Form <m>(x, g(y))</m>, wo <m>g(y)</m> ein Polynom in <m>y</m> bedeutet; also hat auch das kleinste gemeinsame Vielfache von zweien diese Form, wird also ein echter Teiler von <m>(x)</m>; <m>(x^2, \mu x + y)</m> besitzt nur den <em>einen</em> Teiler <m>(x, y)</m>, ist also notwendigerweise ebenfalls irreduzibel.</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es ist nämlich ein beliebiges Ideal <m>\mathfrak{M}</m> entweder irreduzibel; dann ist <m>\mathfrak{M} = [\mathfrak{M}]</m> eine Darstellung, wie <xref ref="noether-1921-2-satz-2" text="custom">Satz II</xref> verlangt; oder aber es wird <m>\mathfrak{M} = [\mathfrak{B}_1, \mathfrak{C}_1]</m>, wo <m>\mathfrak{B}_1, \mathfrak{C}_1</m> echte Teiler von <m>\mathfrak{M}</m> sind, und wo die Darstellung nach <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> als reduziert angenommen werden kann. Für <m>\mathfrak{C}_1</m> gilt die gleiche Alternative; entweder es ist irreduzibel oder es gibt eine reduzierte Darstellung: <m>\mathfrak{C}_1 = [\mathfrak{B}_2, \mathfrak{C}_2]</m>.
+        </p>
+        <p>
+            So fortfahrend erhält man die Reihe reduzierter Darstellungen:
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="noether-1921-2-eq-1" number="yes">\mathfrak{M} = [\mathfrak{B}_1, \mathfrak{C}_1]; \; \mathfrak{C}_1 = [\mathfrak{B}_2, \mathfrak{C}_2]; \; \ldots, \; \mathfrak{C}_{\nu-1} = [\mathfrak{B}_\nu, \mathfrak{C}_\nu]; \; \ldots.</mrow>
+            </md>
+        </p>
+        <p>
+            In der Kette <m>\mathfrak{C}_1, \mathfrak{C}_2, \ldots, \mathfrak{C}_\nu, \ldots</m> ist also jeweils <m>\mathfrak{C}_i</m> ein echter Teiler des unmittelbar vorangehenden, und folglich bricht die Kette im Endlichen ab; es gibt einen Index <m>n</m>, so daß <m>\mathfrak{C}_n</m> irreduzibel wird. Nach <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> ist ferner die Darstellung: <m>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_n \mathfrak{C}_n]</m> reduziert; <m>\mathfrak{C}_n</m> kann also nicht in seinem Komplement <m>\mathfrak{A}_n</m> aufgehen, und in der Darstellung: <m>\mathfrak{M} = [\mathfrak{A}_n, \mathfrak{C}_n]</m> ist <m>\mathfrak{C}_n</m> durch keinen echten Teiler ersetzbar. Ersetzt man
+            <!-- page 34 (PDF 40) -->
+            nötigenfalls <m>\mathfrak{A}_n</m> durch einen echten Teiler<!-- Original: footnote 13 --><fn xml:id="noether-1921-2-fn-13">Tatsächlich ist die Darstellung auch in bezug auf <m>\mathfrak{A}_n</m> reduziert, wie in <xref ref="noether-1921-2-section-3" text="custom">§ 3</xref> (<xref ref="noether-1921-2-hilfssatz-4" text="custom">Hilfssatz IV</xref>) als Umkehrung von <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> gezeigt werden wird.</fn>, so daß die Darstellung reduziert wird, so ist damit gezeigt, daß jedes <em>reduzible Ideal eine reduzierte Darstellung als kleinstes gemeinsames Vielfaches eines irreduziblen und eines dazu komplementären Ideals zuläßt</em>. In der Reihe <xref ref="noether-1921-2-eq-1"/> können also ohne Beschränkung der Allgemeinheit alle <m>\mathfrak{B}_i</m> als irreduzibel angenommen werden; die Wiederholung der obigen Schlußweise ergibt die Existenz eines irreduziblen <m>\mathfrak{C}_n</m>, womit <em>Satz</em> <xref ref="noether-1921-2-satz-2" text="custom">II</xref> <em>bewiesen ist</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="noether-1921-2-section-3">
+        <title>Anzahlgleichheit der Komponenten bei zwei verschiedenen Zerlegungen in irreduzible Ideale</title>
+        <p>
+            Zum Beweise der Anzahlgleichheit ist vorerst die Reduzibilität bzw. Irreduzibilität eines Ideals durch Eigenschaften seines Komplementes auszudrücken nach
+        </p>
+        <!-- Original: Satz III -->
+        <theorem xml:id="noether-1921-2-satz-3">
+            <title>III</title>
+            <statement>
+                <!-- Footnote 14 is on the heading "Satz III" in the original; a title holds no footnote, so it opens the statement. -->
+                <p>
+                    <!-- Original: footnote 14 --><fn xml:id="noether-1921-2-fn-14"><xref ref="noether-1921-2-satz-3" text="custom">Satz III</xref> entspricht dem Übergang von den Moduln zu den Restgruppen in den Arbeiten von Schmeidler und Noether-Schmeidler (vgl. die <xref ref="noether-1921-2-einleitung" text="custom">Einleitung</xref>). Es entspricht <m>\mathfrak{A}</m> der Restgruppe, <m>\mathfrak{N}_1</m> und <m>\mathfrak{N}_2</m> den Untergruppen, in welche die Restgruppe zerlegt wird.</fn>Die kürzeste Darstellung <m>\mathfrak{M} = [\mathfrak{A}, \mathfrak{C}]</m> sei reduziert in bezug auf <m>\mathfrak{C}</m>. Dann ist die notwendige und hinreichende Bedingung dafür, daß <m>\mathfrak{C}</m> reduzibel ist, die Existenz von zwei Idealen <m>\mathfrak{N}_1</m> und <m>\mathfrak{N}_2</m>, die echte Teiler von <m>\mathfrak{M}</m> sind, derart, daß
+                    <md>
+                        <!-- Original: (2) -->
+                        <mrow xml:id="noether-1921-2-eq-2" number="yes">\mathfrak{N}_1 \equiv 0\,(\mathfrak{A}); \quad \mathfrak{N}_2 \equiv 0\,(\mathfrak{A}); \quad [\mathfrak{N}_1, \mathfrak{N}_2] = \mathfrak{M}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hieraus folgt noch: <em>Sind die Bedingungen</em> <xref ref="noether-1921-2-eq-2"/> <em>erfüllt, und <m>\mathfrak{C}</m> irreduzibel, so ist mindestens ein <m>\mathfrak{N}_i</m> kein echter Teiler von <m>\mathfrak{M}</m>; <m>\mathfrak{N}_i = \mathfrak{M}</m>.</em>
+        </p>
+        <p>
+            Es sei <m>\mathfrak{C} = [\mathfrak{C}_1, \mathfrak{C}_2]</m>, wo <m>\mathfrak{C}_1, \mathfrak{C}_2</m> echte Teiler von <m>\mathfrak{C}</m> seien. Dann kommt:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{A}, \mathfrak{C}] = [\mathfrak{A}, \mathfrak{C}_1, \mathfrak{C}_2] = [[\mathfrak{A}, \mathfrak{C}_1], [\mathfrak{A}, \mathfrak{C}_2]].</mrow>
+            </md>
+            Hier sind die Ideale <m>[\mathfrak{A}, \mathfrak{C}_i]</m> echte Teiler von <m>\mathfrak{M}</m>, da sonst <m>[\mathfrak{A}, \mathfrak{C}]</m> nicht reduziert in bezug auf <m>\mathfrak{C}</m> wäre. Da auch die Teilbarkeit durch <m>\mathfrak{A}</m> erfüllt ist, ist die <em>Bedingung</em> <xref ref="noether-1921-2-eq-2"/> <em>als notwendig erwiesen</em>. (Die Darstellung <xref ref="noether-1921-2-eq-2"/> ist nicht reduziert, da ein <m>[\mathfrak{A}, \mathfrak{C}_i]</m> durch <m>\mathfrak{C}_i</m> ersetzbar ist.)
+        </p>
+        <p>
+            Sei nun umgekehrt <xref ref="noether-1921-2-eq-2"/> erfüllt. Wir bilden die Ideale:
+            <md>
+                <mrow>\mathfrak{C}_1 = (\mathfrak{C}, \mathfrak{N}_1); \quad \mathfrak{C}_2 = (\mathfrak{C}, \mathfrak{N}_2); \quad \mathfrak{C}^* = [\mathfrak{C}_1, \mathfrak{C}_2].</mrow>
+            </md>
+            Dann ist <m>\mathfrak{C}</m> sowohl durch <m>\mathfrak{C}_1</m>, wie durch <m>\mathfrak{C}_2</m>, also auch durch das kleinste gemeinsame Vielfache <m>\mathfrak{C}^*</m> teilbar. Um die Teilbarkeit von <m>\mathfrak{C}^*</m> durch <m>\mathfrak{C}</m> zu zeigen, sei
+            <!-- page 35 (PDF 41) -->
+            <m>f \equiv 0\,(\mathfrak{C}^*)</m>; also <m>f \equiv 0\,(\mathfrak{C}_1)</m>; <m>f \equiv 0\,(\mathfrak{C}_2)</m> oder auch <m>f = c + n_1</m>; <m>f = \bar{c} + n_2</m>, wo <m>c, \bar{c}, n_1, n_2</m> Größen aus <m>\mathfrak{C}, \mathfrak{N}_1, \mathfrak{N}_2</m> sind, also insbesondere <m>n_i</m> durch <m>\mathfrak{A}</m> teilbar ist. Somit ist die Differenz
+            <md>
+                <mrow>g = c - \bar{c} = n_2 - n_1</mrow>
+            </md>
+            sowohl durch <m>\mathfrak{C}</m> wie durch <m>\mathfrak{A}</m>, also durch <m>\mathfrak{M}</m> teilbar. Wegen <m>n_1 = n_2 + m</m> ist ferner <m>n_1</m> (ebenso <m>n_2</m>) sowohl durch <m>\mathfrak{N}_1</m> wie durch <m>\mathfrak{N}_2</m>, also durch <m>\mathfrak{M}</m> teilbar. Also wird
+            <md>
+                <mrow>f = c + m; \quad f \equiv 0\,(\mathfrak{C}); \quad \mathfrak{C}^* = \mathfrak{C}.</mrow>
+            </md>
+            <m>\mathfrak{C}_1</m> und <m>\mathfrak{C}_2</m> sind dabei echte Teiler von <m>\mathfrak{C}</m>; denn für <m>\mathfrak{C}_i = (\mathfrak{C}, \mathfrak{N}_i) = \mathfrak{C}</m> wäre <m>\mathfrak{N}_i</m> durch <m>\mathfrak{C}</m> teilbar, also wäre <m>\mathfrak{N}_i</m> wegen der Teilbarkeit durch <m>\mathfrak{A}</m> gleich <m>\mathfrak{M}</m> gegen die Voraussetzung. Somit ist <m>\mathfrak{C} = [\mathfrak{C}_1, \mathfrak{C}_2]</m> als reduzibel erkannt; <em>Satz</em> <xref ref="noether-1921-2-satz-3" text="custom">III</xref> <em>bewiesen</em>.
+        </p>
+        <p>
+            Es sei bemerkt, daß fast die gleiche Überlegung noch das folgende zeigt:
+        </p>
+        <!-- Original: Hilfssatz II -->
+        <lemma xml:id="noether-1921-2-hilfssatz-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    Läßt sich in einer kürzesten Darstellung <m>\mathfrak{M} = [\mathfrak{A}, \mathfrak{C}]</m>, das Ideal <m>\mathfrak{C}</m> durch einen echten Teiler ersetzen, so ist <m>\mathfrak{C}</m> reduzibel.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Sei also:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{A}, \mathfrak{C}] = [\mathfrak{A}, \mathfrak{C}_1],</mrow>
+            </md>
+            und sei gesetzt:
+            <md>
+                <mrow>\mathfrak{C}^* = [\mathfrak{C}_1, (\mathfrak{A}, \mathfrak{C})],</mrow>
+            </md>
+            dann ist wieder <m>\mathfrak{C}</m> durch <m>\mathfrak{C}^*</m> teilbar. Aus <m>f \equiv 0\,(\mathfrak{C}^*)</m> folgt ferner:
+            <md>
+                <mrow>f = c_1 = a + c.</mrow>
+            </md>
+            Die Differenz <m>a = c_1 - c</m> ist also sowohl durch <m>\mathfrak{A}</m>, wie durch <m>\mathfrak{C}_1</m>, folglich durch <m>\mathfrak{M}</m> teilbar; also wird <m>c_1 = c + m</m>; <m>f \equiv 0\,(\mathfrak{C})</m>; <m>\mathfrak{C}^* = \mathfrak{C}</m>.
+        </p>
+        <p>
+            Da sowohl <m>\mathfrak{C}_1</m> wie <m>(\mathfrak{A}, \mathfrak{C})</m> nach Voraussetzung echte Teiler von <m>\mathfrak{C}</m> sind, ist somit <m>\mathfrak{C} = \mathfrak{C}^*</m> als reduzibel erkannt.
+        </p>
+        <p>
+            Ein <em>irreduzibles</em> <m>\mathfrak{C}</m> läßt sich also nicht durch einen echten Teiler ersetzen.
+        </p>
+        <p>
+            Es seien jetzt <em>zwei verschiedene kürzeste Darstellungen von <m>\mathfrak{M}</m> als kleinstes gemeinsames Vielfaches von</em> (<em>endlich</em>) <em>vielen irreduziblen Idealen gegeben</em>:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_k] = [\mathfrak{D}_1 \ldots \mathfrak{D}_l].</mrow>
+            </md>
+            Diese Darstellungen sind nach der Bemerkung zu <xref ref="noether-1921-2-hilfssatz-2" text="custom">Hilfssatz II</xref> zugleich <em>reduziert</em>. Dann beweisen wir vorerst
+        </p>
+        <!-- Original: Hilfssatz III -->
+        <lemma xml:id="noether-1921-2-hilfssatz-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Zu jedem Komplement <m>\mathfrak{A}_i = [\mathfrak{B}_1 \ldots \mathfrak{B}_{i-1} \mathfrak{B}_{i+1} \ldots \mathfrak{B}_k]</m> gibt es ein Ideal <m>\mathfrak{D}_j</m> derart, daß <m>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{D}_j]</m> wird.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Setzt man nämlich: <m>\mathfrak{M} = [\mathfrak{D}_1, \mathfrak{C}_1]</m>, <m>\mathfrak{C}_1 = [\mathfrak{D}_2, \mathfrak{C}_{12}]</m> usf., so kommt:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{M}] = [\mathfrak{A}_i, \mathfrak{D}_1, \mathfrak{C}_1] = [[\mathfrak{A}_i \mathfrak{D}_1], [\mathfrak{A}_i \mathfrak{C}_1]].</mrow>
+            </md>
+            <!-- page 36 (PDF 42) -->
+            Hier sind für <m>\mathfrak{N}_1 = [\mathfrak{A}_i, \mathfrak{D}_1]</m>, <m>\mathfrak{N}_2 = [\mathfrak{A}_i, \mathfrak{C}_1]</m> die Bedingungen <xref ref="noether-1921-2-eq-2"/> von Satz III<fn xml:id="noether-1921-2-corrected-3">The original prints <q>Satz II</q>, an apparent typo. The conditions <xref ref="noether-1921-2-eq-2"/> are those of Satz III; Satz II states no conditions.</fn> erfüllt, da <m>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{B}_i]</m> reduziert in bezug auf <m>\mathfrak{B}_i</m> ist und die Darstellung eine kürzeste ist. Da nun <m>\mathfrak{B}_i</m> als <em>irreduzibel</em> vorausgesetzt war, muß notwendig ein <m>\mathfrak{N}_i</m> gleich <m>\mathfrak{M}</m> werden.
+        </p>
+        <p>
+            Für <m>\mathfrak{N}_1 = \mathfrak{M}</m> wäre der Hilfssatz bewiesen; für <m>\mathfrak{N}_2 = \mathfrak{M}</m> kommt entsprechend: <m>\mathfrak{M} = [[\mathfrak{A}_i \mathfrak{D}_2], [\mathfrak{A}_i \mathfrak{C}_{12}]]</m>, wo nach dem gleichen Schluß wieder eine Komponente gleich <m>\mathfrak{M}</m> werden muß. So fortfahrend, kommt entweder: <m>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{D}_j]</m>, wo <m>j \lt l</m>; oder es wird <m>\mathfrak{M} = [\mathfrak{A}_i, \mathfrak{C}_{1 \ldots l-1}]</m>; wegen <m>\mathfrak{C}_{1 \ldots l-1} = \mathfrak{D}_l</m> ist damit der <em>Hilfssatz bewiesen</em>.
+        </p>
+        <p>
+            Hieraus ergibt sich nun
+        </p>
+        <!-- Original: Satz IV -->
+        <theorem xml:id="noether-1921-2-satz-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Bei zwei verschiedenen kürzesten Darstellungen eines Ideals als kleinstes gemeinsames Vielfaches von irreduziblen ist die Anzahl der Komponenten die gleiche.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Aus dem Hilfssatz ergibt sich nämlich für <m>i = 1</m>:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{A}_1, \mathfrak{B}_1] = [\mathfrak{A}_1, \mathfrak{D}_{j_1}] = [\mathfrak{D}_{j_1}, \mathfrak{B}_2, \ldots, \mathfrak{B}_k].</mrow>
+            </md>
+            Betrachtet man nun die beiden Zerlegungen:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{D}_{j_1}, \mathfrak{B}_2, \ldots, \mathfrak{B}_k] = [\mathfrak{D}_1, \mathfrak{D}_2, \ldots, \mathfrak{D}_l],</mrow>
+            </md>
+            und wiederholt den obigen Schluß in bezug auf das Komplement <m>\bar{\mathfrak{A}}_2 = [\mathfrak{D}_{j_1}, \mathfrak{B}_3, \ldots, \mathfrak{B}_k]</m> von <m>\mathfrak{B}_2</m>, so kommt:
+            <md>
+                <mrow>\mathfrak{M} = [\bar{\mathfrak{A}}_2, \mathfrak{B}_2] = [\bar{\mathfrak{A}}_2, \mathfrak{D}_{j_2}] = [\mathfrak{D}_{j_1}, \mathfrak{D}_{j_2} \mathfrak{B}_3, \ldots, \mathfrak{B}_k];</mrow>
+            </md>
+            und durch Fortsetzung des Verfahrens:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{D}_{j_1}, \mathfrak{D}_{j_2}, \ldots, \mathfrak{D}_{j_k}].</mrow>
+            </md>
+            Da nun nach Voraussetzung die Darstellung <m>\mathfrak{M} = [\mathfrak{D}_1 \ldots \mathfrak{D}_l]</m> eine kürzeste ist, also kein <m>\mathfrak{D}</m> weggelassen werden kann, müssen die <em>verschiedenen</em> unter den <m>\mathfrak{D}_{j_i}</m> alle <m>\mathfrak{D}</m> erschöpfen; somit kommt: <m>k \geqq l</m>. Vertauscht man im Hilfssatz und den anschließenden Schlüssen durchweg die <m>\mathfrak{B}</m> mit den <m>\mathfrak{D}</m>, so kommt entsprechend: <m>l \geqq k</m>, und somit <m>k = l</m>, womit die <em>Anzahlgleichheit</em> bewiesen ist. <mdash/> Daraus ergibt sich noch, daß die Ideale <m>\mathfrak{D}_{j_i}</m> alle untereinander verschieden sind, da sonst in einer kürzesten Darstellung durch die <m>\mathfrak{D}_{j_i}</m> weniger als <m>k</m> Komponenten auftreten würden; man kann also die Bezeichnung so wählen, daß <m>\mathfrak{D}_{j_i} = \mathfrak{D}_i</m> wird. Aus dem gleichen Grunde sind auch alle Zwischendarstellungen <m>\mathfrak{M} = [\mathfrak{D}_{j_1} \ldots \mathfrak{D}_{j_i}, \mathfrak{B}_{i+1} \ldots \mathfrak{B}_k]</m> kürzeste und nach der Bemerkung zu <xref ref="noether-1921-2-hilfssatz-2" text="custom">Hilfssatz II</xref> somit reduzierte.
+        </p>
+        <p>
+            Die Anzahlgleichheit führt zu einer Umkehrung von <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> durch
+        </p>
+        <!-- Original: Hilfssatz IV -->
+        <lemma xml:id="noether-1921-2-hilfssatz-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Faßt man in einer reduzierten Darstellung die Komponenten zu Gruppen zusammen und bildet deren kleinstes gemeinsames Vielfaches, so wird die entstehende Darstellung reduziert. M. a. W.: Aus einer reduzierten Darstellung
+                    <!-- page 37 (PDF 43) -->
+                    <md>
+                        <mrow>\mathfrak{M} = [\mathfrak{C}_{11} \ldots \mathfrak{C}_{1\mu_1}; \ldots; \mathfrak{C}_{\sigma 1} \ldots \mathfrak{C}_{\sigma \mu_\sigma}]</mrow>
+                    </md>
+                    folgt, daß auch <m>\mathfrak{M} = [\mathfrak{N}_1 \ldots \mathfrak{N}_\sigma] = [\mathfrak{N}_i, \mathfrak{L}_i]</m> reduziert ist, wenn <m>\mathfrak{N}_i = [\mathfrak{C}_{i1} \ldots \mathfrak{C}_{i\mu_i}]</m> gesetzt ist.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Zuerst ist zu bemerken, daß <m>\mathfrak{N}_i</m> nicht in seinem Komplement <m>\mathfrak{L}_i</m> aufgehen kann, da dies für keinen seiner Teiler <m>\mathfrak{C}_{ij}</m> der Fall ist; die Darstellung ist also eine kürzeste. Um zu zeigen, daß <m>\mathfrak{N}_i</m> durch keinen echten Teiler ersetzbar ist, lösen wir die <m>\mathfrak{C}</m> in ihre irreduziblen Ideale <m>\mathfrak{B}</m> auf<!-- Original: footnote 15 --><fn xml:id="noether-1921-2-fn-15">Darunter ist immer eine kürzeste, also reduzierte Darstellung durch die <m>\mathfrak{B}</m> zu verstehen.</fn>, so daß die (nach <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref>) reduzierten Darstellungen entstehen<fn xml:id="noether-1921-2-corrected-4">The original prints <q>enstehen</q>, an apparent typo.</fn>:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_{11} \ldots \mathfrak{B}_{1\lambda_1}; \ldots; \mathfrak{B}_{\sigma 1} \ldots \mathfrak{B}_{\sigma \lambda_\sigma}]; \qquad \mathfrak{N}_i = [\mathfrak{B}_{i1} \ldots \mathfrak{B}_{i\lambda_i}].</mrow>
+            </md>
+        </p>
+        <p>
+            Es sei nun <m>\mathfrak{M} = [\mathfrak{N}_i^*, \mathfrak{L}_i]</m> reduziert in bezug auf <m>\mathfrak{N}_i^*</m>, und <m>\mathfrak{N}_i^*</m> ein <em>echter</em> Teiler von <m>\mathfrak{N}_i</m>. Nach <xref ref="noether-1921-2-hilfssatz-2" text="custom">Hilfssatz II</xref> wird:
+            <md>
+                <mrow>\mathfrak{N}_i = [\mathfrak{N}_i^*, (\mathfrak{N}_i, \mathfrak{L}_i)];</mrow>
+            </md>
+            und diese Darstellung ist notwendig reduziert in bezug auf <m>\mathfrak{N}_i^*</m>, da sich sonst <m>\mathfrak{N}_i^*</m> auch in <m>\mathfrak{M}</m> durch einen echten Teiler ersetzen ließe. Man ersetze nun gegebenenfalls auch <m>(\mathfrak{N}_i, \mathfrak{L}_i)</m> durch einen echten Teiler, so daß eine reduzierte Darstellung für <m>\mathfrak{N}_i</m> entsteht. Löst man jetzt die beiden Komponenten von <m>\mathfrak{N}_i</m> in irreduzible Ideale auf, so setzt sich die Anzahl <m>\lambda_i</m> der irreduziblen Ideale von <m>\mathfrak{N}_i</m> additiv aus der der Komponenten zusammen; die Anzahl der dem echten Teiler <m>\mathfrak{N}_i^*</m> entsprechenden irreduziblen Ideale wird also notwendig kleiner als <m>\lambda_i</m>. Dann führt aber auch die Auflösung von <m>\mathfrak{M} = [\mathfrak{N}_i^*, \mathfrak{L}]</m> in irreduzible Ideale zu weniger als <m>\sum_i \lambda_i</m> Ideale, im <em>Widerspruch mit der Anzahlgleichheit</em>. Als Spezialfall <m>\sigma = 2</m> folgt noch, daß die Darstellung <m>\mathfrak{M} = [\mathfrak{N}_i, \mathfrak{L}_i]</m> auch in bezug auf das Komplement <m>\mathfrak{L}_i</m> reduziert ist.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="noether-1921-2-section-4">
+        <title>Primäre Ideale. Eindeutigkeit der zugehörigen Primideale bei zwei verschiedenen Zerlegungen in irreduzible Ideale</title>
+        <p>
+            Es handelt sich im folgenden um den Zusammenhang zwischen primären und irreduziblen Idealen.
+        </p>
+        <!-- Original: Definition III -->
+        <definition xml:id="noether-1921-2-definition-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Ein Ideal <m>\mathfrak{Q}</m> heißt <term>primär</term>, wenn aus <m>a \cdot b \equiv 0\,(\mathfrak{Q})</m>; <m>a \not\equiv 0\,(\mathfrak{Q})</m> notwendig folgt: <m>b^\kappa \equiv 0\,(\mathfrak{Q})</m>, wo der Exponent <m>\kappa</m> eine endliche Zahl ist.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Die Definition läßt sich auch so aussprechen: Ist ein Produkt <m>a \cdot b</m> durch <m>\mathfrak{Q}</m> teilbar, so ist entweder ein Faktor teilbar oder eine Potenz jedes Faktors. <em>Ist insbesondere <m>\kappa</m> stets gleich 1, so heißt das Ideal ein</em> <term>Primideal</term>.
+        </p>
+        <!-- page 38 (PDF 44) -->
+        <p>
+            Aus der Definition des primären (bzw. Prim-) Ideals folgt vermöge der Basisexistenz die nur von Produkten von Idealen<!-- Original: footnote 16 --><fn xml:id="noether-1921-2-fn-16">Unter dem Produkte <m>\mathfrak{A} \cdot \mathfrak{B}</m> zweier Ideale wird, wie üblich, das aus der Gesamtheit der Größen <m>a \cdot b</m> und ihren endlichen Summen bestehende Ideal verstanden.</fn> handelnde
+        </p>
+        <!-- Original: Definition IIIa -->
+        <definition xml:id="noether-1921-2-definition-3a">
+            <title>IIIa</title>
+            <statement>
+                <p>
+                    Ein Ideal <m>\mathfrak{Q}</m> heißt <term>primär</term>, wenn aus <m>\mathfrak{A} \cdot \mathfrak{B} \equiv 0\,(\mathfrak{Q})</m>; <m>\mathfrak{A} \not\equiv 0\,(\mathfrak{Q})</m> notwendig folgt: <m>\mathfrak{B}^\lambda \equiv 0\,(\mathfrak{Q})</m>. Ist <m>\lambda</m> stets gleich 1, so heißt das Ideal ein <term>Primideal</term>. Für ein Primideal <m>\mathfrak{P}</m> folgt also aus <m>\mathfrak{A} \cdot \mathfrak{B} \equiv 0\,(\mathfrak{P})</m>, <m>\mathfrak{A} \not\equiv 0\,(\mathfrak{P})</m> stets <m>\mathfrak{B} \equiv 0\,(\mathfrak{P})</m>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Da nämlich in <xref ref="noether-1921-2-definition-3a" text="custom">IIIa</xref> für <m>\mathfrak{A} = (a)</m>, <m>\mathfrak{B} = (b)</m> die <xref ref="noether-1921-2-definition-3" text="custom">Definition III</xref> als Spezialfall enthalten ist, ist jedes nach <xref ref="noether-1921-2-definition-3a" text="custom">IIIa</xref> primäre Ideal auch primär nach <xref ref="noether-1921-2-definition-3" text="custom">III</xref>. Sei umgekehrt <m>\mathfrak{Q}</m> primär nach <xref ref="noether-1921-2-definition-3" text="custom">III</xref>, und sei die Voraussetzung von <xref ref="noether-1921-2-definition-3a" text="custom">IIIa</xref> erfüllt: <m>\mathfrak{A} \cdot \mathfrak{B} \equiv 0\,(\mathfrak{Q})</m>, so daß also entweder <m>\mathfrak{A} \equiv 0\,(\mathfrak{Q})</m> folgt, oder aber daß es mindestens eine Größe <m>a \equiv 0\,(\mathfrak{A})</m> gibt, so daß <m>a \cdot \mathfrak{B} \equiv 0\,(\mathfrak{Q})</m>, <m>a \not\equiv 0\,(\mathfrak{Q})</m> wird. Ist nun <m>b_1 \ldots b_r</m> eine Idealbasis von <m>\mathfrak{B}</m>, so kommt nach <xref ref="noether-1921-2-definition-3" text="custom">Definition III</xref>, da <m>a \cdot b_i \equiv 0\,(\mathfrak{Q})</m> wird:
+            <md>
+                <mrow>b_1^{\kappa_1} \equiv 0\,(\mathfrak{Q}); \quad \ldots; \quad b_r^{\kappa_r} \equiv 0\,(\mathfrak{Q}).</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- The first dots of the sum are broken on the page (". : ."). -->
+            Wegen <m>b = f_1 b_1 + \cdots + f_r b_r + n_1 b_1 + \cdots + n_r b_r</m> wird also für <m>\lambda = \kappa_1 + \cdots + \kappa_r</m> das Produkt von je <m>\lambda</m> Größen <m>b</m> durch <m>\mathfrak{Q}</m> teilbar, womit für nach <xref ref="noether-1921-2-definition-3" text="custom">III</xref> primäre Ideale das Erfülltsein der <xref ref="noether-1921-2-definition-3a" text="custom">Definition IIIa</xref> bewiesen ist. Speziell für Primideale <m>\mathfrak{P}</m> folgt aber aus: <m>a \cdot \mathfrak{B} \equiv 0\,(\mathfrak{P})</m>, also auch <m>a \cdot b \equiv 0\,(\mathfrak{P})</m> für jedes <m>b \equiv 0\,(\mathfrak{B})</m> und <m>a \not\equiv 0\,(\mathfrak{P})</m>, daß <m>b \equiv 0\,(\mathfrak{P})</m> und damit <m>\mathfrak{B} \equiv 0\,(\mathfrak{P})</m>. Damit ist die Äquivalenz der beiden Definitionen gezeigt.
+        </p>
+        <p>
+            Der Zusammenhang zwischen primären und Prim-Idealen wird hergestellt durch die Bemerkung, daß die Gesamtheit <m>\mathfrak{P}</m> aller Elemente <m>p</m> von der Eigenschaft, daß eine Potenz von <m>p</m> durch <m>\mathfrak{Q}</m> teilbar ist, ein <em>Primideal</em> bildet. Zunächst ist klar, daß <m>\mathfrak{P}</m> ein Ideal ist; da neben <m>p_1</m> und <m>p_2</m> auch <m>a p_1</m> und <m>(p_1 - p_2)</m> die genannte Eigenschaft zukommt. Nach dem bei der Definition von <xref ref="noether-1921-2-definition-3a" text="custom">IIIa</xref> angewandten Basisschluß ergibt sich ferner die Existenz einer Zahl <m>\lambda</m>, derart, daß <m>\mathfrak{P}^\lambda \equiv 0\,(\mathfrak{Q})</m> wird.
+        </p>
+        <p>
+            Sei jetzt:
+            <md>
+                <mrow>a \cdot b \equiv 0\,(\mathfrak{P}); \qquad a \not\equiv 0\,(\mathfrak{P}),</mrow>
+            </md>
+            so kommt nach der Definition von <m>\mathfrak{P}</m>:
+            <md>
+                <mrow>a^\lambda \cdot b^\lambda \equiv 0\,(\mathfrak{Q}); \qquad a^\lambda \not\equiv 0\,(\mathfrak{Q});</mrow>
+            </md>
+            also nach der Definition von <m>\mathfrak{Q}</m>:
+            <md>
+                <mrow>b^{\lambda\kappa} \equiv 0\,(\mathfrak{Q}) \quad \text{und folglich} \quad b \equiv 0\,(\mathfrak{P}),</mrow>
+            </md>
+            womit <m>\mathfrak{P}</m> <em>als Primideal nachgewiesen ist</em>. <m>\mathfrak{P}</m> ist auch definiert als größter gemeinsamer Teiler aller Ideale <m>\mathfrak{B}</m> von der Eigenschaft, daß eine Potenz von <m>\mathfrak{B}</m> durch <m>\mathfrak{Q}</m> teilbar ist. Denn jedes solche <m>\mathfrak{B}</m> ist nach Definition
+            <!-- page 39 (PDF 45) -->
+            durch <m>\mathfrak{P}</m> teilbar; also auch der größte gemeinsame Teiler <m>\mathfrak{D}</m> dieser <m>\mathfrak{B}</m>. Umgekehrt ist <m>\mathfrak{P}</m> selbst ein Ideal <m>\mathfrak{B}</m>, also durch <m>\mathfrak{D}</m> teilbar, womit <m>\mathfrak{P} = \mathfrak{D}</m> erwiesen ist. <m>\mathfrak{P}</m> ist also ein Primideal, das Teiler von <m>\mathfrak{Q}</m> ist und von dem eine Potenz durch <m>\mathfrak{Q}</m> teilbar ist; durch diese Eigenschaft ist es eindeutig definiert. Denn aus:
+            <md>
+                <mrow>\mathfrak{Q} \equiv 0\,(\mathfrak{P}); \quad \mathfrak{P}^\lambda \equiv 0\,(\mathfrak{Q}); \quad \mathfrak{Q} \equiv 0\,(\bar{\mathfrak{P}}); \quad \bar{\mathfrak{P}}^\kappa \equiv 0\,(\mathfrak{Q})</mrow>
+            </md>
+            folgt:
+            <md>
+                <mrow>\mathfrak{P}^\lambda \equiv 0\,(\bar{\mathfrak{P}}); \quad \bar{\mathfrak{P}}^\kappa \equiv 0\,(\mathfrak{P});</mrow>
+            </md>
+            also nach der Eigenschaft der Primideale:
+            <md>
+                <mrow>\mathfrak{P} \equiv 0\,(\bar{\mathfrak{P}}); \quad \bar{\mathfrak{P}} \equiv 0\,(\mathfrak{P}); \quad \mathfrak{P} = \bar{\mathfrak{P}}.</mrow>
+            </md>
+            Zusammenfassend haben wir
+        </p>
+        <!-- Original: Satz V -->
+        <theorem xml:id="noether-1921-2-satz-5">
+            <title>V</title>
+            <statement>
+                <p>
+                    Zu jedem primären Ideal <m>\mathfrak{Q}</m> existiert ein und nur ein Primideal <m>\mathfrak{P}</m>, das Teiler von <m>\mathfrak{Q}</m> ist und von dem eine Potenz durch <m>\mathfrak{Q}</m> teilbar ist; <m>\mathfrak{P}</m> soll als <q><term>zugehöriges Primideal</term></q> bezeichnet werden<!-- Original: footnote 17 --><fn xml:id="noether-1921-2-fn-17">Daß die Umkehrung nicht gilt, zeigt das Beispiel <m>\mathfrak{M} = (x^2, xy)</m>. Das Primideal <m>(x)</m> erfüllt alle Bedingungen, aber <m>\mathfrak{M}</m> ist nicht primär.</fn>. <m>\mathfrak{P}</m> ist definiert als größter gemeinsamer Teiler aller Ideale <m>\mathfrak{B}</m> von der Eigenschaft, daß eine Potenz von <m>\mathfrak{B}</m> durch <m>\mathfrak{Q}</m> teilbar ist. Ist <m>\rho</m> die kleinste Zahl derart, daß <m>\mathfrak{P}^\rho \equiv 0\,(\mathfrak{Q})</m>, so soll <m>\rho</m> als <term>Exponent</term> von <m>\mathfrak{Q}</m> bezeichnet werden<!-- Original: footnote 18 --><fn xml:id="noether-1921-2-fn-18">Daß im allgemeinen nicht, wie im Bereich der ganzen rationalen, bzw. algebraischen Zahlen, <m>\mathfrak{P}^\rho = \mathfrak{Q}</m> wird, zeigt das Beispiel: <m>\mathfrak{Q} = (x^2, y)</m>; <m>\mathfrak{P} = (x, y)</m>; <m>\mathfrak{P}^2 = (x^2, xy, y^2) \equiv 0\,(\mathfrak{Q})</m>; aber <m>\mathfrak{Q} \not\equiv 0\,(\mathfrak{P}^2)</m>; also <m>\mathfrak{Q}</m> von <m>\mathfrak{P}^2</m> verschieden.</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir beweisen jetzt, als Zusammenhang zwischen primär und irreduzibel:
+        </p>
+        <!-- Original: Satz VI -->
+        <theorem xml:id="noether-1921-2-satz-6">
+            <title>VI</title>
+            <statement>
+                <p>
+                    Jedes nichtprimäre Ideal ist reduzibel; m. a. W.: jedes irreduzible Ideal ist primär<!-- Original: footnote 19 --><fn xml:id="noether-1921-2-fn-19">Daß hier die Umkehrung nicht gilt, zeigt etwa das Beispiel: <m>\mathfrak{Q} = (x^2, xy, y^\lambda) = [(x^2, y), (x, y^\lambda)]</m>, wo <m>\lambda \geqq 2</m>. Hier ist <m>\mathfrak{Q}</m> primär, aber reduzibel. (Daß <m>\mathfrak{Q}</m> primär ist, folgt daraus, daß es alle Potenzprodukte <m>\lambda</m>-ter Dimension von <m>x, y</m> enthält; für jedes Polynom ohne konstantes Glied ist also eine Potenz durch <m>\mathfrak{Q}</m> teilbar. Enthält aber in <m>a \cdot b \equiv 0\,(\mathfrak{Q})</m> das Polynom <m>b</m> ein konstantes Glied <mdash/> also <m>b^\kappa \not\equiv 0\,(\mathfrak{Q})</m> für jedes <m>\kappa</m> <mdash/>, so muß, da wegen der Homogenität der Basispolynome von <m>\mathfrak{Q}</m> jeder homogene Bestandteil von <m>a \cdot b</m> durch <m>\mathfrak{Q}</m> teilbar ist, <m>a</m> durch <m>\mathfrak{Q}</m> teilbar sein.)</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es sei <m>\mathfrak{K}</m> ein <em>nichtprimäres</em> Ideal, so daß nach <xref ref="noether-1921-2-definition-3" text="custom">Definition III</xref> mindestens ein Größenpaar <m>a, b</m> existiert, derart, daß
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="noether-1921-2-eq-3" number="yes">a \cdot b \equiv 0\,(\mathfrak{K}); \quad a \not\equiv 0\,(\mathfrak{K}); \quad b^\kappa \not\equiv 0\,(\mathfrak{K}) \quad \text{für jedes } \kappa.</mrow>
+            </md>
+        </p>
+        <!-- page 40 (PDF 46) -->
+        <p>
+            Wir bilden nun die beiden Ideale:
+            <md>
+                <mrow>\mathfrak{L}_0 = (\mathfrak{K}, a); \quad \mathfrak{N}_0 = (\mathfrak{K}, b),</mrow>
+            </md>
+            die nach <xref ref="noether-1921-2-eq-3"/> echte Teiler von <m>\mathfrak{K}</m> sind und für die nach <xref ref="noether-1921-2-eq-3"/> gilt:
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="noether-1921-2-eq-4" number="yes">\mathfrak{L}_0 \cdot \mathfrak{N}_0 \equiv 0\,(\mathfrak{K}).</mrow>
+            </md>
+            Für die Elemente <m>f</m> des kleinsten gemeinsamen Vielfachen <m>\mathfrak{K}_0 = [\mathfrak{L}_0, \mathfrak{N}_0]</m> gilt nun die Alternative:
+        </p>
+        <p>
+            <em>Entweder</em> es folgt aus
+            <md>
+                <mrow>f \equiv 0\,(\mathfrak{L}_0); \quad f \equiv 0\,(\mathfrak{N}_0), \quad \text{d. h.} \quad f \equiv a_1 \cdot b\,(\mathfrak{K})</mrow>
+            </md>
+            stets eine Darstellung:
+            <md>
+                <mrow>f \equiv l_0 \cdot b\,(\mathfrak{K}); \quad l_0 \equiv 0\,(\mathfrak{L}_0);</mrow>
+            </md>
+            also nach <xref ref="noether-1921-2-eq-4"/>: <m>f \equiv 0\,(\mathfrak{K})</m>, somit <m>\mathfrak{K}_0 \equiv 0\,(\mathfrak{K})</m>, und wegen <m>\mathfrak{K} \equiv 0\,(\mathfrak{K}_0)</m> auch <m>\mathfrak{K} = \mathfrak{K}_0</m>, womit <m>\mathfrak{K}</m> als <em>reduzibel</em> nachgewiesen ist.
+        </p>
+        <p>
+            <em>Oder</em> es gibt mindestens ein <m>f \equiv 0\,(\mathfrak{K}_0)</m>, für das kein solches <m>l_0</m> existiert. Wir bilden dann mit dem zu diesem <m>f</m> gehörigen <m>a_1</m>:
+            <md>
+                <mrow>\mathfrak{L}_1 = (\mathfrak{L}_0, a_1) = (\mathfrak{K}, a, a_1); \quad \mathfrak{N}_1 = (\mathfrak{K}, b^2).</mrow>
+            </md>
+            Dann wird wegen <m>a_1 \cdot b \equiv 0\,(\mathfrak{L}_0)</m> nach <xref ref="noether-1921-2-eq-4"/> auch:
+            <md>
+                <!-- Original: (4') -->
+                <mrow xml:id="noether-1921-2-eq-4p">\mathfrak{L}_1 \cdot \mathfrak{N}_1 \equiv 0\,(\mathfrak{K}); \tag{4'}</mrow>
+            </md>
+            und <m>\mathfrak{L}_1</m> wird ein <em>echter</em> Teiler von <m>\mathfrak{L}_0</m>.
+        </p>
+        <p>
+            Für die Elemente <m>f</m> von <m>\mathfrak{K}_1 = [\mathfrak{L}_1, \mathfrak{N}_1]</m> gilt die gleiche Alternative:
+        </p>
+        <p>
+            <em>Entweder</em> es folgt aus
+            <md>
+                <mrow>f \equiv 0\,(\mathfrak{L}_1); \quad f \equiv 0\,(\mathfrak{N}_1);</mrow>
+            </md>
+            d. h.: <m>f \equiv a_2 \cdot b^2\,(\mathfrak{K})</m> stets:
+            <md>
+                <mrow>f \equiv l_1 \cdot b^2; \qquad l_1 \equiv 0\,(\mathfrak{L}_1);</mrow>
+            </md>
+            und damit nach <xref ref="noether-1921-2-eq-4p" text="custom">(4')</xref>:
+            <md>
+                <mrow>\mathfrak{K} = \mathfrak{K}_1.</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Oder</em> für mindestens ein <m>f</m> gibt es kein solches <m>l_1</m>, was zur Bildung von <m>\mathfrak{L}_2 = (\mathfrak{L}_1, a_2)</m>, <m>\mathfrak{N}_2 = (\mathfrak{K}, b^{2^2})</m> führt; mit <m>\mathfrak{L}_2 \cdot \mathfrak{N}_2 \equiv 0\,(\mathfrak{K})</m>, wo <m>\mathfrak{L}_2</m> ein <em>echter</em> Teiler von <m>\mathfrak{L}_1</m> ist. <mdash/> So fortfahrend, definieren wir allgemein:
+            <md>
+                <mrow>\mathfrak{L}_0 = (\mathfrak{K}, a); \; \mathfrak{L}_1 = (\mathfrak{L}_0, a_1); \; \ldots; \; \mathfrak{L}_\nu = (\mathfrak{L}_{\nu-1}, a_\nu); \; \ldots;</mrow>
+                <mrow>\mathfrak{N}_0 = (\mathfrak{K}, b); \; \mathfrak{N}_1 = (\mathfrak{K}, b^2); \; \ldots; \; \mathfrak{N}_\nu = (\mathfrak{K}, b^{2^\nu}); \; \ldots,</mrow>
+            </md>
+            wo die <m>a_i</m> dadurch definiert sind, daß es ein <m>f</m> gibt, derart, daß
+            <md>
+                <mrow>f \equiv 0\,(\mathfrak{L}_{i-1}); \qquad f \equiv 0\,(\mathfrak{N}_{i-1}),</mrow>
+            </md>
+            d. h.
+            <md>
+                <mrow>f \equiv a_i \cdot b^{2^{i-1}}\,(\mathfrak{K}); \quad \text{aber} \quad a_i \not\equiv 0\,(\mathfrak{L}_{i-1})</mrow>
+            </md>
+            wird. Danach wird allgemein <m>\mathfrak{L}_i \cdot \mathfrak{N}_i \equiv 0\,(\mathfrak{K})</m>, <m>\mathfrak{N}_i</m> nach <xref ref="noether-1921-2-eq-3"/> ein <em>echter</em> Teiler
+            <!-- page 41 (PDF 47) -->
+            von <m>\mathfrak{K}</m>, und <m>\mathfrak{L}_i</m> ein <em>echter</em> Teiler von <m>\mathfrak{L}_{i-1}</m>. Nach <xref ref="noether-1921-2-satz-1" text="custom">Satz I</xref> von der endlichen Kette muß also die <em>Kette der <m>\mathfrak{L}</m> im Endlichen, etwa mit <m>\mathfrak{L}_n</m>, abbrechen</em>. Für jedes <m>f \equiv 0\,(\mathfrak{L}_n)</m>; <m>f \equiv 0\,(\mathfrak{N}_n)</m> wird also <m>f \equiv l_n \cdot b^{2^n}\,(\mathfrak{K})</m> mit <m>l_n \equiv 0\,(\mathfrak{L}_n)</m>, und folglich kommt nach dem obigen Schluß: <m>\mathfrak{K} = [\mathfrak{L}_n, \mathfrak{N}_n]</m>, <em>womit <m>\mathfrak{K}</m> als reduzibel nachgewiesen ist</em>.
+        </p>
+        <p>
+            Aus dem eben Bewiesenen ergibt sich die <em>Eindeutigkeit der zugehörigen Primideale</em> wie folgt:
+        </p>
+        <p>
+            Es seien
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{B}_1 \ldots \mathfrak{B}_k] = [\mathfrak{D}_1 \ldots \mathfrak{D}_k]</mrow>
+            </md>
+            zwei kürzeste, also reduzierte Darstellungen von <m>\mathfrak{M}</m> als kleinstes gemeinsames Vielfaches von irreduziblen Idealen, deren Anzahl nach <xref ref="noether-1921-2-satz-4" text="custom">Satz IV</xref> übereinstimmt. Dann sind nach diesem Satz auch die dort auftretenden Zwischendarstellungen (wo, wie dort bemerkt, der Index <m>j_i = i</m> gesetzt werden kann):
+            <md>
+                <mrow>\mathfrak{M} \amp = [\mathfrak{D}_1 \ldots \mathfrak{D}_{i-1} \mathfrak{B}_i \mathfrak{B}_{i+1} \ldots \mathfrak{B}_k] = [\mathfrak{D}_1 \ldots \mathfrak{D}_{i-1} \mathfrak{D}_i \mathfrak{B}_{i+1} \ldots \mathfrak{B}_k]</mrow>
+                <mrow>\amp = [\bar{\mathfrak{A}}_i, \mathfrak{B}_i] = [\bar{\mathfrak{A}}_i, \mathfrak{D}_i]</mrow>
+            </md>
+            kürzeste Darstellungen. Es kommt also:
+            <md>
+                <mrow>\bar{\mathfrak{A}}_i \cdot \mathfrak{B}_i \equiv 0\,(\mathfrak{D}_i), \quad \bar{\mathfrak{A}}_i \not\equiv 0\,(\mathfrak{D}_i); \quad \bar{\mathfrak{A}}_i \cdot \mathfrak{D}_i \equiv 0\,(\mathfrak{B}_i), \quad \bar{\mathfrak{A}}_i \not\equiv 0\,(\mathfrak{B}_i).</mrow>
+            </md>
+            Da nun nach <xref ref="noether-1921-2-satz-6" text="custom">Satz VI</xref> die irreduziblen Ideale <m>\mathfrak{B}_i</m> und <m>\mathfrak{D}_i</m> primär sind, folgt daraus die Existenz zweier Zahlen <m>\lambda_i</m> und <m>\mu_i</m>, derart, daß
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="noether-1921-2-eq-5" number="yes">\mathfrak{B}_i^{\lambda_i} \equiv 0\,(\mathfrak{D}_i); \quad \mathfrak{D}_i^{\mu_i} \equiv 0\,(\mathfrak{B}_i).</mrow>
+            </md>
+            Bezeichnen nun <m>\mathfrak{P}_i</m> bzw. <m>\bar{\mathfrak{P}}_i</m> die zugehörigen Primideale von <m>\mathfrak{B}_i</m> bzw. <m>\mathfrak{D}_i</m>; also <m>\mathfrak{P}_i^{\rho_i} \equiv 0\,(\mathfrak{B}_i)</m>; <m>\bar{\mathfrak{P}}_i^{\sigma_i} \equiv 0\,(\mathfrak{D}_i)</m>, so kommt nach <xref ref="noether-1921-2-eq-5"/>:
+            <md>
+                <mrow>\mathfrak{P}_i^{\lambda_i \rho_i} \equiv 0\,(\bar{\mathfrak{P}}_i); \quad \bar{\mathfrak{P}}_i^{\mu_i \sigma_i} \equiv 0\,(\mathfrak{P}_i),</mrow>
+            </md>
+            und daraus nach der Eigenschaft der Primideale:
+            <md>
+                <mrow>\mathfrak{P}_i \equiv 0\,(\bar{\mathfrak{P}}_i); \quad \bar{\mathfrak{P}}_i \equiv 0\,(\mathfrak{P}_i); \quad \mathfrak{P}_i = \bar{\mathfrak{P}}_i.</mrow>
+            </md>
+            Damit ist bewiesen:
+        </p>
+        <!-- Original: Satz VII -->
+        <theorem xml:id="noether-1921-2-satz-7">
+            <title>VII</title>
+            <statement>
+                <p>
+                    Bei zwei verschiedenen kürzesten Darstellungen eines Ideals als kleinstes gemeinsames Vielfaches von irreduziblen Idealen stimmen die zugehörigen Primideale, unter denen auch gleiche<!-- Original: footnote 20 --><fn xml:id="noether-1921-2-fn-20">Das zeigt etwa das Beispiel von <xref ref="noether-1921-2-fn-19" text="custom">19)</xref>: <m>(x^2, xy, y^\lambda) = [(x^2, y), (x, y^\lambda)]</m>, wo <m>\lambda \geqq 2</m>. Die beiden zugehörigen Primideale sind hier: <m>(x, y)</m>.</fn> und zwar bei jeder Zerlegung gleich oft auftreten können, überein. Die Ideale selbst lassen sich folglich auf mindestens eine Art derart paarweise zuordnen, daß jeweils eine Potenz des einen Ideals <m>\mathfrak{B}_i</m> durch das zugeord<!-- page 42 (PDF 48) -->nete <m>\mathfrak{D}_i</m> teilbar ist und umgekehrt. Ihre Anzahl stimmt nach <xref ref="noether-1921-2-satz-4" text="custom">Satz IV</xref> überein<!-- Original: footnote 21 --><fn xml:id="noether-1921-2-fn-21">Für die Eindeutigkeit der unter den irreduziblen Idealen enthaltenen <q>isolierten</q> Ideale vgl. <xref ref="noether-1921-2-section-7" text="custom">§ 7</xref>.</fn>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="noether-1921-2-section-5">
+        <title>Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von größten primären Idealen. Eindeutigkeit der zugehörigen Primideale</title>
+        <!-- Original: Definition IV -->
+        <definition xml:id="noether-1921-2-definition-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    Eine kürzeste Darstellung <m>\mathfrak{M} = [\mathfrak{Q}_1 \ldots \mathfrak{Q}_\alpha]</m> soll als <term>kleinstes gemeinsames Vielfaches von größten primären Idealen</term> bezeichnet werden, wenn alle <m>\mathfrak{Q}</m> primär sind, aber das kleinste gemeinsame Vielfache zweier <m>\mathfrak{Q}</m> nicht mehr primär ist.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Daß mindestens eine solche Darstellung stets existiert, folgt aus der Darstellung von <m>\mathfrak{M}</m> als kleinstes gemeinsames Vielfaches von irreduziblen Idealen. Denn diese Ideale sind primär; entweder liegt nun schon eine Darstellung durch größte primäre vor, oder aber das kleinste gemeinsame Vielfache irgend zweier Ideale wird wieder primär. Da hier die Anzahl der Ideale um eins abgenommen hat, führt die Wiederholung des Verfahrens nach endlich vielen Schritten zu der gewünschten Darstellung.
+        </p>
+        <p>
+            Diese Darstellung ist nach <xref ref="noether-1921-2-hilfssatz-4" text="custom">Hilfssatz IV</xref> reduziert. Umgekehrt entsteht jede reduzierte Darstellung durch größte primäre Ideale auf diese Art, wie die Auflösung der <m>\mathfrak{Q}</m> in irreduzible Ideale zeigt.
+        </p>
+        <p>
+            Um hier aus <xref ref="noether-1921-2-satz-7" text="custom">Satz VII</xref> einen entsprechenden Eindeutigkeitssatz zu folgern, ist der Zusammenhang mit den zugehörigen Primidealen zu untersuchen nach
+        </p>
+        <!-- Original: Satz VIII -->
+        <theorem xml:id="noether-1921-2-satz-8">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    Besitzen die primären Ideale <m>\mathfrak{N}_1, \mathfrak{N}_2, \ldots, \mathfrak{N}_\lambda</m> alle dasselbe zugehörige Primideal <m>\mathfrak{P}</m>, so ist auch ihr kleinstes gemeinsames Vielfaches <m>\mathfrak{Q} = [\mathfrak{N}_1, \mathfrak{N}_2, \ldots, \mathfrak{N}_\lambda]</m> primär und hat <m>\mathfrak{P}</m> zum zugehörigen Primideal. Ist umgekehrt <m>\mathfrak{Q} = [\mathfrak{N}_1 \ldots \mathfrak{N}_\lambda]</m> eine reduzierte Darstellung für das primäre Ideal <m>\mathfrak{Q}</m>, so sind alle <m>\mathfrak{N}_i</m> primär und besitzen als zugehöriges Primideal das zugehörige Primideal <m>\mathfrak{P}</m> von <m>\mathfrak{Q}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Zum Nachweis des ersten Teiles der Behauptung sei zunächst bemerkt, daß aus <m>\mathfrak{P}^{\rho_i} \equiv 0\,(\mathfrak{N}_i)</m> für jedes <m>i</m> auch folgt: <m>\mathfrak{P}^\tau \equiv 0\,(\mathfrak{Q})</m>, wo <m>\tau</m> den größten der Indizes <m>\rho_i</m> bedeutet. Da <m>\mathfrak{P}</m> ferner auch Teiler von <m>\mathfrak{Q}</m> ist, ist <m>\mathfrak{P}</m> notwendig das zugehörige Primideal, wenn <m>\mathfrak{Q}</m> primär ist. Aus<fn xml:id="noether-1921-2-corrected-5">The original prints <m>\mathfrak{B}^k \not\equiv (\mathfrak{N}_i)</m>, an apparent misprint. Non-divisibility is written <m>\not\equiv 0\,(\ )</m> throughout, as in the first line of the same display.</fn>
+            <md>
+                <mrow>\amp \mathfrak{A} \cdot \mathfrak{B} \equiv 0\,(\mathfrak{Q}); \amp \amp \mathfrak{B}^k \not\equiv 0\,(\mathfrak{Q}) \quad \text{(für jedes } k\text{)}</mrow>
+                <mrow>\text{folgt somit} \quad \amp \mathfrak{B} \not\equiv 0\,(\mathfrak{P}); \amp \text{also} \quad \amp \mathfrak{B}^k \not\equiv 0\,(\mathfrak{N}_i) \quad \text{(für jedes } k\text{)};</mrow>
+                <mrow>\text{und somit} \quad \amp \mathfrak{A} \equiv 0\,(\mathfrak{N}_i); \amp \text{also} \quad \amp \mathfrak{A} \equiv 0\,(\mathfrak{Q}),</mrow>
+            </md>
+            womit <m>\mathfrak{Q}</m> als primär, <m>\mathfrak{P}</m> als zugehöriges Primideal erwiesen ist.
+        </p>
+        <!-- page 43 (PDF 49) -->
+        <p>
+            Sei umgekehrt vorerst
+            <md>
+                <mrow>\mathfrak{Q} = [\mathfrak{N}_1 \ldots \mathfrak{N}_\lambda] = [\mathfrak{N}_i, \mathfrak{L}_i]</mrow>
+            </md>
+            eine kürzeste Darstellung von <m>\mathfrak{Q}</m> durch <em>primäre</em> Ideale <m>\mathfrak{N}_i</m> und seien jeweils <m>\mathfrak{P}_i</m> die zugehörigen Primideale. Aus
+            <md>
+                <mrow>\mathfrak{L}_i \cdot \mathfrak{N}_i \equiv 0\,(\mathfrak{Q}); \qquad \mathfrak{L}_i \not\equiv 0\,(\mathfrak{Q})</mrow>
+            </md>
+            (wegen der kürzesten Darstellung) kommt dann:
+            <md>
+                <mrow>\mathfrak{N}_i^{\sigma_i} \equiv 0\,(\mathfrak{Q}); \quad \text{oder} \quad \mathfrak{P}_i^{\rho_i \sigma_i} \equiv 0\,(\mathfrak{Q}).</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>\mathfrak{P}_i</m> zugleich Teiler von <m>\mathfrak{Q}</m> ist, stimmt also <m>\mathfrak{P}_i</m> für jedes <m>i</m> mit dem zugehörigen Primideal <m>\mathfrak{P}</m> von <m>\mathfrak{Q}</m> überein.
+        </p>
+        <p>
+            Es ist noch zu zeigen, daß bei <em>jeder reduzierten</em> Darstellung <m>\mathfrak{Q} = [\mathfrak{N}_1 \ldots \mathfrak{N}_\lambda]</m> die <m>\mathfrak{N}_i</m> primär sind<!-- Original: footnote 22 --><fn xml:id="noether-1921-2-fn-22">Daß hier die reduzierte Darstellung wesentlich ist, zeigt das Beispiel der nicht-reduzierten Darstellung: <m>\mathfrak{Q} = (x^2, xy, y^\lambda) = [(x^2, xy, y^2, yz), (x, y^\lambda)]</m>, wo <m>\lambda \geqq 2</m>. Hier ist <m>(x^2, xy, y^2, yz) = [(x^2, y), (x, y^2, z)]</m> nach dem oben Bewiesenen nicht primär; denn letztere Darstellung ist eine kürzeste durch primäre Ideale, aber die zugehörigen Primideale <m>(x, y)</m> und <m>(x, y, z)</m> sind verschieden. (<m>\mathfrak{Q}</m> ist nach <xref ref="noether-1921-2-fn-19" text="custom">19)</xref> primär.)</fn><fn xml:id="noether-1921-2-corrected-6">The original prints <m>\mathfrak{Q} = [x^2, xy, y^\lambda]</m>, an apparent misprint. Square brackets denote the least common multiple; the ideal meant is the one of footnote 19, <m>(x^2, xy, y^\lambda)</m>, to which the footnote itself refers.</fn>. Dazu löse man die <m>\mathfrak{N}_i</m> in ihre irreduziblen Ideale <m>\mathfrak{B}</m> auf; in der so entstehenden <em>kürzesten</em> Darstellung <m>\mathfrak{Q} = [\mathfrak{B}_1 \ldots \mathfrak{B}_\mu]</m> ist dann jedes Ideal primär und besitzt nach dem eben Bewiesenen <m>\mathfrak{P}</m> als zugehöriges Primideal. Dann gilt aber nach dem oben bewiesenen ersten Teil des Satzes das gleiche für jedes <m>\mathfrak{N}_i</m>, womit <em>Satz</em> <xref ref="noether-1921-2-satz-8" text="custom">VIII</xref> <em>vollständig bewiesen ist</em>.
+        </p>
+        <!-- Original: unnumbered Zusatz (to Satz VIII), PDF 49 -->
+        <corollary xml:id="noether-1921-2-zusatz-satz-8">
+            <title>Zusatz</title>
+            <statement>
+                <p>
+                    Hieraus folgt noch, daß ein <em>Primideal notwendig irreduzibel</em> ist.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Denn aus der reduzierten Darstellung <m>\mathfrak{P} = [\mathfrak{N}, \mathfrak{L}]</m> kommt nach <xref ref="noether-1921-2-satz-8" text="custom">Satz VIII</xref>: <m>\mathfrak{N} \equiv 0\,(\mathfrak{P})</m>; also wegen <m>\mathfrak{P} \equiv 0\,(\mathfrak{N})</m> auch <m>\mathfrak{P} = \mathfrak{N}</m> und ebenso <m>\mathfrak{P} = \mathfrak{L}</m>. Die Irreduzibilität von <m>\mathfrak{P}</m> ergibt sich auch direkt: denn aus <m>\mathfrak{P} = [\mathfrak{N}, \mathfrak{L}]</m> folgt: <m>\mathfrak{N} \cdot \mathfrak{L} \equiv 0\,(\mathfrak{P})</m>; <m>\mathfrak{N} \not\equiv 0\,(\mathfrak{P})</m><fn xml:id="noether-1921-2-corrected-7">The original prints <m>\mathfrak{N} \not\equiv (\mathfrak{P})</m>, an apparent misprint. The parallel clause next to it reads <m>\mathfrak{L} \not\equiv 0\,(\mathfrak{P})</m>.</fn>; <m>\mathfrak{L} \not\equiv 0\,(\mathfrak{P})</m> im Widerspruch zu der Definitionseigenschaft des Primideals.
+        </p>
+        <p>
+            Seien jetzt
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{Q}_1 \ldots \mathfrak{Q}_\alpha] = [\bar{\mathfrak{Q}}_1 \ldots \bar{\mathfrak{Q}}_\beta]</mrow>
+            </md>
+            zwei reduzierte Darstellungen von <m>\mathfrak{M}</m> als kleinstes gemeinsames Vielfaches von größten primären Idealen. Indem man die <m>\mathfrak{Q}</m> in ihre irreduziblen Ideale <m>\mathfrak{B}</m>, die <m>\bar{\mathfrak{Q}}</m> entsprechend in die irreduziblen Ideale <m>\mathfrak{D}</m> auflöst, kommen zwei reduzierte Darstellungen für <m>\mathfrak{M}</m> als kleinstes gemeinsames Vielfaches von irreduziblen Idealen, bei denen nach <xref ref="noether-1921-2-satz-7" text="custom">Satz VII</xref> sowohl die Anzahl der Komponenten wie die zugehörigen Primideale übereinstimmen. Nach <xref ref="noether-1921-2-satz-8" text="custom">Satz VIII</xref> besitzen dabei alle bei einem festem <m>\mathfrak{Q}_i</m> auftretenden irreduziblen Ideale <m>\mathfrak{B}</m> <em>dasselbe zugehörige Primideal</em> <m>\mathfrak{P}_i</m>; während das zu <m>\mathfrak{Q}_k</m> gehörige <m>\mathfrak{P}_k</m> notwendig davon verschieden ist, da sonst nach <xref ref="noether-1921-2-satz-8" text="custom">Satz VIII</xref> keine Darstellung
+            <!-- page 44 (PDF 50) -->
+            durch größte primäre Ideale vorläge. Die Anzahl <m>\alpha</m> der <m>\mathfrak{Q}</m> ist also gleich der Anzahl der verschiedenen zugehörigen Primideale <m>\mathfrak{P}</m> der <m>\mathfrak{B}</m>; diese verschiedenen <m>\mathfrak{P}</m> bilden die zugehörigen Primideale der <m>\mathfrak{Q}</m>. Das gleiche gilt von den <m>\bar{\mathfrak{Q}}</m> in bezug auf ihre Auflösung in die <m>\mathfrak{D}</m>. Aus <xref ref="noether-1921-2-satz-7" text="custom">Satz VII</xref> folgt also die <em>Anzahlgleichheit der <m>\mathfrak{Q}</m> und <m>\bar{\mathfrak{Q}}</m></em>, und das <em>Übereinstimmen ihrer zugehörigen Primideale</em>. Zugleich zeigt sich, daß die am Anfang des Paragraphen angegebene Zusammenfassung der irreduziblen Ideale zu größten primären darin besteht, alle mit demselben zugehörigen Primideal, und nur diese, zusammenzufassen. <xref ref="noether-1921-2-satz-8" text="custom">Satz VIII</xref> zeigt weiter die Irreduzibilitätseigenschaft der größten primären Ideale: Sie lassen keine reduzierte Darstellung als kleinstes gemeinsames Vielfaches von größten primären zu.
+        </p>
+        <p>
+            Zusammenfassend<fn xml:id="noether-1921-2-corrected-8">The original prints <q>Zusamenfassend</q>, an apparent typo.</fn> ist bewiesen:
+        </p>
+        <!-- Original: Satz IX -->
+        <theorem xml:id="noether-1921-2-satz-9">
+            <title>IX</title>
+            <statement>
+                <p>
+                    Bei zwei reduzierten Darstellungen eines Ideals als kleinstes gemeinsames Vielfaches von größten primären Idealen stimmen die Anzahl der Komponenten und die zugehörigen Primideale, die alle voneinander verschieden sind, überein. M. a. W.: Jedem <m>\mathfrak{Q}</m> läßt sich eineindeutig ein <m>\bar{\mathfrak{Q}}</m> zuordnen, derart, daß eine Potenz von <m>\mathfrak{Q}</m> durch <m>\bar{\mathfrak{Q}}</m> teilbar ist, und umgekehrt<!-- Original: footnote 23 --><fn xml:id="noether-1921-2-fn-23">Ein Beispiel verschiedener Darstellungen ist das in <xref ref="noether-1921-2-fn-12" text="custom">12)</xref> zu <xref ref="noether-1921-2-satz-2" text="custom">Satz II</xref> gegebene: <m>(x^2, xy) = [(x), (x^2, \mu x + y)]</m> für beliebiges <m>\mu</m>. Da die zugehörigen Primideale <m>\mathfrak{P}_1 = (x)</m>; <m>\mathfrak{P}_2 = (x, y)</m> voneinander verschieden sind, handelt es sich um größte primäre Ideale. <mdash/> Für die Eindeutigkeit der <q>isolierten</q> größten primären Ideale vgl. <xref ref="noether-1921-2-section-7" text="custom">§ 7</xref>.</fn>. <mdash/> Die <m>\mathfrak{Q}</m> und <m>\bar{\mathfrak{Q}}</m> haben Irreduzibilitätseigenschaft in bezug auf die Zerlegung in größte primäre Ideale.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: unnumbered Zusatz (to Satz IX), PDF 50 -->
+        <corollary xml:id="noether-1921-2-zusatz-satz-9">
+            <title>Zusatz</title>
+            <statement>
+                <p>
+                    Es sei bemerkt, daß <xref ref="noether-1921-2-satz-9" text="custom">Satz IX</xref> im wesentlichen erhalten bleibt, wenn man anstatt reduzierter nur <em>kürzeste</em> Darstellung voraussetzt.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Ist dann etwa <m>\mathfrak{M} = [\mathfrak{Q}_1 \ldots \mathfrak{Q}_i^* \ldots \mathfrak{Q}_\alpha]</m> reduziert in bezug auf <m>\mathfrak{Q}_i^*</m>, und <m>\mathfrak{Q}_i^*</m> ein echter Teiler von <m>\mathfrak{Q}_i</m>, <m>\mathfrak{L}_i</m> das Komplement von <m>\mathfrak{Q}_i</m>, so kommt nach <xref ref="noether-1921-2-hilfssatz-4" text="custom">Hilfssatz IV</xref>: <m>\mathfrak{Q}_i = [\mathfrak{Q}_i^*, (\mathfrak{L}_i, \mathfrak{Q}_i)]</m>; und diese Darstellung ist reduziert in bezug auf <m>\mathfrak{Q}_i^*</m>. Nach <xref ref="noether-1921-2-satz-8" text="custom">Satz VIII</xref>, bei dessen Anwendung nötigenfalls <m>(\mathfrak{L}_i, \mathfrak{Q}_i)</m> durch einen echten Teiler zu ersetzen ist, ist also <m>\mathfrak{Q}_i^*</m> primär und hat dasselbe zugehörige Primideal <m>\mathfrak{P}_i</m> wie <m>\mathfrak{Q}_i</m>. Die Fortsetzung des Verfahrens zeigt, daß jeder solchen Darstellung eine reduzierte durch größte primäre Ideale zugeordnet werden kann, derart, daß die Anzahl der Komponenten und die zugehörigen Primideale übereinstimmen. <em>Es gilt also auch bei kürzester Darstellung, daß bei zwei verschiedenen Darstellungen die Anzahl der Komponenten und die zugehörigen Primideale übereinstimmen.</em>
+        </p>
+        <p>
+            Die derart <em>eindeutig</em> definierten zugehörigen, voneinander verschiedenen Primideale sollen kurz als <q><term>die zugehörigen Primideale von <m>\mathfrak{M}</m></term></q> bezeichnet werden.
+        </p>
+    </section>
+
+    <!-- page 45 (PDF 51) -->
+    <!-- Original: § 6 -->
+    <section xml:id="noether-1921-2-section-6">
+        <title>Eindeutige Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von relativprim-irreduziblen Idealen</title>
+        <!-- Original: Definition V -->
+        <definition xml:id="noether-1921-2-definition-5">
+            <title>V</title>
+            <statement>
+                <p>
+                    Ein Ideal <m>\mathfrak{R}</m> heißt <term>relativprim</term> zu <m>\mathfrak{S}</m>, wenn aus <m>\mathfrak{T} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m> notwendig folgt: <m>\mathfrak{T} \equiv 0\,(\mathfrak{S})</m>. Ist sowohl <m>\mathfrak{R}</m> zu <m>\mathfrak{S}</m>, wie <m>\mathfrak{S}</m> zu <m>\mathfrak{R}</m> relativprim, so heißen <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> <term>gegenseitig relativprim</term><!-- Original: footnote 24 --><fn xml:id="noether-1921-2-fn-24">Die Bedingung des relativprim ist nicht symmetrisch. Z. B. ist <m>\mathfrak{R} = (x^2, y)</m> relativprim zu <m>\mathfrak{S} = (x)</m>; aber <m>\mathfrak{S}</m> ist nicht relativprim zu <m>\mathfrak{R}</m>, da <m>\mathfrak{S}^2 \equiv 0\,(\mathfrak{R})</m>, aber <m>\mathfrak{T} = \mathfrak{S} \not\equiv 0\,(\mathfrak{R})</m> wird.</fn>. Ein Ideal heißt <term>relativprim-irreduzibel</term>, wenn es sich nicht als kleinstes gemeinsames Vielfaches von gegenseitig relativprimen echten Teilern darstellen läßt.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Nimmt man insbesondere anstatt <m>\mathfrak{T}</m> den größten gemeinsamen Teiler <m>\mathfrak{T}_0</m> aller <m>\mathfrak{T}</m>, für die <m>\mathfrak{T} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m>, so wird auch <m>\mathfrak{T}_0 \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m> und <m>\mathfrak{S} \equiv 0\,(\mathfrak{T}_0)</m>. Es wird also <m>\mathfrak{T}_0 = \mathfrak{S}</m>, wenn <m>\mathfrak{R}</m> relativprim zu <m>\mathfrak{S}</m>; <m>\mathfrak{T}_0</m> ein echter Teiler von <m>\mathfrak{S}</m>, wenn <m>\mathfrak{R}</m> nicht relativprim zu <m>\mathfrak{S}</m><!-- Original: footnote 25 --><fn xml:id="noether-1921-2-fn-25">Dieses so definierte <m>\mathfrak{T}_0</m> stimmt überein mit dem <q>Residualmodul</q> von Lasker; und in seiner Ausdehnung auf Zahlenmoduln statt Ideale mit dem <q>Quotient</q> zweier Moduln bei Dedekind. Lasker, a. a. O. S. 49, Dedekind (<pubtitle>Zahlentheorie</pubtitle>), S. 504.</fn>.
+        </p>
+        <p>
+            Dem Eindeutigkeitsbeweis liegt zugrunde
+        </p>
+        <!-- Original: Satz X -->
+        <theorem xml:id="noether-1921-2-satz-10">
+            <title>X</title>
+            <statement>
+                <p>
+                    1. Ist <m>\mathfrak{R}</m> relativprim zu den Idealen <m>\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda</m>, so ist <m>\mathfrak{R}</m> auch relativprim zu ihrem kleinsten gemeinsamen Vielfachen <m>\mathfrak{S}</m>.
+                </p>
+                <p>
+                    2. Sind die Ideale <m>\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda</m> relativprim zu <m>\mathfrak{R}</m>, so ist auch ihr kleinstes gemeinsames Vielfaches <m>\mathfrak{S}</m> relativprim zu <m>\mathfrak{R}</m>.
+                </p>
+                <p>
+                    3. Ist <m>\mathfrak{R}</m> relativprim zu <m>\mathfrak{S}</m> und ist <m>\mathfrak{S} = [\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda]</m> eine reduzierte Darstellung für <m>\mathfrak{S}</m>, so ist <m>\mathfrak{R}</m> auch relativprim zu jedem <m>\mathfrak{S}_i</m>.
+                </p>
+                <p>
+                    4. Ist <m>\mathfrak{S}</m> relativprim zu <m>\mathfrak{R}</m>, so ist auch jeder Teiler <m>\mathfrak{S}_i</m> von <m>\mathfrak{S}</m> relativprim zu <m>\mathfrak{R}</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            1. Da aus <m>\mathfrak{T} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m> notwendig folgt: <m>\mathfrak{T} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S}_i)</m>, so wird nach Voraussetzung: <m>\mathfrak{T} \equiv 0\,(\mathfrak{S}_i)</m> und damit <m>\mathfrak{T} \equiv 0\,(\mathfrak{S})</m>.
+        </p>
+        <p>
+            2. Es sei <m>\mathfrak{C}_1 = [\mathfrak{S}_2 \ldots \mathfrak{S}_\lambda]</m>; <m>\mathfrak{C}_{12} = [\mathfrak{S}_3 \ldots \mathfrak{S}_\lambda]</m>; <m>\ldots</m>; <m>\mathfrak{C}_{12 \ldots \lambda-1} = \mathfrak{S}_\lambda</m> gesetzt. Aus <m>\mathfrak{T} \cdot \mathfrak{S} \equiv 0\,(\mathfrak{R})</m> folgt dann <m>\mathfrak{T} \cdot \mathfrak{C}_1 \cdot \mathfrak{S}_1 \equiv 0\,(\mathfrak{R})</m>; also nach Voraussetzung: <m>\mathfrak{T} \cdot \mathfrak{C}_1 \equiv 0\,(\mathfrak{R})</m>. Daraus folgt wieder: <m>\mathfrak{T} \cdot \mathfrak{C}_{12} \cdot \mathfrak{S}_2 \equiv 0\,(\mathfrak{R})</m>; also nach Voraussetzung <m>\mathfrak{T} \cdot \mathfrak{C}_{12} \equiv 0\,(\mathfrak{R})</m>, und schließlich: <m>\mathfrak{T} \cdot \mathfrak{C}_{12 \ldots \lambda-1} = \mathfrak{T} \cdot \mathfrak{S}_\lambda \equiv 0\,(\mathfrak{R})</m>; also <m>\mathfrak{T} \equiv 0\,(\mathfrak{R})</m>.
+        </p>
+        <p>
+            3. Es bedeute <m>\mathfrak{C}_i</m> das Komplement von <m>\mathfrak{S}_i</m>; aus <m>\mathfrak{T}_0 \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S}_i)</m> folgt dann wegen <m>\mathfrak{C}_i \cdot \mathfrak{R} \equiv 0\,(\mathfrak{C}_i)</m> auch <m>[\mathfrak{T}_0, \mathfrak{C}_i] \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m>.
+        </p>
+        <p>
+            Wäre nun <m>\mathfrak{T}_0</m> ein echter Teiler von <m>\mathfrak{S}_i</m>, so wäre wegen der reduzierten Darstellung <m>\mathfrak{S} = [\mathfrak{S}_i, \mathfrak{C}_i]</m> auch <m>[\mathfrak{T}_0, \mathfrak{C}_i]</m> ein echter Teiler von <m>\mathfrak{S}</m> gegen die Voraussetzung.
+        </p>
+        <!-- page 46 (PDF 52) -->
+        <p>
+            4. Aus <m>\mathfrak{T}_0 \cdot \mathfrak{S}_i \equiv 0\,(\mathfrak{R})</m>, wo <m>\mathfrak{T}_0</m> ein echter Teiler von <m>\mathfrak{R}</m>, folgt auch <m>\mathfrak{T}_0 \cdot \mathfrak{S} \equiv 0\,(\mathfrak{R})</m>; also wäre <m>\mathfrak{T}_0</m> echter Teiler von <m>\mathfrak{R}</m> gegen die Voraussetzung.
+        </p>
+        <p>
+            <xref ref="noether-1921-2-definition-5" text="custom">Definition V</xref> zeigt insbesondere, daß jedes Ideal relativprim zu dem aus <em>allen</em> Elementen von <m>\Sigma</m> bestehenden <term>Einheitsideal</term> <m>\mathfrak{O}</m> wird<!-- Original: footnote 26 --><fn xml:id="noether-1921-2-fn-26"><m>\mathfrak{O}</m> spielt nur in bezug auf Teilbarkeit und kleinstes gemeinsames Vielfaches, nicht in bezug auf Produktbildung die Rolle der Einheit. Es wird etwa <m>\mathfrak{O} = (x)</m> für den Bereich aller ganzzahligen Polynome von <m>x</m> ohne konstantes Glied; <m>\mathfrak{O} = (2)</m> für den Bereich aller geraden Zahlen.</fn>; die folgenden Sätze gelten aber nur für von <m>\mathfrak{O}</m> verschiedene Ideale.
+        </p>
+        <p>
+            Aus dem eben bewiesenen <xref ref="noether-1921-2-satz-10" text="custom">Satz X</xref> ergibt sich zunächst
+        </p>
+        <!-- Original: Hilfssatz V -->
+        <lemma xml:id="noether-1921-2-hilfssatz-5">
+            <title>V</title>
+            <statement>
+                <p>
+                    Jede Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von gegenseitig relativprimen, von <m>\mathfrak{O}</m> verschiedenen Idealen ist reduziert.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Sei <m>\mathfrak{M} = [\mathfrak{R}_1 \mathfrak{R}_2 \ldots \mathfrak{R}_\sigma] = [\mathfrak{R}_i, \mathfrak{L}_i]</m> eine solche Darstellung. Nach <xref ref="noether-1921-2-satz-10" text="custom">Satz X, 2</xref> ist dann auch <m>\mathfrak{L}_i</m> relativprim zu <m>\mathfrak{R}_i</m>; <m>\mathfrak{R}_i</m> kann also nicht in <m>\mathfrak{L}_i</m> aufgehen; die Darstellung wird eine kürzeste. Denn aus <m>\mathfrak{L}_i \equiv 0\,(\mathfrak{R}_i)</m>, wo <m>\mathfrak{L}_i</m> relativprim zu <m>\mathfrak{R}_i</m>, würde wegen <m>\mathfrak{O} \cdot \mathfrak{L}_i \equiv 0\,(\mathfrak{R}_i)</m> auch folgen: <m>\mathfrak{O} \equiv 0\,(\mathfrak{R}_i)</m>; also <m>\mathfrak{R}_i = \mathfrak{O}</m>, was nach Voraussetzung ausgeschlossen ist. Sei nun <m>\mathfrak{R}_i</m> durch den echten Teiler <m>\mathfrak{R}_i^*</m> ersetzbar, dann wird nach <xref ref="noether-1921-2-hilfssatz-2" text="custom">Hilfssatz II</xref> <m>\mathfrak{R}_i</m> reduzibel und es kommt: <m>\mathfrak{R}_i = [\mathfrak{R}_i^*, (\mathfrak{R}_i, \mathfrak{L}_i)]</m>. Ersetzt man hier gegebenenfalls <m>(\mathfrak{R}_i, \mathfrak{L}_i)</m> durch einen echten Teiler <m>(\mathfrak{R}_i, \mathfrak{L}_i)^*</m>, ebenso <m>\mathfrak{R}_i^*</m> durch einen echten Teiler, so daß eine reduzierte Darstellung für <m>\mathfrak{R}_i</m> entsteht, so zeigt <xref ref="noether-1921-2-satz-10" text="custom">Satz X, 3</xref>, daß <m>\mathfrak{L}_i</m> auch relativprim zu <m>(\mathfrak{R}_i, \mathfrak{L}_i)^*</m> wird, und dieses ist wegen der kürzesten Darstellung von <m>\mathfrak{O}</m> verschieden. Da aber <m>(\mathfrak{R}_i, \mathfrak{L}_i)^*</m> in <m>(\mathfrak{R}_i, \mathfrak{L}_i)</m> und <m>(\mathfrak{R}_i, \mathfrak{L}_i)</m> in <m>\mathfrak{L}_i</m> aufgeht, ist damit ein Widerspruch nachgewiesen.
+        </p>
+        <p>
+            Aus <xref ref="noether-1921-2-satz-10" text="custom">Satz X</xref> ergibt sich ferner der den Zusammenhang mit den zugehörigen Primidealen vermittelnde
+        </p>
+        <!-- Original: Satz XI -->
+        <theorem xml:id="noether-1921-2-satz-11">
+            <title>XI</title>
+            <statement>
+                <p>
+                    Ist <m>\mathfrak{R}</m> relativprim zu <m>\mathfrak{S}</m> und <m>\mathfrak{S}</m> von <m>\mathfrak{O}</m> verschieden, so ist kein zugehöriges Primideal von <m>\mathfrak{R}</m><!-- Original: footnote 27 --><fn xml:id="noether-1921-2-fn-27">Definition der zugehörigen Primideale von <m>\mathfrak{R}</m> in <xref ref="noether-1921-2-section-5" text="custom">§ 5</xref>, Schluß.</fn> durch ein zugehöriges Primideal von <m>\mathfrak{S}</m> teilbar. Findet umgekehrt keine solche Teilbarkeit statt, so ist <m>\mathfrak{R}</m> relativprim zu <m>\mathfrak{S}</m>, und natürlich <m>\mathfrak{S}</m> von <m>\mathfrak{O}</m> verschieden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Seien
+            <md>
+                <mrow>\mathfrak{R} = [\mathfrak{Q}_1 \ldots \mathfrak{Q}_\alpha], \qquad \mathfrak{S} = [\mathfrak{Q}_1^* \ldots \mathfrak{Q}_\beta^*]</mrow>
+            </md>
+            reduzierte Darstellungen von <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> durch größte primäre Ideale; <m>\mathfrak{P}_1 \ldots \mathfrak{P}_\alpha</m>, <m>\mathfrak{P}_1^* \ldots \mathfrak{P}_\beta^*</m> die zugehörigen Primideale. Wir zeigen die Behauptung in der Form: Ist ein <m>\mathfrak{P}</m> durch ein <m>\mathfrak{P}^*</m> teilbar, so kann <m>\mathfrak{R}</m> nicht relativprim zu <m>\mathfrak{S}</m> sein, und umgekehrt.
+        </p>
+        <p>
+            Sei also <m>\mathfrak{P}_\mu \equiv 0\,(\mathfrak{P}_\nu^*)</m> und folglich auch: <m>\mathfrak{Q}_\mu \equiv 0\,(\mathfrak{P}_\nu^*)</m>, woraus nach Definition von <m>\mathfrak{P}_\nu^*</m> folgt: <m>\mathfrak{Q}_\mu^{\sigma_\nu} \equiv 0\,(\mathfrak{Q}_\nu^*)</m>, also auch <m>\mathfrak{R}^{\sigma_\nu} \equiv 0\,(\mathfrak{Q}_\nu^*)</m>. Es sei
+            <!-- page 47 (PDF 53) -->
+            nun <m>\mathfrak{R}^\tau</m> die niedrigste Potenz von <m>\mathfrak{R}</m>, die durch <m>\mathfrak{Q}_\nu^*</m> teilbar ist. Für <m>\tau = 1</m> wird <m>\mathfrak{R}</m> durch <m>\mathfrak{Q}_\nu^*</m> teilbar; da aber nach Voraussetzung <m>\mathfrak{S}</m> von <m>\mathfrak{O}</m> verschieden, wird <m>\mathfrak{R}</m> also nicht relativprim zu <m>\mathfrak{Q}_\nu^*</m>. Für <m>\tau \geqq 2</m> wird <m>\mathfrak{R}^{\tau-1} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{Q}_\nu^*)</m>, <m>\mathfrak{R}^{\tau-1} \not\equiv 0\,(\mathfrak{Q}_\nu^*)</m>, also <m>\mathfrak{R}</m> nicht relativprim zu <m>\mathfrak{Q}_\nu^*</m><!-- Original: footnote 28 --><fn xml:id="noether-1921-2-fn-28"><m>\mathfrak{R}^0</m> ist nicht definiert, da <m>\Sigma</m> die Einheit nicht zu enthalten braucht; daher mußte der Fall <m>\tau = 1</m> vorweggenommen werden. <m>\tau = 0</m> ist auch in dem Fall, wo <m>\Sigma</m> eine Einheit enthält, durch die Voraussetzung über <m>\mathfrak{S}</m> ausgeschlossen.</fn>; und folglich ist in beiden Fällen nach <xref ref="noether-1921-2-satz-10" text="custom">Satz X, 3</xref> auch <m>\mathfrak{R}</m> nicht relativprim zu <m>\mathfrak{S}</m>.
+        </p>
+        <p>
+            Ist umgekehrt <m>\mathfrak{R}</m> nicht relativprim zu <m>\mathfrak{S}</m>, so ist nach <xref ref="noether-1921-2-satz-10" text="custom">Satz X, 1</xref> auch <m>\mathfrak{R}</m> nicht relativprim zu mindestens einem <m>\mathfrak{Q}_\nu^*</m>. Es gilt also: <m>\mathfrak{T}_0 \cdot \mathfrak{R} \equiv 0\,(\mathfrak{Q}_\nu^*)</m>; <m>\mathfrak{T}_0 \not\equiv 0\,(\mathfrak{Q}_\nu^*)</m>, und daraus, da <m>\mathfrak{Q}_\nu^*</m> primär ist: <m>\mathfrak{R}^\tau \equiv 0\,(\mathfrak{Q}_\nu^*)</m>, also auch <m>\mathfrak{Q}_1^\tau \ldots \mathfrak{Q}_\alpha^\tau \equiv 0\,(\mathfrak{Q}_\nu^*)</m>. Daraus folgt aber für die zugehörigen Primideale: <m>\mathfrak{P}_1^{\tau \rho_1} \ldots \mathfrak{P}_\alpha^{\tau \rho_\alpha} \equiv 0\,(\mathfrak{P}_\nu^*)</m>; und nach der Eigenschaft der Primideale geht folglich <m>\mathfrak{P}_\nu^*</m> in mindestens einem <m>\mathfrak{P}</m> auf, womit <em>Satz</em> <xref ref="noether-1921-2-satz-11" text="custom">XI</xref> <em>bewiesen</em> ist.
+        </p>
+        <p>
+            Aus <xref ref="noether-1921-2-satz-10" text="custom">Satz X</xref> und <xref ref="noether-1921-2-satz-11" text="custom">XI</xref> ergibt sich nun die <em>Existenz</em><!-- Original: footnote 29 --><fn xml:id="noether-1921-2-fn-29">Die Existenz der Zerlegung läßt sich auch direkt beweisen, in genauer Analogie mit der in <xref ref="noether-1921-2-section-2" text="custom">§ 2</xref> nachgewiesenen Existenz der Zerlegung in endlich viele irreduzible Ideale.</fn> <em>und Eindeutigkeit der Zerlegung in relativprim-irreduzible Ideale</em> wie folgt:
+        </p>
+        <p>
+            Sei <m>\mathfrak{M} = [\mathfrak{Q}_1 \ldots \mathfrak{Q}_\alpha]</m> eine reduzierte (oder wenigstens kürzeste) Darstellung von <m>\mathfrak{M}</m> durch größte primäre Ideale; <m>\mathfrak{P}_1 \ldots \mathfrak{P}_\alpha</m> die zugehörigen Primideale. Wir fassen die <m>\mathfrak{P}</m> derart in Gruppen zusammen, daß <em>kein Ideal einer Gruppe teilbar wird durch ein Ideal einer davon verschiedenen Gruppe, während die einzelne Gruppe sich nicht in zwei Teilgruppen spalten läßt, denen beiden diese Eigenschaft zukommt</em>. Um eine solche Gruppeneinteilung zu konstruieren, ist zu bemerken, daß nach Definition die einzelne Gruppe <m>G</m> neben jedem Ideal <m>\mathfrak{P}</m> auch alle seine in <m>\mathfrak{P}_1 \ldots \mathfrak{P}_\alpha</m> vorkommenden Teiler und Vielfachen (d. h. durch <m>\mathfrak{P}</m> teilbaren) enthalten muß. Seien etwa <m>\mathfrak{P}^{(i_1)}</m> alle Vielfachen von <m>\mathfrak{P}</m>, <m>\mathfrak{P}^{(i_1)}_{j_1}</m> alle Teiler von <m>\mathfrak{P}^{(i_1)}</m>, <m>\mathfrak{P}^{(i_1 i_2)}_{j_1}</m> alle Vielfachen von <m>\mathfrak{P}^{(i_1)}_{j_1}</m> usf.; allgemein <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m> alle Vielfachen von <m>\mathfrak{P}^{(i_1 \ldots i_{\lambda-1})}_{j_1 \ldots j_{\lambda-1}}</m>, <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_\lambda}</m> alle Teiler von <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m>. Da es sich im ganzen nur um endlich viele Ideale <m>\mathfrak{P}</m> handelt, muß das Verfahren nach endlich vielen Schritten abbrechen; d. h. kein von allen vorangehenden verschiedenes Ideal liefern. Der so gewonnene Inbegriff von Idealen <m>\mathfrak{P}</m> bildet nun tatsächlich eine Gruppe <m>G</m> von den gewünschten Eigenschaften.
+        </p>
+        <p>
+            Denn nach Definition enthält <m>G</m> neben jedem <m>\mathfrak{P}^{(i_1 \ldots i_{\lambda-1})}_{j_1 \ldots j_{\lambda-1}}</m> auch alle Vielfachen <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m>, neben jedem <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m> auch alle Teiler <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_\lambda}</m><!-- The opening bracket of this superscript is printed reversed, ")i₁ … i_λ)". -->. Darunter sind aber auch alle Teiler der <m>\mathfrak{P}^{(i_1 \ldots i_{\lambda-1})}_{j_1 \ldots j_{\lambda-1}}</m> enthalten, während
+            <!-- page 48 (PDF 54) -->
+            die Vielfachen der <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m> selbst wieder <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m> sind. Die nicht in <m>G</m> enthaltenen Ideale können also weder Teiler noch Vielfache der in <m>G</m> enthaltenen sein. <m>G</m> erfüllt aber auch die Irreduzibilitätsbedingung. Denn liegt eine Einteilung in zwei Teilgruppen <m>G^{(1)}</m> und <m>G^{(2)}</m> vor, und enthält <m>G^{(1)}</m> etwa <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_\lambda}</m> (bzw. <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m>), so enthält es auch alle vorangehenden, da diese abwechselnd Vielfache und Teiler (bzw. Teiler und Vielfache) sind, also auch <m>\mathfrak{P}</m> und damit die ganze Gruppe <m>G</m>. Verfährt man mit den nicht in <m>G</m> enthaltenen Idealen entsprechend, so kommt damit eine Gruppeneinteilung <m>G_1 \ldots G_\sigma</m> aller <m>\mathfrak{P}</m>, der die gewünschten Eigenschaften zukommen. Eine solche <em>Gruppeneinteilung ist eindeutig;</em> denn sei <m>G_1' \ldots G_\tau'</m> eine zweite Einteilung und <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_\lambda}</m> (bzw. <m>\mathfrak{P}^{(i_1 \ldots i_\lambda)}_{j_1 \ldots j_{\lambda-1}}</m>) ein Element von <m>G_i'</m>, so enthält nach dem obigen <m>G_i'</m> die ganze Gruppe <m>G</m> und ist also wegen der Irreduzibilitätseigenschaft mit <m>G</m> identisch.
+        </p>
+        <p>
+            Bedeuten nun <m>\mathfrak{P}_{i\mu}</m> (wo <m>\mu</m> von 1 bis <m>\lambda_i</m> läuft), die in einer Gruppe <m>G_i</m> zusammengefaßten Ideale <m>\mathfrak{P}</m>, so sind, da die <m>\mathfrak{P}</m> alle voneinander verschieden sind, die einer kürzesten Darstellung entsprechenden primären Ideale <m>\mathfrak{Q}_{i\mu}</m> eindeutig bestimmt. Setzen wir
+            <md>
+                <mrow>\mathfrak{R}_i = [\mathfrak{Q}_{i1} \ldots \mathfrak{Q}_{i\lambda_i}], \quad \text{so kommt} \quad \mathfrak{M} = [\mathfrak{R}_1 \ldots \mathfrak{R}_\sigma];</mrow>
+            </md>
+            wir zeigen, daß dadurch eine <em>Zerlegung von <m>\mathfrak{M}</m> in relativprim-irreduzible Ideale</em> erreicht ist. Zunächst ist zu bemerken, daß <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> anwendbar bleibt, auch wenn <m>\mathfrak{R}_i = [\mathfrak{Q}_{i_1} \ldots \mathfrak{Q}_{i\lambda_i}]</m> nur eine kürzeste Darstellung ist, da nach dem <xref ref="noether-1921-2-zusatz-satz-9" text="custom">Zusatz zu Satz IX</xref> die zugehörigen Primideale dadurch schon eindeutig definiert sind. Da nun kein zugehöriges Primideal <m>\mathfrak{P}_{i\mu}</m> von <m>\mathfrak{R}_i</m> durch ein zugehöriges Primideal <m>\mathfrak{P}_{j\nu}</m> von <m>\mathfrak{R}_j</m> teilbar ist, und umgekehrt, sind nach <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> <m>\mathfrak{R}_i</m> und <m>\mathfrak{R}_j</m> gegenseitig relativprim; und jedes einzelne <m>\mathfrak{R}_i</m> ist nach <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> wegen der Irreduzibilitätseigenschaft der Gruppe <m>G_i</m> relativprim-irreduzibel, da bei Reduzibilität stets von <m>\mathfrak{O}</m> verschiedene Ideale in Betracht kommen. Nach <xref ref="noether-1921-2-hilfssatz-5" text="custom">Hilfssatz V</xref> handelt es sich ferner um eine reduzierte Darstellung, auch wenn man ursprünglich nur von einer kürzesten Darstellung durch die <m>\mathfrak{Q}</m> ausgegangen war. Umgekehrt führt nach <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> jede Zerlegung in relativprim-irreduzible Ideale auf die angegebene Gruppeneinteilung der <m>\mathfrak{P}_{i\mu}</m>.
+        </p>
+        <p>
+            Sei nun <m>\mathfrak{M} = [\bar{\mathfrak{R}}_1 \ldots \bar{\mathfrak{R}}_\tau]</m> eine <em>zweite Darstellung von <m>\mathfrak{M}</m> durch relativprim-irreduzible Ideale</em>, die nach <xref ref="noether-1921-2-hilfssatz-5" text="custom">Hilfssatz V</xref> reduziert ist. Da dann, wie die Auflösung der <m>\bar{\mathfrak{R}}</m> in größte primäre Ideale zeigt, die zugehörigen Primideale übereinstimmen, stimmen also auch die Gruppeneinteilungen dieser Primideale, deren Eindeutigkeit oben bewiesen, überein. Es wird somit <m>\tau = \sigma</m>; und die Bezeichnung läßt sich so wählen, daß
+            <!-- page 49 (PDF 55) -->
+            <m>\mathfrak{R}_i, \bar{\mathfrak{R}}_i</m> zu derselben Gruppe gehören. Sei dann
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{R}_i, \mathfrak{L}_i] = [\bar{\mathfrak{R}}_i, \bar{\mathfrak{L}}_i]</mrow>
+            </md>
+            die Darstellung durch Ideal und Komplement. Dann wird, da <m>\bar{\mathfrak{R}}_i</m> derselben Gruppe zugeordnet ist wie <m>\mathfrak{R}_i</m>, nach <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> auch <m>\mathfrak{L}_i</m> <em>relativprim zu <m>\bar{\mathfrak{R}}_i</m></em>, und <m>\bar{\mathfrak{L}}_i</m> <em>relativprim zu <m>\mathfrak{R}_i</m></em>. Wegen
+            <md>
+                <mrow>\mathfrak{R}_i \cdot \mathfrak{L}_i \equiv 0\,(\bar{\mathfrak{R}}_i), \qquad \bar{\mathfrak{R}}_i \cdot \bar{\mathfrak{L}}_i \equiv 0\,(\mathfrak{R}_i)</mrow>
+            </md>
+            kommt somit
+            <md>
+                <mrow>\mathfrak{R}_i \equiv 0\,(\bar{\mathfrak{R}}_i); \qquad \bar{\mathfrak{R}}_i \equiv 0\,(\mathfrak{R}_i); \qquad \mathfrak{R}_i = \bar{\mathfrak{R}}_i.</mrow>
+            </md>
+            Damit ist bewiesen:
+        </p>
+        <!-- Original: Satz XII -->
+        <theorem xml:id="noether-1921-2-satz-12">
+            <title>XII</title>
+            <statement>
+                <p>
+                    Jedes Ideal läßt sich eindeutig darstellen als kleinstes gemeinsames Vielfaches von endlich vielen gegenseitig relativprimen und relativprim-irreduziblen Idealen.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="noether-1921-2-section-7">
+        <title>Eindeutigkeit der isolierten Ideale</title>
+        <!-- Original: Definition VI -->
+        <definition xml:id="noether-1921-2-definition-6">
+            <title>VI</title>
+            <statement>
+                <p>
+                    Ist die kürzeste Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}]</m> reduziert in bezug auf <m>\mathfrak{L}</m>, so heißt <m>\mathfrak{R}</m> <term>isoliertes Ideal</term>, wenn kein zugehöriges Primideal von <m>\mathfrak{R}</m> in einem zugehörigen Primideal von <m>\mathfrak{L}</m> aufgeht, m. a. W., wenn <m>\mathfrak{L}</m> relativ prim zu <m>\mathfrak{R}</m> ist.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Danach erfüllt die Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}]</m> die Bedingungen der Darstellung <m>\mathfrak{M} = [\mathfrak{R}_i, \mathfrak{L}_i]</m> in <xref ref="noether-1921-2-hilfssatz-5" text="custom">Hilfssatz V</xref>, und mit <xref ref="noether-1921-2-hilfssatz-5" text="custom">Hilfssatz V</xref> ist bewiesen:
+        </p>
+        <!-- Original: Hilfssatz VI -->
+        <lemma xml:id="noether-1921-2-hilfssatz-6">
+            <title>VI</title>
+            <statement>
+                <p>
+                    Ist <m>\mathfrak{R}</m> isoliertes Ideal der in bezug auf <m>\mathfrak{L}</m> reduzierten, kürzesten Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}]</m>, so ist die Darstellung auch reduziert in bezug auf <m>\mathfrak{R}</m>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Da es sich also bei isolierten Idealen um reduzierte Darstellung handelt, ergänzen sich die bei der Zerlegung von <m>\mathfrak{R}</m> und <m>\mathfrak{L}</m> in <em>irreduzible</em> Ideale auftretenden zugehörigen Primideale zu den eindeutig bestimmten, bei der entsprechenden Zerlegung von <m>\mathfrak{M}</m> auftretenden zugehörigen Primidealen.
+        </p>
+        <p>
+            Es geht somit kein zu der Zerlegung in irreduzible Ideale gehöriges Primideal von <m>\mathfrak{R}</m> in den übrigen, zu der entsprechenden Zerlegung von <m>\mathfrak{M}</m> gehörigen Primidealen auf. Ist umgekehrt diese Bedingung erfüllt, und tritt <m>\mathfrak{R}</m> in mindestens einer in bezug auf <m>\mathfrak{R}</m> reduzierten Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}]</m>, also auch in einer reduzierten Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}^*]</m> auf, so ist <m>\mathfrak{R}</m> nach <xref ref="noether-1921-2-definition-6" text="custom">Definition VI</xref> isoliert. Daraus ergibt sich die von dem speziellen Komplement <m>\mathfrak{L}</m> unabhängige
+        </p>
+        <!-- Original: Definition VIa -->
+        <definition xml:id="noether-1921-2-definition-6a">
+            <title>VIa</title>
+            <statement>
+                <p>
+                    <m>\mathfrak{R}</m> heißt <term>isoliertes Ideal</term>, wenn die zu der Zerlegung in irreduzible Ideale gehörigen Primideale von <m>\mathfrak{R}</m> nicht in den
+                    <!-- page 50 (PDF 56) -->
+                    übrigen, zu der entsprechenden Zerlegung von <m>\mathfrak{M}</m> gehörigen Primidealen aufgehen, und wenn <m>\mathfrak{R}</m> in mindestens einer in bezug auf <m>\mathfrak{R}</m> reduzierten Darstellung <m>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}]</m> auftritt<!-- Original: footnote 30 --><fn xml:id="noether-1921-2-fn-30">Würde man gewöhnliche zugehörige Primideale (<xref ref="noether-1921-2-section-5" text="custom">§ 5</xref> Schluß) einführen, so wäre als besondere Bedingung zuzufügen, daß diejenigen von <m>\mathfrak{L}</m> alle von denen von <m>\mathfrak{R}</m> verschieden sind. Nach der <xref ref="noether-1921-2-definition-6a" text="custom">Definition VIa</xref> braucht also die Darstellung nicht mehr reduziert in bezug auf das Komplement vorausgesetzt zu werden.</fn>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Seien nun
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{R}, \mathfrak{L}] = [\bar{\mathfrak{R}}, \bar{\mathfrak{L}}]</mrow>
+            </md>
+            zwei Darstellungen von <m>\mathfrak{M}</m> durch isolierte Ideale <m>\mathfrak{R}</m> und <m>\bar{\mathfrak{R}}</m> und Komplemente <m>\mathfrak{L}</m> und <m>\bar{\mathfrak{L}}</m>; derart, daß die zugehörigen Primideale von <m>\mathfrak{R}</m> und <m>\bar{\mathfrak{R}}</m> übereinstimmen. Ersetzt man <m>\mathfrak{L}</m> und <m>\bar{\mathfrak{L}}</m> durch solche Teiler <m>\mathfrak{L}^*</m> und <m>\bar{\mathfrak{L}}^*</m>, daß die Darstellungen reduziert werden, so stimmen also auch die zugehörigen Primideale von <m>\mathfrak{L}^*</m> und <m>\bar{\mathfrak{L}}^*</m> überein; nach <xref ref="noether-1921-2-satz-11" text="custom">Satz XI</xref> wird also <m>\mathfrak{L}^*</m> relativprim zu <m>\bar{\mathfrak{R}}</m>, <m>\bar{\mathfrak{L}}^*</m> relativprim zu <m>\mathfrak{R}</m>. Wegen
+            <md>
+                <mrow>\mathfrak{R} \cdot \mathfrak{L}^* \equiv 0\,(\bar{\mathfrak{R}}); \qquad \bar{\mathfrak{R}} \bar{\mathfrak{L}}^* \equiv 0\,(\mathfrak{R})</mrow>
+            </md>
+            kommt somit
+            <md>
+                <mrow>\mathfrak{R} \equiv 0\,(\bar{\mathfrak{R}}); \qquad \bar{\mathfrak{R}} \equiv 0\,(\mathfrak{R}); \qquad \mathfrak{R} = \bar{\mathfrak{R}};</mrow>
+            </md>
+            isolierte Ideale sind also <em>eindeutig</em> durch die zugehörigen Primideale bestimmt. Dies ergibt insbesondere eine Verschärfung der Sätze <xref ref="noether-1921-2-satz-7" text="custom">VII</xref> und <xref ref="noether-1921-2-satz-9" text="custom">IX</xref> über die Zerlegung in irreduzible bzw. größte primäre Ideale, wobei nach dem <xref ref="noether-1921-2-zusatz-satz-9" text="custom">Zusatz zu Satz IX</xref> nur kürzeste Darstellung vorausgesetzt zu werden braucht. Zusammenfassend kommt:
+        </p>
+        <!-- Original: Satz XIII -->
+        <theorem xml:id="noether-1921-2-satz-13">
+            <title>XIII</title>
+            <statement>
+                <p>
+                    Bei jeder kürzesten Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von irreduziblen bzw. größten primären Idealen sind die isolierten irreduziblen bzw. größten primären Ideale eindeutig bestimmt; die Vieldeutigkeit bezieht sich nur auf die nicht-isolierten irreduziblen bzw. größten primären Ideale<!-- Original: footnote 31 --><fn xml:id="noether-1921-2-fn-31">Dieser Satz ist für Ideale aus Polynomen im Fall der Zerlegung in größte primäre schon ohne Beweis von Macaulay mitgeteilt; seine Definition der isolierten und nicht-isolierten (imbedded) primären Ideale kann als irrationale Fassung der unten mitgeteilten angesehen werden.</fn>. Allgemein sind die isolierten Ideale eindeutig durch die zugehörigen Primideale bestimmt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sind in einer solchen kürzesten Darstellung durch irreduzible, bzw. größte primäre Ideale die Ideale <m>\mathfrak{B}_i</m> bzw. <m>\mathfrak{Q}_j</m> nicht-isoliert, so sind nach Definition die Komplemente <m>\mathfrak{A}_i</m> bzw. <m>\mathfrak{L}_j</m> durch <m>\mathfrak{P}_i</m> bzw. <m>\mathfrak{P}_j</m> teilbar. Es kommt also
+            <md>
+                <mrow>\mathfrak{A}_i^{\rho_i} \equiv 0\,(\mathfrak{B}_i) \quad \text{bzw.} \quad \mathfrak{L}_j^{\rho_j} \equiv 0\,(\mathfrak{Q}_j).</mrow>
+            </md>
+        </p>
+        <p>
+            Aus dem Erfülltsein dieser Relationen folgt umgekehrt, daß <m>\mathfrak{P}_i</m> bzw. <m>\mathfrak{P}_j</m> in mindestens einem zugehörigen Primideal des Komplements, also nach
+            <!-- page 51 (PDF 57) -->
+            <xref ref="noether-1921-2-zusatz-satz-9" text="custom">Zusatz zu Satz IX</xref> auch in einem zugehörigen Primideal des eine reduzierte Darstellung in bezug auf <m>\mathfrak{L}_j^*</m> vermittelnden Teilers <m>\mathfrak{L}_j^*</m> von <m>\mathfrak{L}_j</m>, aufgeht; <m>\mathfrak{B}_i</m> bzw. <m>\mathfrak{Q}_j</m> sind also nicht-isoliert. Insbesondere sind irreduzible Ideale <m>\mathfrak{B}_i</m>, deren zugehöriges Primideal öfter als einmal bei der Zerlegung von <m>\mathfrak{M}</m> auftritt, stets nicht-isoliert. <em>Nicht-isolierte primäre Ideale sind also auch dadurch charakterisiert, daß eine Potenz jedes Komplements durch sie teilbar wird</em>; <em>isolierte primäre dadurch, daß dies nicht erfüllt sein kann.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <section xml:id="noether-1921-2-section-8">
+        <title>Eindeutige Darstellung eines Ideals als Produkt von teilerfremd-irreduziblen Idealen</title>
+        <p>
+            Besitzt der zugrunde gelegte Ringbereich <m>\Sigma</m> eine <term>Einheit</term>, d. h. ein Element <m>\varepsilon</m>, derart, daß <m>\varepsilon \cdot a = a</m> wird für jedes Element aus <m>\Sigma</m><!-- Original: footnote 32 --><fn xml:id="noether-1921-2-fn-32"><m>\Sigma</m> kann bekanntlich wegen der Kommutativität der Multiplikation nicht mehr als <em>eine</em> Einheit besitzen, denn für irgend zwei Einheiten, <m>\varepsilon_1</m> und <m>\varepsilon_2</m>, gilt: <m>\varepsilon_1 \varepsilon_2 = \varepsilon_2 = \varepsilon_1</m>.</fn>, so lassen sich die teilerfremden Ideale definieren durch
+        </p>
+        <!-- Original: Definition VIII (the article prints no Definition VII: VIa is followed by VIII) -->
+        <definition xml:id="noether-1921-2-definition-8">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    Zwei Ideale <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> heißen <term>teilerfremd</term>, wenn ihr größter gemeinsamer Teiler gleich dem aus allen Elementen von <m>\Sigma</m> bestehenden Einheitsideal <m>\mathfrak{O} = (\varepsilon)</m> ist. Ein Ideal heißt <term>teilerfremd-irreduzibel</term>, wenn es sich nicht als kleinstes gemeinsames Vielfaches von paarweise teilerfremden Idealen darstellen läßt.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Es sei bemerkt, daß zwei teilerfremde Ideale immer gegenseitig relativprim sind. Nach Definition gibt es nämlich zwei Elemente: <m>r \equiv 0\,(\mathfrak{R})</m>, <m>s \equiv 0\,(\mathfrak{S})</m> derart, daß <m>\varepsilon = r + s</m> wird. Aus <m>\mathfrak{T} \cdot \mathfrak{R} \equiv 0\,(\mathfrak{S})</m> folgt aber: <m>\mathfrak{T} \cdot r \equiv 0\,(\mathfrak{S})</m>, also <m>\mathfrak{T} \cdot \varepsilon = \mathfrak{T} \equiv 0\,(\mathfrak{S})</m>; und entsprechend kommt aus <m>\bar{\mathfrak{T}} \cdot \mathfrak{S} \equiv 0\,(\mathfrak{R})</m> auch <m>\bar{\mathfrak{T}} \equiv 0\,(\mathfrak{R})</m><!-- Original: footnote 33 --><fn xml:id="noether-1921-2-fn-33">Die Umkehrung gilt dagegen nicht; z. B. sind die Ideale <m>\mathfrak{R} = (x)</m>, <m>\mathfrak{S} = (y)</m> gegenseitig relativprim, aber nicht teilerfremd.</fn>. Aus <xref ref="noether-1921-2-hilfssatz-5" text="custom">Hilfssatz V</xref> folgt also, daß jede Darstellung durch paarweise teilerfremde Ideale zugleich <em>reduziert</em> ist.
+        </p>
+        <p>
+            Dem Eindeutigkeitsbeweise liegt zugrunde der <xref ref="noether-1921-2-satz-10" text="custom">Satz X</xref> entsprechende
+        </p>
+        <!-- Original: Satz XIV -->
+        <theorem xml:id="noether-1921-2-satz-14">
+            <title>XIV</title>
+            <statement>
+                <p>
+                    Ist <m>\mathfrak{R}</m> teilerfremd zu jedem der Ideale <m>\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda</m>, so ist <m>\mathfrak{R}</m> auch teilerfremd zu <m>\mathfrak{S} = [\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda]</m>. Umgekehrt folgt aus der Teilerfremdheit von <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> auch die von <m>\mathfrak{R}</m> mit jedem <m>\mathfrak{S}_j</m>. Ist <m>\mathfrak{R} = [\mathfrak{R}_1 \ldots \mathfrak{R}_\mu]</m> und jedes <m>\mathfrak{R}_i</m> teilerfremd zu jedem <m>\mathfrak{S}_j</m>, so sind <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> teilerfremd; auch hier gilt die Umkehrung.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ist nämlich <m>\mathfrak{R}</m> teilerfremd zu jedem <m>\mathfrak{S}_j</m>, so existieren Elemente <m>s_j</m>, derart, daß
+            <md>
+                <mrow>s_j \equiv 0\,(\mathfrak{S}_j); \qquad s_j \equiv \varepsilon\,(\mathfrak{R})</mrow>
+            </md>
+            <!-- page 52 (PDF 58) -->
+            wird. Folglich wird
+            <md>
+                <mrow>s_1 \cdot s_2 \ldots s_\lambda \equiv 0\,(\mathfrak{S}); \qquad s_1 \cdot s_2 \ldots s_\lambda \equiv \varepsilon\,(\mathfrak{R}), \qquad (\mathfrak{R}, \mathfrak{S}) = (\varepsilon).</mrow>
+            </md>
+            Da aber <m>(\mathfrak{R}, \mathfrak{S})</m> durch jedes <m>(\mathfrak{R}, \mathfrak{S}_j)</m> teilbar ist, gilt auch die Umkehrung. Die mehrfache Anwendung des Schlusses ergibt den zweiten Teil der Behauptung. Ist nämlich <m>\mathfrak{R}_i</m> für festes <m>i</m> teilerfremd zu <m>\mathfrak{S}_1 \ldots \mathfrak{S}_\lambda</m>, so wird <m>\mathfrak{R}_i</m> teilerfremd zu <m>\mathfrak{S}</m>. Gilt dies für jedes <m>i</m>, so wird, da der Begriff der Teilerfremdheit ein gegenseitiger ist, <m>\mathfrak{S}</m> teilerfremd zu <m>\mathfrak{R}</m>. Umgekehrt folgt aus der Teilerfremdheit von <m>\mathfrak{R}</m> und <m>\mathfrak{S}</m> die Teilerfremdheit von <m>\mathfrak{S}</m> zu <m>\mathfrak{R}_i</m>, und folglich von <m>\mathfrak{R}_i</m> zu <m>\mathfrak{S}_j</m>.
+        </p>
+        <p>
+            Der Beweis für Existenz und Eindeutigkeit<!-- Original: footnote 34 --><fn xml:id="noether-1921-2-fn-34">Die Existenz der Zerlegung läßt sich wieder in Analogie zu <xref ref="noether-1921-2-section-2" text="custom">§ 2</xref> direkt beweisen; auch der Eindeutigkeitsbeweis läßt sich direkt führen (vgl. das in der <xref ref="noether-1921-2-einleitung" text="custom">Einleitung</xref> über Schmeidler und Noether-Schmeidler Gesagte). Der hier gegebene Beweis gibt zugleich Einblick in die Struktur der teilerfremd-irreduziblen Ideale.</fn> der Zerlegung in teilerfremd-irreduzible Ideale kommt, wie der entsprechende Beweis bei den relativprimen Idealen, auf eine <em>eindeutige</em> Gruppeneinteilung heraus. Da aber die relativprim-irreduziblen Ideale <m>\mathfrak{R}_1 \ldots \mathfrak{R}_\sigma</m> von <m>\mathfrak{M}</m> nach <xref ref="noether-1921-2-satz-12" text="custom">Satz XII</xref> <em>eindeutig</em> definiert sind, ist hier ein Zurückgehen auf die zugehörigen Primideale unnötig.
+        </p>
+        <p>
+            Wir fassen die eindeutig definierten relativprim-irreduziblen Ideale <m>\mathfrak{R}_1 \ldots \mathfrak{R}_\sigma</m> von <m>\mathfrak{M}</m> derart in Gruppen zusammen, daß <em>jedes Ideal einer Gruppe teilerfremd zu jedem Ideal einer davon verschiedenen Gruppe wird, während die einzelne Gruppe sich nicht in zwei Teilgruppen spalten läßt, derart daß jedes Ideal einer Teilgruppe teilerfremd zu jedem Ideal der andern Teilgruppe wird</em>. Eine solche Gruppeneinteilung ergibt sich wie folgt: Nach Definition muß die einzelne Gruppe <m>G</m> neben jedem Ideal <m>\mathfrak{R}</m> auch alle zu <m>\mathfrak{R}</m> nicht teilerfremden Ideale enthalten. Seien diese etwa gegeben durch <m>\mathfrak{R}_{i_1}</m>; zu diesen seien <m>\mathfrak{R}_{i_1 i_2}</m> nicht teilerfremd; sei allgemein <m>\mathfrak{R}_{i_1 \ldots i_\lambda}</m> nicht teilerfremd zu <m>\mathfrak{R}_{i_1 \ldots i_{\lambda-1}}</m>. Da es sich im ganzen nur um endlich viele Ideale handelt, muß das Verfahren nach endlich vielen Schritten abbrechen, d. h. keine von allen vorangehenden verschiedenen Ideale liefern; der so gewonnene Inbegriff von Idealen bildet eine Gruppe <m>G</m> von den gewünschten Eigenschaften. Denn alle nicht in <m>G</m> enthaltenen Ideale sind nach Konstruktion von <m>G</m> teilerfremd zu allen in <m>G</m> enthaltenen. Liegt ferner eine Einteilung in zwei Teilgruppen <m>G^{(1)}</m> und <m>G^{(2)}</m> vor; und sei etwa <m>\mathfrak{R}_{i_1 \ldots i_\lambda}</m> Element von <m>G^{(1)}</m>. Da die Eigenschaft der Teilerfremdheit eine gegenseitige ist, muß <m>G^{(1)}</m> dann auch <m>\mathfrak{R}_{i_1 \ldots i_{\lambda-1}}, \ldots \mathfrak{R}_{i_1}</m>, also auch <m>\mathfrak{R}</m> und folglich die ganze Gruppe <m>G</m> enthalten, womit die Irreduzibilität bewiesen ist. Verfährt man mit den nicht in <m>G</m> enthaltenen Gruppen
+            <!-- page 53 (PDF 59) -->
+            entsprechend, so kommt somit eine Gruppeneinteilung <m>G_1 \ldots G_\tau</m> aller <m>\mathfrak{R}</m>. Diese Gruppeneinteilung ist <em>eindeutig</em>; denn sei <m>G_1' \ldots G_{\tau'}'</m> eine zweite Einteilung und <m>\mathfrak{R}_{i_1 \ldots i_\lambda}</m> ein Element von <m>G_i'</m>. Dann enthält <m>G_i'</m> auch <m>\mathfrak{R}</m> und folglich <m>G_1</m> und kann wegen der Irreduzibilitätsbedingung keine von <m>G_1</m> verschiedenen Elemente enthalten; es wird <m>G_i'</m> gleich <m>G_1</m>.
+        </p>
+        <p>
+            Es sei jetzt <m>\mathfrak{T}_i</m> das kleinste gemeinsame Vielfache der in einer Gruppe <m>G_i</m> vereinigten Ideale <m>\mathfrak{R}</m>. Wir zeigen, daß <m>\mathfrak{M} = [\mathfrak{T}_1 \ldots \mathfrak{T}_\tau]</m> <em>eine Darstellung von <m>\mathfrak{M}</m> durch teilerfremd-irreduzible Ideale wird</em>. Vorerst zeigt die Auflösung der <m>\mathfrak{T}</m> in die <m>\mathfrak{R}</m>, daß <m>[\mathfrak{T}_1 \ldots \mathfrak{T}_\tau]</m> wirklich <m>\mathfrak{M}</m> darstellt. Nach <xref ref="noether-1921-2-satz-14" text="custom">Satz XIV</xref> sind ferner die <m>\mathfrak{T}</m> paarweise teilerfremd, und jedes <m>\mathfrak{T}</m> ist teilerfremd-irreduzibel. Damit ist also die <em>Existenz</em> einer solchen Darstellung bewiesen.
+        </p>
+        <p>
+            Zum Eindeutigkeitsbeweis sei <m>\mathfrak{M} = [\bar{\mathfrak{T}}_1 \ldots \bar{\mathfrak{T}}_{\bar{\tau}}]</m> eine zweite derartige Darstellung. Löst man die <m>\bar{\mathfrak{T}}</m> in ihre relativprim-irreduziblen Ideale <m>\mathfrak{R}</m> auf, so sind die bei verschiedenen <m>\bar{\mathfrak{T}}</m> auftretenden <m>\mathfrak{R}</m> nach <xref ref="noether-1921-2-satz-14" text="custom">Satz XIV</xref> zueinander teilerfremd, also auch gegenseitig relativprim; sie stimmen also mit den eindeutig definierten relativprim-irreduziblen Idealen <m>\mathfrak{R}</m> von <m>\mathfrak{M}</m> überein. Die <m>\bar{\mathfrak{T}}_i</m> erzeugen ferner nach <xref ref="noether-1921-2-satz-14" text="custom">Satz XIV</xref> eine Gruppeneinteilung <m>G_i'</m> der <m>\mathfrak{R}</m> mit den angegebenen Eigenschaften. Da aber diese Gruppeneinteilung <em>eindeutig</em> ist und jedes <m>\bar{\mathfrak{T}}_i</m> durch die Gruppe <m>G_i' = G_i</m> <em>eindeutig</em> bestimmt ist, wird <m>\bar{\mathfrak{T}}_i = \mathfrak{T}_i</m>, womit die <em>Eindeutigkeit bewiesen</em> ist.
+        </p>
+        <p>
+            Für paarweise teilerfremde Ideale wird ferner das <em>kleinste gemeinsame Vielfache gleich dem Produkt</em>.
+        </p>
+        <p>
+            Denn nach <xref ref="noether-1921-2-satz-14" text="custom">Satz XIV</xref> ist für <m>\mathfrak{M} = [\mathfrak{T}_1 \ldots \mathfrak{T}_\tau]</m> auch das Komplement <m>\mathfrak{L}_i</m> teilerfremd zu <m>\mathfrak{T}_i</m>; es gibt also Elemente
+            <md>
+                <mrow>t_i \equiv 0\,(\mathfrak{T}_i); \qquad l_i \equiv 0\,(\mathfrak{L}_i); \qquad \varepsilon = t_i + l_i.</mrow>
+            </md>
+            Aus <m>f \equiv 0\,(\mathfrak{T}_i)</m>; <m>f \equiv 0\,(\mathfrak{L}_i)</m> folgt also wegen
+            <md>
+                <mrow>f = f\varepsilon = f t_i + f l_i \quad \text{auch} \quad f \equiv 0\,(\mathfrak{L}_i \cdot \mathfrak{T}_i).</mrow>
+            </md>
+            Da umgekehrt <m>\mathfrak{L}_i \cdot \mathfrak{T}_i</m> durch <m>[\mathfrak{L}_i, \mathfrak{T}_i]</m> teilbar, kommt <m>[\mathfrak{L}_i, \mathfrak{T}_i] = \mathfrak{L}_i \cdot \mathfrak{T}_i</m>; und durch Fortsetzung des Verfahrens auf <m>\mathfrak{L}_i</m> schließlich:
+            <md>
+                <mrow>\mathfrak{M} = [\mathfrak{T}_1 \ldots \mathfrak{T}_\tau] = \mathfrak{T}_1 \cdot \mathfrak{T}_2 \cdot \ldots \cdot \mathfrak{T}_\tau.</mrow>
+            </md>
+            Damit ist bewiesen:
+        </p>
+        <!-- Original: Satz XV -->
+        <theorem xml:id="noether-1921-2-satz-15">
+            <title>XV</title>
+            <statement>
+                <p>
+                    Jedes Ideal läßt sich eindeutig darstellen als Produkt von endlich vielen paarweise teilerfremden und teilerfremd-irreduziblen Idealen.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 54 (PDF 60) -->
+    <!-- Original: § 9 -->
+    <section xml:id="noether-1921-2-section-9">
+        <title>Ausdehnung der Untersuchung auf Moduln. Anzahlgleichheit der Komponenten bei Zerlegungen in irreduzible Moduln</title>
+        <p>
+            Wir zeigen jetzt, daß der Inhalt der drei ersten Paragraphen, der sich auf <em>irreduzible</em>, nicht auf primäre und Prim-Ideale bezieht, unter geringeren Voraussetzungen bestehen bleibt. Diese Paragraphen benutzen nämlich das kommutative Gesetz der Multiplikation nicht und beziehen sich nur auf die Eigenschaft der Ideale, Moduln zu sein, bleiben also erhalten für Moduln in bezug auf nicht-kommutative Bereiche, die jetzt zu definieren sind. Der Definition der Moduln ist ein <term>Doppelbereich</term> <m>(\Sigma, T)</m> zugrunde zu legen von folgenden Eigenschaften:
+        </p>
+        <!-- The ring addition is printed as a plus sign with two vertical strokes, the ring multiplication as a cross, -->
+        <!-- the subtraction in Σ as a minus sign with a dot above; written \mathbin{+\mkern-10mu+}, \times, \mathbin{\dot{-}}. -->
+        <p>
+            <em><m>\Sigma</m> ist ein abstrakt-definierter nicht-kommutativer Ring</em>, d. h. <m>\Sigma</m> ist ein System von Elementen <m>a, b, c, \ldots</m>, für die zwei Verknüpfungsarten definiert sind, die Ringaddition (<m>\mathbin{+\mkern-10mu+}</m>) und die Ringmultiplikation (<m>\times</m>), die den in <xref ref="noether-1921-2-section-1" text="custom">§ 1</xref> aufgestellten Gesetzen genügen, mit Ausnahme des kommutativen Gesetzes 4. der Ringmultiplikation.
+        </p>
+        <p>
+            <m>T</m> ist ein System von Elementen <m>\alpha, \beta, \gamma, \ldots</m>, für das in Verbindung mit <m>\Sigma</m> ebenfalls zwei Verknüpfungen definiert sind, die <term>Addition</term>, die aus je zwei Elementen <m>\alpha, \beta</m> eindeutig ein drittes <m>\alpha + \beta</m> erzeugt; die <term>Multiplikation eines Elementes <m>\alpha</m> aus <m>T</m> mit einem Element <m>c</m> aus <m>\Sigma</m></term>, die eindeutig ein Element <m>c \cdot \alpha</m> aus <m>T</m> erzeugt<!-- Original: footnote 35 --><fn xml:id="noether-1921-2-fn-35">Es handelt sich also hier um eine <q>rechtsseitige</q> Multiplikation, einen <q>rechtsseitigen</q> Bereich <m>T</m> und folglich um <q>rechtsseitige</q> Moduln und Ideale. Würde man für <m>T</m> eine linksseitige Multiplikation <m>\alpha \cdot c</m> zugrunde legen, so käme eine entsprechende Theorie der linksseitigen Moduln und Ideale; <m>M</m> enthält neben <m>\alpha</m> auch <m>\alpha \cdot c</m>. Das assoziative Gesetz wäre hier von der Form <m>(\gamma \cdot b) \cdot a = \gamma \cdot (b \times a)</m>.</fn>.
+        </p>
+        <p>
+            Für diese Verknüpfungen gelten die folgenden Gesetze:
+            <ol marker="1.">
+                <li>Das assoziative Gesetz der Addition: <m>(\alpha + \beta) + \gamma = \alpha + (\beta + \gamma)</m>.</li>
+                <li>Das kommutative Gesetz der Addition: <m>\alpha + \beta = \beta + \alpha</m>.</li>
+                <li>Das Gesetz der unbeschränkten und eindeutigen Subtraktion: es gibt in <m>T</m> ein und nur ein Element <m>\xi</m>, das die Gleichung <m>\alpha + \xi = \beta</m> befriedigt (man bezeichnet <m>\xi = \beta - \alpha</m>).</li>
+                <li>Das assoziative Gesetz der Multiplikation: <m>a \cdot (b \cdot \gamma) = (a \times b) \cdot \gamma</m>.</li>
+                <li>Das distributive Gesetz: <m>(a \mathbin{+\mkern-10mu+} b) \cdot \gamma = a \cdot \gamma + b \cdot \gamma</m>; <m>c \cdot (\alpha + \beta) = c \cdot \alpha + c \cdot \beta</m>.</li>
+            </ol>
+        </p>
+        <p>
+            Aus diesen Bedingungen folgt bekanntlich die Existenz des Nullelements, und die Gültigkeit des distributiven Gesetzes auch für die Verknüpfung von Subtraktion und Multiplikation:
+            <md>
+                <mrow>(a \mathbin{\dot{-}} b) \cdot \gamma = a \cdot \gamma - b \cdot \gamma; \qquad c \cdot (\alpha - \beta) = c \cdot \alpha - c \cdot \beta;</mrow>
+            </md>
+            wo (<m>\mathbin{\dot{-}}</m>) die Subtraktion in <m>\Sigma</m> bedeutet. Enthält <m>\Sigma</m> eine Einheit <m>\varepsilon</m>, so soll <m>\varepsilon \cdot \alpha = \alpha</m> gelten für jedes Element <m>\alpha</m> aus <m>T</m>.
+        </p>
+        <!-- page 55 (PDF 61) -->
+        <p>
+            Unter einem <term>Modul</term> <m>M</m> in <m>(\Sigma, T)</m> sei ein System von Elementen aus <m>T</m> verstanden, das den beiden Bedingungen genügt:
+            <ol marker="1.">
+                <li><em><m>M</m> enthält neben <m>\alpha</m> auch <m>c \cdot \alpha</m>, wo <m>c</m> ein beliebiges Element aus <m>\Sigma</m> ist.</em></li>
+                <li><em><m>M</m> enthält neben <m>\alpha</m> und <m>\beta</m> auch die Differenz <m>\alpha - \beta</m>;</em> also neben <m>\alpha</m> auch <m>n\alpha</m> für jede ganze Zahl <m>n</m><!-- Original: footnote 36 --><fn xml:id="noether-1921-2-fn-36">Die ganzen Zahlen sind wieder als abkürzende Zeichen, nicht als Ringelemente zu betrachten.</fn>.</li>
+            </ol>
+        </p>
+        <p>
+            Nach dieser Definition <em>bildet <m>T</m> selbst einen Modul in <m>(\Sigma, T)</m></em>. Fällt insbesondere der Bereich <m>T</m> und die dort festgelegten Verknüpfungen mit dem Bereich <m>\Sigma</m> und den dort geltenden Verknüpfungen zusammen, so geht der Modul <m>M</m> über in ein (rechtsseitiges) Ideal <m>\mathfrak{M}</m> in <m>\Sigma</m>. Wird <m>\Sigma</m> noch als kommutativ angenommen, so entsteht der gewöhnliche Idealbegriff, der sich somit als Spezialfall des Modulbegriffs ergibt<!-- Original: footnote 37 --><fn xml:id="noether-1921-2-fn-37">Das einfachste Beispiel eines Moduls bildet der Modul aus ganzzahligen Linearformen; <m>\Sigma</m> besteht hier aus allen ganzen rationalen Zahlen, <m>T</m> aus allen ganzzahligen Linearformen. Ein etwas allgemeinerer Modul entsteht, wenn man in <m>\Sigma</m> und <m>T</m> ganze algebraische Zahlen statt der ganzrationalen Zahlen nimmt, oder etwa alle geraden Zahlen. Betrachtet man statt der Linearformen jeweils den Komplex aller Koeffizienten als <em>ein</em> Element, so sind die Verknüpfungen in <m>\Sigma</m> und <m>T</m> tatsächlich verschiedene. Ideale in nicht-kommutativen Ringbereichen aus Polynomen bilden den Gegenstand der gemeinsamen Arbeit Noether-Schmeidler. Von Idealen in weiteren speziellen nichtkommutativen Bereichen handeln die <pubtitle>Vorlesungen über die Zahlentheorie der Quaternionen</pubtitle> von Hurwitz (Berlin, Springer 1919) und die dort zitierten Arbeiten von Du Pasquier.</fn>.
+        </p>
+        <p>
+            Für Moduln bleiben alle Definitionen des <xref ref="noether-1921-2-section-1" text="custom">§ 1</xref> erhalten: So bedeutet <m>\alpha \equiv 0\,(M)</m> bzw. <m>N \equiv 0\,(M)</m>, daß <m>\alpha</m> bzw. jedes Element von <m>N</m> Element von <m>M</m> ist; anders ausgedrückt, <m>\alpha</m> bzw. <m>N</m> ist durch <m>M</m> teilbar. <m>M</m> wird ein echter Teiler von <m>N</m>, wenn <m>M</m> von <m>N</m> verschiedene Elemente enthält; aus <m>N \equiv 0\,(M)</m>, <m>M \equiv 0\,(N)</m> folgt <m>M = N</m>. Auch die Definition des größten gemeinsamen Teilers und des kleinsten gemeinsamen Vielfachen bleibt wörtlich erhalten. Enthält der Modul <m>M</m> insbesondere eine endliche Anzahl von Elementen <m>\alpha_1 \ldots \alpha_\rho</m>, derart, daß <m>M = (\alpha_1 \ldots \alpha_\rho)</m>, d. h. <m>\alpha = c_1 \alpha_1 + \cdots + c_\rho \alpha_\rho + n_1 \alpha_1 + \cdots + n_\rho \alpha_\rho</m> wird für jedes <m>\alpha \equiv 0\,(M)</m>, wobei die <m>c_i</m> Größen aus <m>\Sigma</m>, die <m>n_i</m> ganze Zahlen sind, so heißt <m>M</m> ein <term>endlicher Modul</term>, <m>\alpha_1 \ldots \alpha_\rho</m> eine <term>Modulbasis</term>.
+        </p>
+        <p>
+            Wir legen nun im folgenden, analog wie in <xref ref="noether-1921-2-section-1" text="custom">§ 1</xref>, nur <em>solche Bereiche <m>(\Sigma, T)</m> zugrunde, die die</em> <term>Endlichkeitsbedingung</term> <em>erfüllen: Jeder Modul in <m>(\Sigma, T)</m> ist ein endlicher, besitzt also eine Modulbasis.</em>
+        </p>
+        <p>
+            Dann gilt für diesen Bereich <m>(\Sigma, T)</m> <xref ref="noether-1921-2-satz-1" text="custom">Satz I</xref> von der endlichen Kette auch für Moduln, wie der dortige Beweis zeigt, und damit sind alle Voraussetzungen für die §§ <xref ref="noether-1921-2-section-2" text="custom">2</xref> und <xref ref="noether-1921-2-section-3" text="custom">3</xref> erfüllt. Es läßt sich <xref ref="noether-1921-2-definition-1" text="custom">Definition I</xref> und <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> über kürzeste und reduzierte Darstellung direkt übertragen; ebenso
+            <!-- page 56 (PDF 62) -->
+            <xref ref="noether-1921-2-satz-2" text="custom">Satz II</xref> über die Darstellbarkeit jedes Moduls als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen Moduln, wobei <xref ref="noether-1921-2-hilfssatz-2" text="custom">Hilfssatz II</xref> zeigt, daß jede solche kürzeste Darstellung zugleich reduziert ist. Weiter bleibt <xref ref="noether-1921-2-satz-3" text="custom">Satz III</xref> erhalten, der die Reduzibilität eines Moduls durch Eigenschaften seines Komplements ausdrückt; und daraus folgt <xref ref="noether-1921-2-hilfssatz-3" text="custom">Hilfssatz III</xref> und schließlich <xref ref="noether-1921-2-satz-4" text="custom">Satz IV</xref>, der die <em>Anzahlgleichheit der Komponenten bei zwei verschiedenen kürzesten Darstellungen eines Moduls als kleinstes gemeinsames Vielfaches von irreduziblen Moduln</em> aussagt. <xref ref="noether-1921-2-satz-4" text="custom">Satz IV</xref> ergibt noch den <xref ref="noether-1921-2-hilfssatz-4" text="custom">Hilfssatz IV</xref> als Umkehrung von <xref ref="noether-1921-2-hilfssatz-1" text="custom">Hilfssatz I</xref> über reduzierte Darstellung.
+        </p>
+        <!-- Original: unnumbered Zusatz, PDF 62 -->
+        <corollary xml:id="noether-1921-2-zusatz-section-9">
+            <title>Zusatz</title>
+            <statement>
+                <p>
+                    Dieselbe Überlegung zeigt, daß alle diese Sätze und Definitionen erhalten bleiben, wenn man für zweiseitige Bereiche <m>T</m>, d. h. solche, die sowohl rechts- wie linksseitig sind, unter Modul durchweg einen <term>zweiseitigen Modul</term> versteht, d. h. einen solchen, der neben <m>\alpha</m> auch <m>c \cdot \alpha</m> und <m>\alpha \cdot c</m> enthält; neben <m>\alpha</m> und <m>\beta</m> auch <m>\alpha - \beta</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Während all diese Sätze sich nur auf den Begriff der <em>Teilbarkeit</em> und des <em>kleinsten gemeinsamen Vielfachen</em> stützen, beruhen die weiteren Eindeutigkeitssätze wesentlich auf dem <em>Produktbegriff</em> und lassen deshalb eine direkte Übertragung nicht zu. So läßt sich die Definition des primären und Prim-Ideals nicht auf Moduln übertragen, da das Produkt zweier Größen aus <m>T</m> nicht definiert ist. Die formal mögliche Übertragung auf nicht-kommutative Ringe verliert aber ihren Sinn, da hier die Existenz des zugehörigen Primideals sich nicht beweisen läßt<!-- Original: footnote 38 --><fn xml:id="noether-1921-2-fn-38">Es folgt nämlich aus <m>p_1^{\lambda_1} \equiv 0\,(\mathfrak{Q})</m>; <m>p_2^{\lambda_2} \equiv 0\,(\mathfrak{Q})</m> hier nicht: <m>(p_1 - p_2)^{\lambda_1 + \lambda_2} \equiv 0\,(\mathfrak{Q})</m> und ebenso folgt aus <m>(a \cdot b)^\lambda \equiv 0\,(\mathfrak{Q})</m> nicht: <m>a^\lambda \cdot b^\lambda \equiv 0\,(\mathfrak{Q})</m>. Dadurch läßt sich also <m>\mathfrak{P}</m> weder als Ideal nachweisen, noch kommt ihm die Eigenschaft der Primideale zu. <mdash/> Für zweiseitige Ideale läßt <m>\mathfrak{P}</m> sich zwar als Ideal, nicht aber als Primideal nachweisen.</fn> und auch der Beweis, daß ein irreduzibles Ideal primär ist, versagt. Diese beiden Tatsachen bilden aber die Grundlage der folgenden Eindeutigkeitssätze. <mdash/> Dagegen lassen sich, wenn der nichtkommutative Ring eine Einheit besitzt, die teilerfremden und teilerfremd-irreduziblen Ideale definieren, und die zum Beweise von <xref ref="noether-1921-2-satz-2" text="custom">Satz II</xref> benutzten Überlegungen lassen erkennen, daß jedes Ideal sich als kleinstes gemeinsames Vielfaches von <em>endlich vielen</em> paarweise teilerfremden und teilerfremd-irreduziblen Idealen darstellen läßt<!-- Original: footnote 39 --><fn xml:id="noether-1921-2-fn-39">Für spezielle, <q>vollständig reduzible</q> Ideale lassen sich auch hier Eindeutigkeitssätze aufstellen; vgl. gemeinsame Arbeit Noether-Schmeidler.</fn>.
+        </p>
+        <p>
+            Schließlich sei noch ein hinreichendes Kriterium dafür erwähnt, daß in <m>(\Sigma, T)</m> die Endlichkeitsbedingung erfüllt ist: <em>Enthält <m>\Sigma</m> eine Einheit
+            <!-- page 57 (PDF 63) -->
+            und erfüllt die Endlichkeitsbedingung, und ist <m>T</m> selbst ein endlicher Modul in <m>(\Sigma, T)</m>, so ist jeder Modul in <m>(\Sigma, T)</m> ein endlicher.</em>
+        </p>
+        <p>
+            Aus der Existenz der Einheit in <m>\Sigma</m> folgt nämlich für
+            <md>
+                <mrow>\mathfrak{M} = (f_1 \ldots f_\rho); \qquad f = \bar{b}_1 f_1 + \cdots + \bar{b}_\rho f_\rho + n_1 f_1 + \cdots + n_\rho f_\rho,</mrow>
+            </md>
+            wo <m>\bar{b}_i</m> Elemente aus <m>\Sigma</m>, <m>n_i</m> ganze Zahlen sind, auch eine Darstellung: <m>f = b_1 f_1 + \cdots + b_\rho f_\rho</m>, wo <m>b_i</m> Elemente aus <m>\Sigma</m> sind. Denn wegen <m>f_i = \varepsilon f_i</m> wird <m>n_i f_i = n_i \varepsilon f_i</m>, und da <m>n_i \varepsilon = (\varepsilon + \cdots + \varepsilon)</m> zu <m>\Sigma</m> gehört, wird <m>b_i = \bar{b}_i + n_i \varepsilon</m> ein Element aus <m>\Sigma</m>. Die Voraussetzung über <m>T</m> sagt nun aus, daß jedes Element <m>\alpha</m> aus <m>T</m> eine Darstellung zuläßt:
+            <md>
+                <mrow>\alpha = \bar{a}_1 \tau_1 + \cdots + \bar{a}_k \tau_k + n_1 \tau_1 + \cdots + n_k \tau_k,</mrow>
+            </md>
+            und folglich:
+            <md>
+                <mrow>\alpha = a_1 \tau_1 + \cdots + a_k \tau_k,</mrow>
+            </md>
+            wo die zweite Darstellung wegen <m>\varepsilon \tau_i = \tau_i</m> sich wie oben aus der ersten ergibt.
+        </p>
+        <p>
+            Durchlaufen nun die <m>\alpha</m> die Elemente eines Moduls <m>M</m> aus <m>(\Sigma, T)</m>, so durchlaufen die Koeffizienten <m>a_k</m> von <m>\tau_k</m> ein Ideal <m>\mathfrak{M}_k</m> aus <m>\Sigma</m>; nach dem Obigen wird also für jedes <m>a_k \equiv 0\,(\mathfrak{M}_k)</m> auch <m>a_k = b_1 a_k^{(1)} + \cdots + b_\rho a_k^{(\rho)}</m>. Bezeichnet <m>\alpha^{(i)}</m> ein Element aus <m>M</m>, für das der Koeffizient von <m>\tau_k</m> gleich <m>a_k^{(i)}</m> wird, so wird <m>\alpha - b_1 \alpha^{(1)} \ldots - b_\rho \alpha^{(\rho)}</m> ein zu <m>M</m> gehöriges Element, das nur von <m>\tau_1, \ldots, \tau_{k-1}</m> abhängt. Auf die Gesamtheit dieser <m>\tau_k</m> nicht mehr enthaltenden Elemente, die einen Modul <m>M'</m> bilden, läßt sich das Verfahren wiederholen, so daß durch endlich oftmalige Wiederholung die <em>Behauptung bewiesen</em> ist.
+        </p>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="noether-1921-2-section-10">
+        <title>Spezialfall des Polynombereichs</title>
+        <paragraphs xml:id="noether-1921-2-section-10-part-1">
+            <title>1</title>
+            <p>
+                Der zugrunde gelegte Ringbereich <m>\Sigma</m> bestehe aus allen Polynomen von <m>x_1 \ldots x_n</m> mit beliebigen komplexen Koeffizienten, für den nach dem Hilbertschen Theorem von der Modulbasis (<pubtitle>Ann.</pubtitle> 36) die Endlichkeitsbedingung erfüllt ist. Es handelt sich um den <em>Zusammenhang unserer Sätze mit den bekannten Sätzen der Eliminations- und Modultheorie</em>.
+            </p>
+            <p>
+                Dieser Zusammenhang wird hergestellt durch den folgenden Spezialfall eines bekannten Hilbertschen Satzes<!-- Original: footnote 40 --><fn xml:id="noether-1921-2-fn-40"><articletitle>Über die vollen Invariantensysteme</articletitle>. <pubtitle>Math. Ann.</pubtitle> 42 (1893), § 3, S. 313.</fn>:
+            </p>
+            <p>
+                Verschwindet <m>f</m> für jedes (endliche) Wertsystem von <m>x_1 \ldots x_n</m>, das <term>Nullstelle</term> aller Polynome eines Primideals <m>\mathfrak{P}</m> (<term>Nullstelle von <m>\mathfrak{P}</m></term>) ist, so ist <m>f</m> durch <m>\mathfrak{P}</m> teilbar. M. a. W.: Ein Primideal <m>\mathfrak{P}</m> besteht aus der <em>Gesamtheit</em> der Polynome, die in seinen Nullstellen verschwinden<!-- Original: footnote 41 --><fn xml:id="noether-1921-2-fn-41">Dieser Spezialfall läßt sich, wie Lasker [<pubtitle>Math. Ann.</pubtitle> 60 (1905), S. 607] gezeigt hat, im Fall homogener Formen auch direkt beweisen, und es folgt dann umgekehrt hieraus wieder der Hilbertsche Satz (im homogenen und inhomogenen Fall), den wir so aussprechen können: Verschwindet ein Ideal <m>\mathfrak{R}</m> in allen Nullstellen von <m>\mathfrak{M}</m>, so ist eine Potenz von <m>\mathfrak{R}</m> durch <m>\mathfrak{M}</m> teilbar. Dieser Satz, und ebenso der Spezialfall, gilt aber nur, wenn der Wertevorrat der <m>x</m> <em>algebraisch abgeschlossen</em> ist, kann daher aus unsern Sätzen allein nicht folgen, sondern muß die Wurzelexistenz benutzen; etwa an der Stelle, daß ein Ideal, dessen Nullstellen nur aus <m>x_1 = 0 \ldots x_n = 0</m> bestehen, alle Potenzprodukte der <m>x</m> von einer gewissen Dimension an enthält. Der übrige Beweis läßt sich unter Benutzung unserer Sätze gegenüber Lasker etwas vereinfachen. Lasker muß nämlich auch zum Nachweis der Zerlegung eines Ideals in größte primäre den Hilbertschen Satz heranziehen.</fn>.
+            </p>
+            <!-- page 58 (PDF 64) -->
+            <p>
+                Verschwindet somit ein Produkt <m>f \cdot g</m> für alle Nullstellen von <m>\mathfrak{P}</m>, so verschwindet mindestens ein Faktor; die Nullstellen bilden ein <term>irreduzibles algebraisches Gebilde</term>. Legt man umgekehrt diese Definition des irreduziblen Gebildes zugrunde, so zeigt sich, daß die Gesamtheit der in einem irreduziblen Gebilde verschwindenden Polynome ein Primideal bilden; Primideal und irreduzibles Gebilde entsprechen sich somit eineindeutig. Wegen <m>\mathfrak{Q} \equiv 0\,(\mathfrak{P})</m>, <m>\mathfrak{P}^\rho \equiv 0\,(\mathfrak{Q})</m> stimmen ferner die Nullstellen eines primären Ideals mit denen seines zugehörigen Primideals überein<!-- Original: footnote 42 --><fn xml:id="noether-1921-2-fn-42">Diese Eigenschaft eines primären Ideals, ein irreduzibles Gebilde zu besitzen, nimmt Macaulay (vgl. <xref ref="noether-1921-2-einleitung" text="custom">Einleitung</xref>) zur Definition, während Lasker nur den Begriff der Mannigfaltigkeit eines Gebildes in die Definition aufnimmt, im übrigen abstrakt definiert. Die nur für <m>x_1 = 0 \ldots x_n = 0</m> verschwindenden primären Ideale nehmen bei Lasker eine Sonderstellung ein.</fn>. Die Darstellung eines Ideals als kleinstes gemeinsames Vielfaches von größten primären Idealen ergibt also eine Auflösung aller Nullstellen des Ideals in irreduzible Gebilde; und wie Lasker gezeigt hat, gilt auch das Umgekehrte. <em>Der Eindeutigkeitsnachweis der zugehörigen Primideale entspricht also hier dem Fundamentalsatz der Eliminationstheorie von der eindeutigen Zerlegbarkeit eines algebraischen Gebildes in irreduzible Gebilde;</em> kann für spezielle Polynombereiche, wo keine eindeutige Produktdarstellung der Polynome durch irreduzible Polynome des Bereichs und folglich auch keine Eliminationstheorie besteht, als Äquivalent dieses Satzes der Eliminationstheorie gelten.
+            </p>
+            <p>
+                Die den isolierten primären Idealen entsprechenden irreduziblen Gebilde sind genau die bei der <q>Minimalresolvente</q><!-- Original: footnote 43 --><fn xml:id="noether-1921-2-fn-43">Vgl. etwa J. König, <pubtitle>Einleitung in die allgemeine Theorie der algebraischen Größen</pubtitle> (Leipzig, Teubner, 1903), S. 235.</fn> auftretenden; denn die Nullstellen jedes nicht-isolierten größten primären Ideals sind zugleich Nullstellen mindestens eines isolierten; nämlich eines solchen, dessen zugehöriges Primideal durch das des nicht-isolierten Ideals teilbar ist. Die Eindeutigkeit der isolierten primären Ideale ergibt also in den Exponenten neue invariante Multiplizitätszahlen. Auch die Eindeutigkeitssätze bei der Auflösung der primären Ideale in irreduzible können als Ergänzung der Eliminationstheorie im Sinn der Multiplizität angesehen werden.
+            </p>
+            <!-- page 59 (PDF 65) -->
+            <p>
+                Nach diesen Bemerkungen lassen sich die verschiedenen Zerlegungen in ihrem Verhalten zu den algebraischen Gebilden deuten. Den paarweise teilerfremden Idealen entsprechen solche Gebilde, die keine gemeinsame Nullstelle besitzen; bei den gegenseitig relativprimen Idealen ist kein irreduzibles Gebilde des einen Ideals zugleich gemeinsame Nullstelle; die größten primären Ideale verschwinden nur in irreduzibeln Gebilden, die alle voneinander verschieden sind; bei der Zerlegung in irreduzible Ideale können dieselben irreduziblen Gebilde auch mehrfach auftreten.
+            </p>
+            <p>
+                Bemerkt sei noch, daß an Stelle des allgemeinen Polynombereichs auch der Bereich aller homogenen Formen zugrunde gelegt werden kann, denn man überzeugt sich leicht, daß auch bei den dort geltenden Verknüpfungen <mdash/> die Addition ist nur für Formen gleicher Dimensionen definiert <mdash/> die allgemeinen Sätze erhalten bleiben<!-- Original: footnote 44 --><fn xml:id="noether-1921-2-fn-44">Daß hier aber im Falle der Mehrdeutigkeit neben homogenen auch inhomogene Zerlegungen existieren können, zeigt das Beispiel: <m>(x^3, xy, y^3) = [(x^3, y); (y^3, x)] = [(xy, x^3, y^3, x + y^2); (xy, x^3, y^3, y + x^2)]</m>.<!-- The exponents of this example are very small on the scan; 3 and 2 read on a 600-dpi zoom. --></fn>.
+            </p>
+            <p>
+                Ein einfachstes Beispiel der vier verschiedenen Zerlegungen <mdash/> für das die Formeln unten folgen <mdash/> ist nach dem obigen etwa gegeben durch eine Gerade und zwei dazu windschiefe, sich schneidende Gerade, von denen eine einen vom Schnittpunkt verschiedenen Punkt in höherer Multiplizität enthält. Der Zerlegung in teilerfremd-irreduzible Ideale entspricht die Zerlegung in die Gerade und das dazu windschiefe Gebilde; dies Gebilde zerfällt bei der Zerlegung in relativprim-irreduzible Ideale in die beiden Geraden; der Zerlegung in größte primäre Ideale entspricht eine Ablösung des Punktes höherer Multiplizität, während die Zerlegung in irreduzible Ideale eine Auflösung dieses Punktes bedingt.
+            </p>
+            <p>
+                Nimmt man diesen Punkt zum Anfangspunkt, die durchlaufende Gerade zur <m>y</m>-Achse, die diese schneidende Gerade der <m>x</m>-Achse parallel, die dazu windschiefe Gerade der <m>z</m>-Achse parallel, so wird eine solche Konfiguration etwa dargestellt durch die folgenden <em>irreduziblen Ideale</em><!-- Original: footnote 45 --><fn xml:id="noether-1921-2-fn-45">Davon sind die drei ersten als Primideale irreduzibel; <m>\mathfrak{B}_4</m> da es nur die Teiler <m>(x^2, y, z)</m> und <m>(x, y, z)</m> besitzt; <m>\mathfrak{B}_5</m> da <em>jeder</em> Teiler das Polynom <m>xy</m> enthält.</fn>:
+                <md>
+                    <mrow>\mathfrak{B}_1 = (x - 1, y); \qquad \mathfrak{B}_2 = (y - 1, z); \qquad \mathfrak{B}_3 = (x, z); \qquad \mathfrak{B}_4 = (x^3, y, z);</mrow>
+                    <mrow>\mathfrak{B}_5 = (x^2, y^2, z).</mrow>
+                </md>
+                Die <em>zugehörigen Primideale</em> werden:
+                <md>
+                    <mrow>\mathfrak{P}_1 = \mathfrak{B}_1; \qquad \mathfrak{P}_2 = \mathfrak{B}_2; \qquad \mathfrak{P}_3 = \mathfrak{B}_3; \qquad \mathfrak{P}_4 = \mathfrak{P}_5 = (x, y, z).</mrow>
+                </md>
+                Die <em>größten primären Ideale</em> werden:
+                <md>
+                    <mrow>\mathfrak{Q}_1 = \mathfrak{B}_1; \quad \mathfrak{Q}_2 = \mathfrak{B}_2; \quad \mathfrak{Q}_3 = \mathfrak{B}_3; \quad \mathfrak{Q}_4 = [\mathfrak{B}_4, \mathfrak{B}_5] = (x^3, y^2, x^2 y, z).</mrow>
+                </md>
+                Die <em>relativprim-irreduziblen Ideale</em> werden:
+                <md>
+                    <!-- The subscript of the first Q in R_3 is broken on the page; 3 is forced (R_2 = Q_2 already). -->
+                    <mrow>\mathfrak{R}_1 = \mathfrak{Q}_1; \qquad \mathfrak{R}_2 = \mathfrak{Q}_2; \qquad \mathfrak{R}_3 = [\mathfrak{Q}_3, \mathfrak{Q}_4] = (x^3, x^2 y, x y^2, z).</mrow>
+                </md>
+                <!-- page 60 (PDF 66) -->
+                Die <em>teilerfremd-irreduzibeln Ideale</em> werden:
+                <md>
+                    <mrow>\mathfrak{S}_1 = \mathfrak{R}_1; \qquad \mathfrak{S}_2 = [\mathfrak{R}_2, \mathfrak{R}_3] = ((y - 1) x^3, (y - 1) x^2 y, (y - 1) x y^2, z).</mrow>
+                </md>
+                Daraus kommt das <em>Gesamtideal</em>:
+                <md>
+                    <mrow>\mathfrak{M} \amp = [\mathfrak{S}_1, \mathfrak{S}_2] = \mathfrak{S}_1 \cdot \mathfrak{S}_2</mrow>
+                    <mrow>\amp = ((x - 1)(y - 1) x^3, (y - 1) x^2 y, (y - 1) x y^2, (x - 1) z, y (y - 1) x^3, yz),</mrow>
+                </md>
+                wobei
+                <md>
+                    <mrow>1 = -(y - 1) x^3 + (y - 1)(x^3 - 1) + y,</mrow>
+                    <mrow>(y - 1)(x^3 - 1) + y \equiv 0\,(\mathfrak{S}_1); \qquad -(y - 1) x^3 \equiv 0\,(\mathfrak{S}_2).</mrow>
+                </md>
+            </p>
+            <p>
+                Dabei sind die Ideale <m>\mathfrak{B}_1, \mathfrak{B}_2, \mathfrak{B}_3</m> isolierte, also auch bei den Zerlegungen in irreduzible und größte primäre Ideale eindeutig bestimmt. Die Ideale <m>\mathfrak{B}_4</m> und <m>\mathfrak{B}_5</m> bzw. <m>\mathfrak{Q}_4</m> sind nicht-isolierte; sie sind nicht eindeutig bestimmt, sondern etwa ersetzbar durch <m>\mathfrak{D}_4 = (x^3, y + \lambda x^2, z)</m>, <m>\mathfrak{D}_5 = (x^2 + \mu xy, y^2, z)</m><!-- The exponents in D_4, D_5 and in the bar-Q_4 below are too small on the scan to tell 2 from 3 by shape; read so that D_4, D_5, bar-Q_4 replace B_4, B_5, Q_4. -->; ebenso ist <m>\mathfrak{Q}_4</m> ersetzbar durch
+                <md>
+                    <mrow>\bar{\mathfrak{Q}}_4 = (x^3, x^2 y, y^2 + \lambda xy, z).</mrow>
+                </md>
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="noether-1921-2-section-10-part-2">
+            <title>2</title>
+            <p>
+                Ebenso wie der allgemeine (und der ganzzahlige) Polynombereich erfüllt auch jeder <em>endliche Integritätsbereich aus Polynomen</em> <mdash/> wie das Hilbertsche Theorem von der Modulbasis zeigt <mdash/> die Endlichkeitsbedingung<!-- Original: footnote 46 --><fn xml:id="noether-1921-2-fn-46">Ist umgekehrt für einen Polynombereich die Endlichkeitsbedingung erfüllt, und läßt jedes Polynom mindestens eine Darstellung zu, wo die Multiplikatoren von geringerem Grad in <m>x</m> sind, so ist der Bereich ein endlicher Integritätsbereich.</fn>, wobei die Koeffizienten einem beliebigen Körper zugewiesen werden können. Wir geben noch ein Beispiel für den <em>Bereich aller geraden Polynome</em>, als dem einfachsten Bereich, wo wegen <m>x^2 \cdot y^2 = (xy)^2</m> keine eindeutige Produktdarstellung der Polynome durch irreduzible Polynome des Bereichs existiert. Es handelt sich um die gleiche Konfiguration wie in dem obigen Beispiel, die jetzt gegeben wird durch die <em>irreduziblen Ideale</em>:
+                <md>
+                    <mrow>\mathfrak{B}_1 = (x^2 - 1, xy, y^2, yz); \qquad \mathfrak{B}_2 = (y^2 - 1, xz, yz, z^2);</mrow>
+                    <mrow>\mathfrak{B}_3 = (x^2, xy, xz, yz, z^2); \qquad \mathfrak{B}_4 = (x^4, xy, y^2, xz, yz, z^2);</mrow>
+                    <mrow>\mathfrak{B}_5 = (x^2, y^2, xz, yz, z^2).</mrow>
+                </md>
+            </p>
+            <p>
+                Die <em>zugehörigen Primideale</em> werden:
+                <md>
+                    <mrow>\mathfrak{P}_1 = \mathfrak{B}_1; \quad \mathfrak{P}_2 = \mathfrak{B}_2; \quad \mathfrak{P}_3 = \mathfrak{B}_3; \quad \mathfrak{P}_4 = \mathfrak{P}_5 = (x^2, xy, y^2, xz, yz, z^2).</mrow>
+                </md>
+            </p>
+            <p>
+                Daß <m>\mathfrak{P}_1</m> Primideal wird, folgt daraus, daß jedes Polynom des Bereichs von der Form wird:
+                <md>
+                    <mrow>f \equiv \varphi(z^2) + xz\, \psi(z^2)\,(\mathfrak{P}_1).</mrow>
+                </md>
+                Sei also
+                <md>
+                    <mrow>f_1 \equiv \varphi_1(z^2) + xz\, \psi_1(z^2); \qquad f_2 \equiv \varphi_2(z^2) + xz\, \psi_2(z^2),</mrow>
+                </md>
+                <!-- page 61 (PDF 67) -->
+                so folgt aus <m>f_1 \cdot f_2 \equiv 0\,(\mathfrak{P}_1)</m> das Bestehen der Gleichungen:
+                <md>
+                    <mrow>\varphi_1 \varphi_2 + z^2 \psi_1 \psi_2 = 0; \qquad \varphi_2 \psi_1 + \varphi_1 \psi_2 = 0</mrow>
+                </md>
+                und daraus <m>f_1 \equiv 0\,(\mathfrak{P}_1)</m> oder <m>f_2 \equiv 0\,(\mathfrak{P}_1)</m>.
+            </p>
+            <p>
+                Genau so zeigt sich, daß <m>\mathfrak{P}_2</m> Primideal wird; <m>\mathfrak{P}_3</m> wird Primideal, da jedes Polynom des Bereichs mod <m>\mathfrak{P}_3</m> einem Polynom von <m>y^2</m> kongruent wird; <m>\mathfrak{P}_4</m> besteht aus allen Polynomen des Bereichs. Es werden also auch <m>\mathfrak{B}_1</m>; <m>\mathfrak{B}_2</m> und <m>\mathfrak{B}_3</m> als Primideale irreduzibel; <m>\mathfrak{B}_4</m> und <m>\mathfrak{B}_5</m> besitzen aber je nur den einzigen echten Teiler <m>\mathfrak{P}_4</m>, sind also notwendig irreduzibel.
+            </p>
+            <p>
+                Aus den irreduziblen Idealen ergeben sich die <em>größten primären</em>:
+                <md>
+                    <mrow>\mathfrak{Q}_1 = \mathfrak{B}_1; \; \mathfrak{Q}_2 = \mathfrak{B}_2; \; \mathfrak{Q}_3 = \mathfrak{B}_3; \; \mathfrak{Q}_4 = [\mathfrak{B}_4, \mathfrak{B}_5] = (x^4, x^3 y, y^2, xz, yz, z^2);</mrow>
+                </md>
+                die <em>relativprim-irreduziblen Ideale</em>:
+                <md>
+                    <mrow>\mathfrak{R}_1 = \mathfrak{Q}_1; \; \mathfrak{R}_2 = \mathfrak{Q}_2; \; \mathfrak{R}_3 = [\mathfrak{Q}_3, \mathfrak{Q}_4] = (x^4, x^3 y, x^2 y^2, x y^3, xz, yz, z^2),</mrow>
+                </md>
+                die <em>teilerfremd-irreduziblen Ideale</em>:
+                <md>
+                    <mrow>\mathfrak{S}_1 \amp = \mathfrak{R}_1; \qquad \mathfrak{S}_2 = [\mathfrak{R}_2, \mathfrak{R}_3]</mrow>
+                    <mrow>\amp = ((y^2 - 1) x^4, (y^2 - 1) x^3 y, (y^2 - 1) x^2 y^2, (y^2 - 1) x y^3, xz, yz, z^2).</mrow>
+                </md>
+                Es wird wie im ersten Beispiel:
+                <md>
+                    <mrow>[\mathfrak{B}_4, \mathfrak{B}_5] = [\mathfrak{D}_4, \mathfrak{D}_5];</mrow>
+                </md>
+                <!-- "λ · μ ≠ 1": the sign is printed as an equals sign crossed by a stroke, the old form of the not-equal sign. -->
+                <!-- In bar-Q_4 the page shows a full stop after x^4 where a comma is meant (a broken comma). -->
+                <md>
+                    <mrow>\text{wo} \quad \mathfrak{D}_4 = (x^4, xy + \lambda x^2, \ldots); \qquad \mathfrak{D}_5 = (x^2 + \mu xy, \ldots) \qquad \lambda \cdot \mu \neq 1;</mrow>
+                    <mrow>[\mathfrak{Q}_3, \mathfrak{Q}_4] = [\mathfrak{Q}_3, \bar{\mathfrak{Q}}_4]; \quad \text{wo} \quad \bar{\mathfrak{Q}}_4 = (x^4, x^3 y, y^2 + \lambda xy, \ldots).</mrow>
+                </md>
+            </p>
+            <p>
+                Die übrigen irreduziblen bzw. größten primären Ideale <m>\mathfrak{B}_1, \mathfrak{B}_2, \mathfrak{B}_3</m> sind als isolierte Ideale eindeutig bestimmt.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 11 -->
+    <section xml:id="noether-1921-2-section-11">
+        <title>Beispiele aus der Zahlentheorie und der Theorie der Differentialausdrücke</title>
+        <paragraphs xml:id="noether-1921-2-section-11-part-1">
+            <title>1</title>
+            <p>
+                Der zugrunde gelegte Bereich <m>\Sigma</m> bestehe aus allen <em>geraden, ganzen rationalen Zahlen</em>. <m>\Sigma</m> läßt sich also eineindeutig dem Bereich aller ganzen rationalen Zahlen zuordnen, indem man jeder Zahl <m>2a</m> aus <m>\Sigma</m> die Zahl <m>a</m> entsprechen läßt. Daraus folgt sofort, daß jedes Ideal in <m>\Sigma</m> ein Hauptideal <m>(2a)</m> ist, wobei in der Basisdarstellung <m>2c = n \cdot 2a</m> für jedes Element <m>2c</m> des Ideals die ungeraden <m>n</m> nur Abkürzungen für die endlichen Summen bedeuten.
+            </p>
+            <p>
+                Die <em>Primideale</em> des Bereichs sind gegeben durch <m>\mathfrak{P}_0 = \mathfrak{O} = (2)</m> und <m>\mathfrak{P} = (2p)</m>, wo <m>p</m> eine ungerade Primzahl bedeutet; es ist also jedes Primideal durch <m>\mathfrak{P}_0</m>, aber durch kein weiteres Primideal teilbar. Die <em>primären Ideale</em> sind gegeben durch <m>\mathfrak{Q}_{\rho_0} = (2 \cdot 2^{\rho_0})</m> und <m>\mathfrak{Q}_\rho = (2 p^\rho)</m>; sie sind zugleich <em>irreduzible Ideale</em>, und nach dem über die Primideale Gesagten sind je zwei zu verschiedenen ungeraden Primzahlen gehörige gegen<!-- page 62 (PDF 68) -->seitig relativprim, aber kein <m>\mathfrak{Q}</m> ist zu irgendeinem <m>\mathfrak{Q}_{\rho_0}</m> relativprim<!-- Original: footnote 47 --><fn xml:id="noether-1921-2-fn-47">In der Tat folgt aus: <m>2b \cdot 2p_1^{\rho_1} \equiv 0\,(2p_2^{\rho_2})</m> für ungerade <m>p_1 \neq p_2</m><!-- The not-equal sign is printed in the old form, an equals sign crossed by a stroke. --> stets: <m>2b \equiv 0\,(2p_2^{\rho_2})</m>; aus <m>2b \cdot 2p^\rho \equiv 0\,(2 \cdot 2^{\rho_0})</m> aber nur <m>2b \equiv 2 \cdot 2^{\rho_0 - 1}\,(2 \cdot 2^{\rho_0})</m>.</fn>, die <m>\mathfrak{Q}_{\rho_0}</m> sind also die einzigen nicht-isolierten primären Ideale. Der eindeutigen Zerlegung von <m>a</m> in Primzahlpotenzen entspricht die <em>eindeutige</em> Darstellung des Ideals <m>(2a)</m> durch größte primäre, zugleich irreduzible Ideale<fn xml:id="noether-1921-2-corrected-9">The original prints <m>(2p_1)^{\rho_1}, \ldots, (2p_\alpha)^{\rho_\alpha}</m>, an apparent misprint. The primary ideals were just given as <m>(2p^\rho)</m>, and the first component <m>(2 \cdot 2^{\rho_0})</m> has its exponent inside; the ideal power <m>(2p)^\rho = (2^\rho p^\rho)</m> would not give <m>(2a)</m> as least common multiple.</fn>:
+                <md>
+                    <mrow>(2a) = [(2 \cdot 2^{\rho_0}), \;\; (2p_1^{\rho_1}), \;\; \ldots, \;\; (2p_\alpha^{\rho_\alpha})];</mrow>
+                </md>
+                es sind also hier im Gegensatz zu den Beispielen aus dem Polynombereich auch die <em>nicht-isolierten</em> größten primären Ideale <em>eindeutig</em> bestimmt. Für <m>\rho_0 = 0</m> handelt es sich zugleich um eine Darstellung durch gegenseitig relativprime Ideale, während für <m>\rho_0 \gt 0</m> das Ideal relativprim-irreduzibel ist.
+            </p>
+            <p>
+                Während also im Bereich aller ganzen Zahlen die vier verschiedenen Zerlegungen zusammenfallen, ist dies hier nur der Fall für die beiden Zerlegungen in größte primäre und irreduzible einerseits, und bei <m>\rho_0 \gt 0</m> für teilerfremd-irreduzible (jedes Ideal ist teilerfremd-irreduzibel, da der Bereich keine Einheit besitzt) und relativprim-irreduzible andererseits, während bei <m>\rho_0 = 0</m> die teilerfremd-irreduziblen und relativprim-irreduziblen Zerlegungen voneinander verschieden werden. Zugleich bietet sich hier schon ein Beispiel dafür, daß ein Primideal durch ein anderes teilbar sein kann, ohne damit identisch zu sein; allgemeiner dafür, daß <em>aus der Teilbarkeit nicht die Produktdarstellung folgt</em>. Das letztere <mdash/> eine Folge davon, daß der Bereich keine Einheit enthält <mdash/> ist auch der Grund dafür, daß keine eindeutige Produktdarstellung der Zahlen des Bereichs durch irreduzible Zahlen des Bereichs existiert, obwohl jedes Ideal ein Hauptideal wird; die Einführung des kleinsten gemeinsamen Vielfachen erweist sich also hier als notwendig. Es sei noch bemerkt, daß die Verhältnisse genau die <em>gleichen</em> bleiben, wenn statt aller geraden Zahlen alle durch eine <em>feste Primzahl oder Primzahlpotenz teilbaren Zahlen</em> zugrunde gelegt werden.
+            </p>
+            <p>
+                Dagegen werden auch noch <em>irreduzible und primäre Ideale verschieden</em>, wenn <m>\Sigma</m> aus <em>allen durch eine zusammengesetzte Zahl <m>g = \mathfrak{p}_1^{\sigma_1} \ldots \mathfrak{p}_\nu^{\sigma_\nu}</m> teilbaren Zahlen</em> besteht. Es wird wieder jedes Ideal ein Hauptideal <m>(g \cdot a)</m>, und die <em>Primideale</em> sind wieder gegeben durch <m>\mathfrak{P}_0 = \mathfrak{O} = (g)</m>; <m>\mathfrak{P} = (g \cdot p)</m>, wo <m>p</m> eine von den in <m>g</m> aufgehenden Primzahlen <m>\mathfrak{p}</m> verschiedene Primzahl bedeutet. Dagegen sind die <em>irreduziblen Ideale</em> gegeben durch <m>\mathfrak{B}_{\lambda_i} = (g \cdot \mathfrak{p}_i^{\lambda_i})</m>; <m>\mathfrak{B}_\rho = (g \cdot p^\rho)</m>; die <em>primären Ideale</em> durch <m>\mathfrak{Q}_\rho = \mathfrak{B}_\rho</m> und durch die von den irreduziblen verschiedenen <m>\mathfrak{Q}_{\lambda_1 \ldots \lambda_\nu} = (g \cdot \mathfrak{p}_1^{\lambda_1} \ldots \mathfrak{p}_\nu^{\lambda_\nu})</m>, wobei die <m>\mathfrak{B}_{\lambda_i}</m> und <m>\mathfrak{Q}_{\lambda_1 \ldots \lambda_\nu}</m> alle dasselbe zugehörige Primideal <m>\mathfrak{P}_0 = (g)</m> besitzen. Auch hier besteht Eindeutigkeit der Zerlegung in irreduzible Ideale, und folglich
+                <!-- page 63 (PDF 69) -->
+                auch für die Zerlegung in größte primäre Ideale, es sind also wieder auch die nicht-isolierten Ideale eindeutig bestimmt.
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="noether-1921-2-section-11-part-2">
+            <title>2</title>
+            <p>
+                Ein Beispiel eines <em>nicht-kommutativen Ringbereichs</em> bietet die in der Arbeit Noether-Schmeidler behandelte Idealtheorie in nicht-kommutativen Polynombereichen. Es handelt sich insbesondere um <q><term>vollständig reduzible</term></q><!-- Printed "vollständig-" at a line end and "reduzible" on the next; footnote 39 prints "vollständig reduzible" as two words. --> Ideale, d. h. solche, bei denen die Komponenten der Zerlegung<fn xml:id="noether-1921-2-corrected-10">The original prints <q>Zerleguug</q>, an apparent typo.</fn> paarweise teilerfremd sind und keine echten Teiler besitzen; die Komponenten sind also a fortiori irreduzibel. Es ergibt sich somit in Ergänzung der dort bewiesenen Isomorphie nach <xref ref="noether-1921-2-section-9" text="custom">§ 9</xref> noch die <em>Anzahlgleichheit der Komponenten</em> bei zwei verschiedenen Zerlegungen. Damit ist für die als Spezialfall der Arbeit sich ergebende Zerlegung der Systeme partieller oder gewöhnlicher linearer Differentialausdrücke ein Resultat gewonnen, das selbst in dem bekannten Fall eines gewöhnlichen linearen Differentialausdrucks nicht bemerkt gewesen zu sein scheint.
+            </p>
+            <p>
+                Zugleich liefert das System <m>T</m> aller Restklassen eines festen Ideals <m>\mathfrak{M}</m> zusammen mit dem nicht-kommutativen Polynombereich <m>\Sigma</m> einen Doppelbereich <m>(\Sigma, T)</m>, wo <m>T</m> Moduleigenschaft in bezug auf <m>\Sigma</m> hat. Denn die Differenz zweier Restklassen ist wieder eine Restklasse, und ebenso das Produkt einer Restklasse mit einem beliebigen Polynom, während das Produkt zweier Restklassen nicht existiert (a. a. O. § 3). Die dort als <q>Untergruppen</q> bezeichneten Systeme von Restklassen bilden somit Beispiele von Moduln in Doppelbereichen <m>(\Sigma, T)</m>, wo der zugrunde gelegte Ringbereich <m>\Sigma</m> nicht-kommutativ ist.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 12 (the heading's "Elementarteilertheorie" has a broken e on the page) -->
+    <section xml:id="noether-1921-2-section-12">
+        <title>Beispiel aus der Elementarteilertheorie</title>
+        <p>
+            <!-- "bekannt": a speck over the first e on the page ("bèkannt"). -->
+            Es handelt sich um eine durch die allgemeinen Entwicklungen bedingte Auffassung der Elementarteilertheorie, die aber selbst als <em>bekannt</em> vorausgesetzt wird.
+        </p>
+        <p>
+            Sei <m>\Sigma</m> der Bereich aller ganzzahligen Matrizen aus <m>n^2</m> Elementen, für die Addition und Multiplikation in dem für Matrizen gebräuchlichen Sinn definiert sei. <m>\Sigma</m> wird also ein <em>nicht-kommutativer Ringbereich</em>; die Ideale sind somit im allgemeinen einseitig, die zweiseitigen nur als Spezialfall darin enthalten<!-- Original: footnote 48 --><fn xml:id="noether-1921-2-fn-48">Die Idealtheorie dieser Bereiche bildet den Gegenstand der Arbeiten von Du Pasquier: <articletitle>Zahlentheorie der Tettarionen</articletitle>, Dissertation Zürich, <pubtitle>Vierteljahrsschr. d. Naturf. Ges. Zürich</pubtitle>, 51 (1906). <articletitle>Zur Theorie der Tettarionenideale</articletitle>, ibid., 52 (1907).<!-- "ibid.," : the page shows two commas, the first presumably a broken full stop. --> Der Inhalt der zweiten Arbeit ist der Nachweis, daß jedes Ideal ein Hauptideal wird.</fn>.
+        </p>
+        <!-- The modules are set in an upright sans-serif A, B on the page, the matrices in italic A, B: written \mathsf{A}, \mathsf{B} and A, B. -->
+        <p>
+            Wir zeigen zuerst, daß <em>jedes Ideal</em> ein <em>Hauptideal</em> wird. Dazu ordnen
+            <!-- page 64 (PDF 70) -->
+            wir (bei rechtsseitigen Idealen) jeder Matrix <m>A = (a_{ik})</m> einen Modul
+            <md>
+                <mrow>\mathsf{A} = (a_{11} \xi_1 + \cdots + a_{1n} \xi_n, \ldots, a_{n1} \xi_1 + \cdots + a_{nn} \xi_n)</mrow>
+            </md>
+            aus ganzzahligen Linearformen zu. Umgekehrt entspricht diesem Modul jede Matrix, die eine Basis von <m>\mathsf{A}</m> liefert, also neben <m>A</m> auch <m>UA</m>, wo <m>U</m> unimodular ist. Allgemeiner entspricht dem Produkt <m>PA</m> ein Modul <m>\mathsf{B}</m>, der Vielfaches von <m>\mathsf{A}</m> wird. Eine einzelne Linearform aus <m>\mathsf{A}</m> wird durch solche <m>P</m> gegeben, die nur eine von Null verschiedene Zeile enthalten.
+        </p>
+        <p>
+            Seien nun <m>A_1, A_2, \ldots, A_\nu, \ldots</m> alle Elemente eines Ideals <m>\mathfrak{M}</m>; <m>\mathsf{A}_1, \mathsf{A}_2, \ldots, \mathsf{A}_\nu, \ldots</m> die ihnen zugeordneten Moduln, <m>\mathsf{A}</m> deren größter gemeinsamer Teiler und <m>UA</m> die allgemeinste, diesem Modul <m>\mathsf{A}</m> zugeordnete Matrix. Jeder einzelnen Linearform aus <m>\mathsf{A}</m> entspricht dann nach der Definition des größten gemeinsamen Teilers eine Matrix <m>P_1 A_{i_1} + \cdots + P_s A_{i_s}</m><!-- The last subscript is small and blurred; read as s. -->, wo nach dem obigen die <m>P</m> nur eine von Null verschiedene Zeile besitzen. Daraus folgt, daß auch die einer Basis von <m>\mathsf{A}</m> entsprechende Matrix <m>A</m> eine solche Darstellung, jetzt mit allgemeinem <m>P</m>, zuläßt und folglich ein Element aus <m>\mathfrak{M}</m> wird. Da ferner jeder Modul <m>\mathsf{A}_i</m> durch <m>\mathsf{A}</m> teilbar ist, wird jede Matrix <m>A_i</m> durch <m>A</m> teilbar; <em><m>A</m> und allgemein <m>UA</m> bildet eine Basis von <m>\mathfrak{M}</m></em>. Handelt es sich um linksseitige Ideale, so sind entsprechend die Spalten jeder Matrix als Basis eines Moduls zu betrachten; jedes Ideal wird ein Hauptideal, für das neben <m>A</m> auch <m>AV</m> eine Basis wird, unter <m>V</m> eine beliebige unimodulare Matrix verstanden.
+        </p>
+        <p>
+            Wir legen nun im folgenden zum Zusammenhang mit der Elementarteilertheorie <em>zweiseitige Ideale</em> zugrunde, bei denen also insbesondere neben <m>A</m> auch <m>PAQ</m> zum Ideal gehört. Dann ist die allgemeinste Basis eines solchen Ideals nach dem obigen gegeben durch <m>UAV</m>, wo <m>U</m> und <m>V</m> unimodular sind. Die Basiselemente erschöpfen also eine <em>Klasse äquivalenter Matrizen</em><!-- Original: footnote 49 --><fn xml:id="noether-1921-2-fn-49">Den Basiselementen der einseitigen Ideale entsprechen Rechts- bzw. Linksklassen.</fn>, und es besteht eineindeutige Beziehung zwischen Ideal und Klasse, folglich auch zwischen Ideal und Elementarteilersystem <m>(a_1 \mid a_2 \mid \ldots \mid a_n)</m> der Klasse, wo die <m>a_i</m> bekanntlich nicht-negative ganze Zahlen sind, von denen jede in der folgenden aufgeht. Die in der durch die Elementarteiler bedingten Normalform auftretende Matrix der Klasse läßt sich somit als spezielle Basis des Ideals auffassen; aus der Teilbarkeit der Ideale, bzw. Klassen folgt die der Elementarteiler, und umgekehrt.
+        </p>
+        <p>
+            Nun hat aber Du Pasquier a. a. O. § 11 gezeigt, daß bei jedem zweiseitigen Ideal der Rang <m>n</m> ist und alle Elementarteiler übereinstimmen. Um den Fall allgemeiner Elementarteiler betrachten zu können, müssen wir daher nicht von den Idealen, sondern direkt von den zweiseitigen Klassen ausgehen (die ebenfalls durch große deutsche Buchstaben bezeichnet
+            <!-- page 65 (PDF 71) -->
+            werden sollen). Eine Klasse <m>\mathfrak{A} = UAV</m> ist dabei also durch eine andere <m>\mathfrak{B}</m> teilbar, wenn <m>A = PBQ</m> wird.
+        </p>
+        <p>
+            Allgemein gilt: <em>Das kleinste gemeinsame Vielfache</em> (<em>der größte gemeinsame Teiler</em>) <em>zweier Klassen wird erhalten durch Bildung des kleinsten gemeinsamen Vielfachen</em> (<em>des größten gemeinsamen Teilers</em>) <em>der entsprechenden Elementarteilersysteme</em><!-- Original: footnote 50 --><fn xml:id="noether-1921-2-fn-50">In der Arbeit: <articletitle>Zur Theorie der Moduln</articletitle>, <pubtitle>Math. Ann.</pubtitle> 52 (1899), S. 1 definiert E. Steinitz das kleinste gemeinsame Vielfache (den größten gemeinsamen Teiler) von Klassen durch kleinste gemeinsame Vielfache und größte gemeinsame Teiler der Elementarsysteme. Unabhängig davon findet sich das kleinste gemeinsame Vielfache von Klassen als <q>Kongruenzkomposition</q> bei H. Brandt, <articletitle>Komposition der binären quadratischen Formen relativ einer Grundform</articletitle>, <pubtitle>J. f. M.</pubtitle> 150 (1919), S. 1.</fn>. Denn seien <m>(a_1 \mid a_2 \mid \ldots a_n)</m>; <m>(b_1 \mid b_2 \mid \ldots b_n)</m>; <m>(c_1 \mid c_2 \mid \ldots c_n)</m>, wo <m>c_i = [a_i, b_i]</m>, bzw. die Elementarteilersysteme von <m>\mathfrak{A}, \mathfrak{B}, \mathfrak{C}^*</m>, und sei <m>\mathfrak{C} = [\mathfrak{A}, \mathfrak{B}]</m>. Dann ist <m>\mathfrak{C}^*</m> durch <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m>, also durch <m>\mathfrak{C}</m> teilbar, umgekehrt sind die Elementarteiler von <m>\mathfrak{C}</m> durch die von <m>\mathfrak{C}^*</m> teilbar, also ist <m>\mathfrak{C}</m> durch <m>\mathfrak{C}^*</m> teilbar und somit <m>\mathfrak{C} = \mathfrak{C}^*</m>. Entsprechend ergibt sich der Beweis für den größten gemeinsamen Teiler,<!-- As printed: a comma ends the paragraph, where a full stop is meant. -->
+        </p>
+        <p>
+            Der eindeutigen Darstellung der Elementarteiler <m>a_i</m> als kleinstes gemeinsames Vielfaches von Primzahlpotenzen entspricht somit eine Darstellung von <m>\mathfrak{A}</m> als kleinstes gemeinsames Vielfaches von Klassen <m>\mathfrak{Q}</m>, deren Elementarteiler gegeben sind durch die Potenzen <em>einer</em> Primzahl, in Zeichen
+            <md>
+                <mrow>\mathfrak{Q} \sim (p^{r_1} \mid p^{r_2} \mid \ldots p^{r_\rho} \mid 0 \mid \ldots \mid 0); \qquad r_1 \leqq r_2 \leqq \cdots \leqq r_\rho.</mrow>
+            </md>
+            Ist insbesondere der Rang <m>\rho</m> gleich <m>n</m>, so hat man hier eine Zerlegung in teilerfremde und teilerfremd-irreduzible Klassen, die trotz des nicht-kommutativen Bereichs eindeutig ist.
+        </p>
+        <p>
+            Die Klassen <m>\mathfrak{Q}</m> lassen sich weiter zerlegen in Klassen, die dem Elementarteilersystem entsprechen<fn xml:id="noether-1921-2-corrected-11">The original prints <q>ensprechen</q>, an apparent typo.</fn>:
+            <md>
+                <mrow>\mathfrak{B}_1 \sim (p^{r_1} \mid \ldots p^{r_1}); \;\; \mathfrak{B}_2 \sim (1 \mid p^{r_2} \mid \ldots p^{r_2}); \;\; \ldots; \;\; \mathfrak{B}_\rho \sim (1 \mid \ldots 1 \mid p^{r_\rho} \mid \ldots p^{r_\rho});</mrow>
+                <mrow>\mathfrak{B}_{\rho+1} \sim (1 \mid \ldots 1 \mid 0 \mid \ldots 0),</mrow>
+            </md>
+            wo in <m>\mathfrak{B}_\nu</m> jeweils <m>(\nu - 1)</m>-mal die Zahl 1 auftritt. Ist dabei etwa <m>r_1 = r_2 = \cdots = r_\mu = 0</m>, so werden <m>\mathfrak{B}_1 \ldots \mathfrak{B}_\mu</m> gleich der Einheitsklasse und sind folglich bei der Zerlegung wegzulassen; das gleiche gilt für <m>\mathfrak{B}_{\rho+1}</m>, wenn <m>\rho = n</m> ist. Ist ferner etwa <m>r_\nu = r_{\nu+1} = \cdots = r_{\nu+\lambda}</m>, so werden <m>\mathfrak{B}_{\nu+1}, \ldots \mathfrak{B}_{\nu+\lambda}</m> echte Teiler von <m>\mathfrak{B}_\nu</m>, sind also gleichfalls auszuscheiden. Bezeichnen <m>\mathfrak{B}_{i_1} \ldots \mathfrak{B}_{i_k}</m> die übrigbleibenden, die jetzt eine kürzeste Darstellung ergeben, so wird <m>\mathfrak{Q} = [\mathfrak{B}_{i_1} \ldots \mathfrak{B}_{i_k}]</m> <em>die eindeutige Zerlegung von <m>\mathfrak{Q}</m> in irreduzible Klassen</em>. Sei nämlich <m>\mathfrak{B}_\nu \sim (1 \mid \ldots 1 \mid p^{r_\nu} \mid \ldots p^{r_\nu})</m> darstellbar als kleinstes gemeinsames Vielfaches von <m>\mathfrak{C} \sim (1 \mid \ldots 1 \mid p^{s_1} \mid \ldots p^{s_\lambda})</m> und <m>\mathfrak{D} \sim (1 \mid \ldots 1 \mid p^{t_1} \mid \ldots p^{t_\mu})</m>: dann muß im Elementarteilersystem von <m>\mathfrak{C}</m>
+            <!-- page 66 (PDF 72) -->
+            und <m>\mathfrak{D}</m> an den ersten <m>(\nu - 1)</m> Stellen die Zahl 1 stehen; an <m>\nu</m>-ter Stelle muß der Exponent <m>s_1</m> oder <m>t_1</m>, etwa <m>s_1</m>, gleich <m>r_\nu</m> werden. Da aber <m>r_\nu = s_1 \leqq s_2 \leqq s_\lambda \leqq r_\nu</m> wird, so kommt <m>\mathfrak{C} = \mathfrak{B}_\nu</m>, also ist <m>\mathfrak{B}_\nu</m> <em>irreduzibel</em><!-- Original: footnote 51 --><fn xml:id="noether-1921-2-fn-51">Dagegen sind die <m>\mathfrak{B}</m> noch in einseitige Klassen reduzibel; hier besteht keine eindeutige Beziehung mehr zwischen Elementarteilern und Klasse, und damit auch keine eindeutige Zerlegung in irreduzible einseitige Klassen. Das zeigt etwa das folgende mir von H. Brandt angegebene Beispiel der Zerlegung in rechtsseitige Klassen (wo die Klassen durch eine Basismatrix dargestellt sind, bzw. durch den entsprechenden Modul): <m>\mathfrak{B} = [\mathfrak{C}_1, \mathfrak{C}_2] = [\mathfrak{D}_1, \mathfrak{D}_2]</m>; <m>\mathfrak{B} \sim \begin{pmatrix} p \amp 0 \\ 0 \amp p \end{pmatrix}</m>; <m>\mathfrak{C}_1 \sim \begin{pmatrix} 1 \amp 0 \\ 0 \amp p \end{pmatrix}</m>; <m>\mathfrak{C}_2 \sim \begin{pmatrix} p \amp 0 \\ 0 \amp 1 \end{pmatrix}</m>; <m>\mathfrak{D}_1 \sim \begin{pmatrix} 1 \amp 0 \\ 0 \amp p \end{pmatrix}</m>; <m>\mathfrak{D}_2 \sim \begin{pmatrix} p \amp 0 \\ (p-1) \amp 1 \end{pmatrix}</m>. In der Tat besitzen die Moduln <m>(\xi, p\eta)</m>; <m>(p\xi, \eta)</m>; <m>(p\xi, (p-1)\xi + \eta)</m> jeweils als echten Teiler nur den Modul <m>(\xi, \eta)</m>, sind also irreduzibel und sind ferner voneinander verschieden.</fn>. Dasselbe gilt für <m>\mathfrak{B}_{\rho+1}</m>, wo <m>p</m> durch <m>0</m> zu ersetzen ist. Jede dieser irreduziblen Klassen gibt aber, wie die Bildung des kleinsten gemeinsamen Vielfachen zeigt, einen bestimmten Exponenten, und die Stelle, wo dieser Exponent im Elementarteilersystem von <m>\mathfrak{Q}</m>, bzw. <m>\mathfrak{A}</m> zum erstenmal auftritt, während <m>\mathfrak{B}_{\rho+1}</m> den Rang angibt. Da diese Zahlen durch das Elementarteilersystem von <m>\mathfrak{Q}</m>, bzw. <m>\mathfrak{A}</m> eindeutig festgelegt sind, und da die Beziehung zwischen Elementarteilern und Klasse eineindeutig ist, ist somit die Zerlegung von <m>\mathfrak{Q}</m>, und ebenso die einer beliebigen Klasse, in irreduzible<fn xml:id="noether-1921-2-corrected-12">The original prints <q>irrreduzible</q>, an apparent typo.</fn> Klassen, <em>eindeutig</em>. Zusammenfassend läßt sich sagen: <em>Jede zweiseitige Klasse <m>\mathfrak{A}</m> aus ganzzahligen Matrizen von beschränkter Elementenzahl läßt sich eindeutig darstellen als kleinstes gemeinsames Vielfaches von endlich vielen irreduziblen zweiseitigen Klassen. Jede irreduzible Klasse repräsentiert dabei einen festen Primteiler des Elementarteilersystems von <m>\mathfrak{A}</m>, einen zugehörigen Exponenten und die Stelle, wo dieser Exponent zum erstenmal auftritt. Die dem Teiler 0 entsprechende irreduzible Klasse gibt den Rang von <m>\mathfrak{A}</m> an.</em>
+        </p>
+        <p>
+            Erlangen, Oktober 1920.
+        </p>
+        <p>
+            (Eingegangen am 16. 10. 1920.)
+        </p>
+    </section>
 </chapter>
