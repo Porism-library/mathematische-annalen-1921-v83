@@ -1,0 +1,194 @@
+entry: noether-1921-2
+decisions:
+  - pdf_page: 36
+    where: "§ 1, Satz I, footnote 9, \"Anwenwendungen\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'Anwenwendungen'
+    corrected: 'Anwendungen'
+    prints: '"Anwenwendungen"'
+    means: '"Anwendungen"'
+    note: "the page divides \"Anwen-\" / \"wendungen\", doubling the syllable; listed in the notes; the as-printed comment was removed"
+  - pdf_page: 37
+    where: "§ 1, proof of Satz I, display \"f = g + h_r  g ≡ 0(𝔐_r), ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "zoomed at 300 dpi, the mark after the first h has the shape and height of the subscript r of 𝔐_r on the same line, not of the low commas after (𝔐_r); the transcription had silently made it a comma. Now h_r as printed, with the correction below"
+  - pdf_page: 37
+    where: "§ 1, proof of Satz I, display \"f = g + h_r ...\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'f = g + h_r \quad g \equiv 0\,(\mathfrak{M}_r)'
+    corrected: 'f = g + h, \quad g \equiv 0\,(\mathfrak{M}_r)'
+    prints: '$f = g + h_r$'
+    means: '$f = g + h,$'
+    reason: 'The next clause writes the same summand as $h \equiv 0\,(\mathfrak{M}_s)$, and the clauses of the display are separated by commas.'
+    note: "a comma sort set as a subscript r; h carries no index anywhere else in the proof"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 41
+    pdf_pages: [41, 42]
+    where: "§ 3, proof of Hilfssatz III: [[𝔄_i 𝔇_1], [𝔄_i ℭ_1]] (PDF 41) and [[𝔄_i 𝔇_2], [𝔄_i ℭ_12]] (PDF 42)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "zoomed, the inner brackets have no comma on either page (the [𝔄_i, 𝔇_1, ℭ_1] just before has commas); the commas were removed. The like display on PDF 40, [[𝔄, ℭ_1], [𝔄, ℭ_2]], does print commas and was left"
+  - pdf_page: 42
+    where: "§ 3, proof of Hilfssatz III, \"die Bedingungen (2) von Satz II\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Bedingungen <xref ref="noether-1921-2-eq-2"/> von Satz II'
+    corrected: 'Bedingungen <xref ref="noether-1921-2-eq-2"/> von Satz III'
+    prints: '"Satz II"'
+    means: '"Satz III"'
+    reason: 'The conditions [[noether-1921-2-eq-2]] are those of Satz III; Satz II states no conditions.'
+    note: "listed in the notes; the as-printed comment was removed"
+  - pdf_page: 43
+    where: "§ 3, proof of Hilfssatz IV, \"reduzierten Darstellungen enstehen:\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'enstehen'
+    corrected: 'entstehen'
+    prints: '"enstehen"'
+    means: '"entstehen"'
+    note: "misspelled word on the page"
+  - pdf_page: 48
+    where: "§ 5, proof of Satz VIII, middle line of the three-line display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\mathfrak{B}^k \not\equiv (\mathfrak{N}_i)'
+    corrected: '\mathfrak{B}^k \not\equiv 0\,(\mathfrak{N}_i)'
+    prints: '$\mathfrak{B}^k \not\equiv (\mathfrak{N}_i)$'
+    means: '$\mathfrak{B}^k \not\equiv 0\,(\mathfrak{N}_i)$'
+    reason: 'Non-divisibility is written $\not\equiv 0\,(\ )$ throughout, as in the first line of the same display.'
+    note: "the 0 is left out; the as-printed comment was removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 49
+    where: "§ 5, footnote 22, \"𝔔 = [x², xy, y^λ]\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\mathfrak{Q} = [x^2, xy, y^\lambda]'
+    corrected: '\mathfrak{Q} = (x^2, xy, y^\lambda)'
+    prints: '$\mathfrak{Q} = [x^2, xy, y^\lambda]$'
+    means: '$\mathfrak{Q} = (x^2, xy, y^\lambda)$'
+    reason: 'Square brackets denote the least common multiple; the ideal meant is the one of footnote 19, $(x^2, xy, y^\lambda)$, to which the footnote itself refers.'
+    note: "listed in the notes; the comment inside the footnote was removed and the marker set after the footnote"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 49
+    where: "§ 5, after the Zusatz to Satz VIII, \"𝔑 ≢ (𝔓)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\mathfrak{N} \not\equiv (\mathfrak{P})'
+    corrected: '\mathfrak{N} \not\equiv 0\,(\mathfrak{P})'
+    prints: '$\mathfrak{N} \not\equiv (\mathfrak{P})$'
+    means: '$\mathfrak{N} \not\equiv 0\,(\mathfrak{P})$'
+    reason: 'The parallel clause next to it reads $\mathfrak{L} \not\equiv 0\,(\mathfrak{P})$.'
+    note: "the 0 is left out; the as-printed comment was removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 50
+    where: "§ 5, before Satz IX, \"Zusamenfassend\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'Zusamenfassend'
+    corrected: 'Zusammenfassend'
+    prints: '"Zusamenfassend"'
+    means: '"Zusammenfassend"'
+    note: "listed in the notes; the as-printed comment was removed"
+  - pdf_page: 50
+    where: "§ 5, after the Zusatz to Satz IX, \"so kommt nach Hilfssatz IV: 𝔔_i = [𝔔_i^*, (𝔏_i, 𝔔_i)]\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph (zoom p50-hilfssatz-iv-d) shows a plain \"IV\": its I and V match the I, V and X of \"Satz IX\" and \"Satz VIII\" on the same page (p50-satz-ix, p50-satz-viii-b), so there is no damaged II. That settles what is printed. Whether to keep IV is then a question of sense, and the mathematics agrees with the print: the equation 𝔔_i = [𝔔_i^*, (𝔏_i, 𝔔_i)] together with \"diese Darstellung ist reduziert in bezug auf 𝔔_i^*\" is the first step of the proof of Hilfssatz IV (PDF 43). Hilfssatz II alone gives only the equation. So this is not a slip, and the entry, which prints IV, is right"
+  - pdf_page: 65
+    where: "§ 10.1, display \"ℜ_3 = [𝔔_3, 𝔔_4] = (x^3, x^2 y, x y^2, z)\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph settles it from the shapes alone. In this font the 3 has a flat top bar and a waist on the right, as in the x³ of 𝔅_4, 𝔔_4 and ℜ_3 (zooms p65-q4-exps, p65-r3-exps-left). The 2 has a round hooked top and a flat foot, as in the y² of 𝔅_5 and 𝔔_4 and the x²y of ℜ_3 (p65-b-lines, p65-q4-exps). The exponent of y in xy² (p65-r3-exps-right) has the round top and flat foot of the 2s. So the page prints xy², as the entry has, and as the intersection 𝔔_3 ∩ 𝔔_4 and 𝔖_2 on PDF 66 also need. The reader-note mark READING 1 was removed"
+  - pdf_page: 68
+    where: "§ 11.1, display \"(2a) = [(2·2^{ρ_0}), (2p_1)^{ρ_1}, …, (2p_α)^{ρ_α}]\""
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: '(2p_1)^{\rho_1}, \;\; \ldots, \;\; (2p_\alpha)^{\rho_\alpha}'
+    corrected: '(2p_1^{\rho_1}), \;\; \ldots, \;\; (2p_\alpha^{\rho_\alpha})'
+    prints: '$(2p_1)^{\rho_1}, \ldots, (2p_\alpha)^{\rho_\alpha}$'
+    means: '$(2p_1^{\rho_1}), \ldots, (2p_\alpha^{\rho_\alpha})$'
+    reason: 'The primary ideals were just given as $(2p^\rho)$, and the first component $(2 \cdot 2^{\rho_0})$ has its exponent inside; the ideal power $(2p)^\rho = (2^\rho p^\rho)$ would not give $(2a)$ as least common multiple.'
+    note: "the zoom shows both exponents outside the parentheses; one place, both components corrected; the as-printed comment was removed"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 69
+    where: "§ 11.2, \"Zerleguug\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'Zerleguug'
+    corrected: 'Zerlegung'
+    prints: '"Zerleguug"'
+    means: '"Zerlegung"'
+    note: "turned n; listed in the notes; the as-printed comment was removed"
+  - pdf_page: 71
+    where: "§ 12, \"die dem Elementarteilersystem ensprechen\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'ensprechen'
+    corrected: 'entsprechen'
+    prints: '"ensprechen"'
+    means: '"entsprechen"'
+    note: "listed in the notes; the as-printed comment was removed"
+  - pdf_page: 72
+    where: "§ 12, \"in irrreduzible Klassen\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'irrreduzible'
+    corrected: 'irreduzible'
+    prints: '"irrreduzible"'
+    means: '"irreduzible"'
+    note: "listed in the notes; the as-printed comment was removed"
+  - pdf_page: 36
+    where: "whole entry: Fraktur 𝔅/𝔇/𝔒/𝔔, 𝔈/ℭ, 𝔑/ℜ and the index ν"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "compared at 300 dpi: 𝔇 (PDF 37, flat back) and 𝔒 (PDF 67, round) differ in shape as well as use, and the readings agree with the sense everywhere the reviewer checked; nothing to change. new rule: conventions.md now settles the Fraktur families and ν for Noether's article"
+summary: "One reviewer, nine findings. Two were real transcription errors and are fixed: the printed h_r on PDF 37 had been silently made a comma, and commas had been added inside two l.c.m. brackets on PDF 41–42. Twelve slips of the original are marked for correction (h_r, two missing 0s, a wrong 'Satz II', square brackets in fn 22, exponents outside the brackets on PDF 68, and six misspelled words). The archive's full-size photographs settled the two former questions, both rejected because the entry was right: PDF 50 plainly prints 'Hilfssatz IV', the proof it cites, and ℜ_3 on PDF 65 prints xy² (the shape of the 2s, not the 3s), so its reader note was removed. No questions remain. The rejected Fraktur finding produced a new convention. All four proposed rules were checked against PDF 60 and 70–71 and added to conventions.md (ring operations, ≡/≢, Elementarteiler bars and ∼, \\mathsf module letters), with a note that a bar the page leaves out of an Elementarteiler system stays out. The other 'as printed' items (a full stop in fn 11, a paragraph ending in a comma on PDF 71, the missing Definition VII) are punctuation or numbering, not slips, and were left alone."
